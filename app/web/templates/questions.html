@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block title %}题目 · 江苏省考 AI 知识库{% endblock %}
+{% block content %}
+<h1>题库</h1>
+<form class="filters" method="get" action="/questions">
+  <select name="subject">
+    <option value="">科目：全部</option>
+    {% for s in ['行测', '申论', '公基', '江苏特色'] %}
+    <option value="{{ s }}" {{ 'selected' if subject == s }}>{{ s }}</option>
+    {% endfor %}
+  </select>
+  <input type="number" name="year" value="{{ year }}" placeholder="年份">
+  <button type="submit" class="btn">过滤</button>
+</form>
+<table class="data">
+  <tr><th>id</th><th>年份</th><th>科目</th><th>模块</th><th>题型</th><th>难度</th><th>题干预览</th></tr>
+  {% for q in questions %}
+  <tr>
+    <td><a href="/questions/{{ q.id }}">{{ q.id }}</a></td>
+    <td>{{ q.year }}</td>
+    <td>{{ q.subject }}</td>
+    <td>{{ q.module or '-' }}</td>
+    <td>{{ q.question_type.value }}</td>
+    <td class="right">{{ q.difficulty }}</td>
+    <td class="muted">{{ q.content[:40] }}</td>
+  </tr>
+  {% else %}
+  <tr><td colspan="7" class="muted">暂无题目</td></tr>
+  {% endfor %}
+</table>
+{% endblock %}

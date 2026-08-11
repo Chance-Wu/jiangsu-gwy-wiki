@@ -46,9 +46,33 @@ uv run gwyiki review mastery
 # 9. 校验 / 重建
 uv run gwyiki validate
 uv run gwyiki rebuild
+
+# 10. 启动 Web UI（第 35-38 节 / Milestone 6）
+uv run gwyiki web --port 8000
+# 打开 http://127.0.0.1:8000
 ```
 
 > `uv run gwyiki` 等价于安装后的 `gwyiki`（`uv sync` 后也可直接 `gwyiki`）。
+
+## Web UI（Milestone 6）
+
+FastAPI + Jinja2 + 原生 JS（零构建依赖、离线可用），启动：
+
+```bash
+uv run gwyiki web --port 8000
+```
+
+| 页面 | 说明 |
+| --- | --- |
+| `/` Dashboard | 知识点/题目/错题/关系统计、待审核、今日复习、近期新增、薄弱点 |
+| `/knowledge` | 第 37 节：搜索 + 分类/标签/难度/掌握度/状态过滤（实时），详情页含掌握度与复习表单 |
+| `/questions` | 题库列表 + 题目详情（折叠答案） |
+| `/mistakes` | 错题列表 + 详情 + 一键解决 |
+| `/graph` | 力导向知识图谱（SVG，点击节点跳转） |
+| `/review` | 今日复习列表（第 40 节公式排序）+ 掌握度总览 |
+| `/search` | FTS5 全文搜索 |
+| `/inbox` | Inbox 事件 + 一键处理 |
+| `/settings` | 配置与统计 |
 
 ## 目录结构
 

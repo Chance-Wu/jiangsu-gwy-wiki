@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}知识图谱 · 江苏省考 AI 知识库{% endblock %}
+{% block content %}
+<h1>知识图谱</h1>
+<p class="muted">力导向布局 · 拖拽节点查看关系 · 点击节点跳转 · 图例：<span class="lg-knowledge">●</span> 知识
+  <span class="lg-category">●</span> 分类 <span class="lg-question">●</span> 题目 <span class="lg-mistake">●</span> 错题</p>
+<div id="graph-container"></div>
+{% endblock %}
+{% block scripts %}
+<script src="/static/graph.js"></script>
+{% endblock %}

@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block title %}错题 · 江苏省考 AI 知识库{% endblock %}
+{% block content %}
+<h1>错题</h1>
+<p class="filters">
+  <a class="btn {{ 'btn-active' if flag == '' }}" href="/mistakes">全部</a>
+  <a class="btn {{ 'btn-active' if flag == 'no' }}" href="/mistakes?resolved=no">未解决</a>
+  <a class="btn {{ 'btn-active' if flag == 'yes' }}" href="/mistakes?resolved=yes">已解决</a>
+</p>
+<table class="data">
+  <tr><th>id</th><th>科目</th><th>类型</th><th>题目</th><th>知识点</th><th>状态</th><th>原因</th></tr>
+  {% for m in mistakes %}
+  <tr>
+    <td><a href="/mistakes/{{ m.id }}">{{ m.id }}</a></td>
+    <td>{{ m.subject }}</td>
+    <td><span class="tag {{ m.mistake_type.value }}">{{ m.mistake_type.value }}</span></td>
+    <td>{{ m.question_id or '-' }}</td>
+    <td>{% if m.knowledge_id %}<a href="/knowledge/{{ m.knowledge_id }}">{{ m.knowledge_id }}</a>{% else %}-{% endif %}</td>
+    <td>{{ '已解决' if m.resolved else '未解决' }}</td>
+    <td class="muted">{{ m.reason[:40] }}</td>
+  </tr>
+  {% else %}
+  <tr><td colspan="7" class="muted">暂无错题</td></tr>
+  {% endfor %}
+</table>
+{% endblock %}

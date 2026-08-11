@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block title %}{{ q.id }} · 江苏省考 AI 知识库{% endblock %}
+{% block content %}
+<p><a href="/questions">← 返回题库</a></p>
+<h1>{{ q.id }}</h1>
+<p class="muted">{{ q.year }}年{{ q.province }} · {{ q.subject }} · {{ q.module or '-' }} · {{ q.question_type.value }} · 难度 {{ q.difficulty }}/5</p>
+
+<section class="panel">
+  <h2>题干</h2>
+  <div class="markdown">{{ q.content|md|safe }}</div>
+</section>
+
+<details class="panel">
+  <summary><b>查看答案</b></summary>
+  <div class="markdown">{{ q.answer|md|safe }}</div>
+</details>
+
+<section class="panel">
+  <h2>解析</h2>
+  <div class="markdown">{{ q.analysis|md|safe }}</div>
+</section>
+
+{% if q.knowledge %}
+<p class="muted">关联知识点：
+  {% for ref in q.knowledge %}<a href="/knowledge/{{ ref }}">{{ ref }}</a>{% if not loop.last %} · {% endif %}{% endfor %}
+</p>
+{% endif %}
+{% endblock %}

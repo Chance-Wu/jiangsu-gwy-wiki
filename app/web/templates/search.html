@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block title %}搜索 · 江苏省考 AI 知识库{% endblock %}
+{% block content %}
+<h1>全文搜索</h1>
+<form class="filters" method="get" action="/search">
+  <input type="search" name="q" value="{{ q }}" placeholder="FTS5 全文搜索，例如 增长率" autofocus>
+  <button type="submit" class="btn">搜索</button>
+</form>
+{% if q %}
+<p class="muted">「{{ q }}」共 {{ results|length }} 条结果</p>
+<table class="data">
+  <tr><th>标题</th><th>分类</th><th>状态</th><th>文件</th></tr>
+  {% for k in results %}
+  <tr>
+    <td><a href="/knowledge/{{ k.id }}">{{ k.title }}</a></td>
+    <td class="muted">{{ k.category_path or '-' }}</td>
+    <td>{{ k.status.value }}</td>
+    <td class="muted">{{ k.file_path }}</td>
+  </tr>
+  {% else %}
+  <tr><td colspan="4" class="muted">未找到相关知识</td></tr>
+  {% endfor %}
+</table>
+{% endif %}
+{% endblock %}

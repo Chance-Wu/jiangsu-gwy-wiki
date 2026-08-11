@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% block title %}设置 · 江苏省考 AI 知识库{% endblock %}
+{% block content %}
+<h1>设置</h1>
+
+<section class="panel">
+  <h2>项目信息</h2>
+  <table class="data kv">
+    <tr><td>项目根目录</td><td>{{ cfg.root }}</td></tr>
+    <tr><td>知识目录</td><td>{{ cfg.abs_path(cfg.knowledge_dir) }}</td></tr>
+    <tr><td>数据库</td><td>{{ cfg.db_path }}</td></tr>
+    <tr><td>分类节点数</td><td>{{ categories }}</td></tr>
+    <tr><td>FTS5 全文搜索</td><td>{{ '可用' if stats.fts_available else '不可用（LIKE 回退）' }}</td></tr>
+    <tr><td>LLM</td><td>{{ stats.llm }}</td></tr>
+  </table>
+</section>
+
+<section class="panel">
+  <h2>知识库统计</h2>
+  <table class="data kv">
+    <tr><td>知识点 / 题目 / 错题</td><td>{{ stats.knowledge_total }} / {{ stats.questions }} / {{ stats.mistakes }}</td></tr>
+    <tr><td>知识关系</td><td>{{ stats.relations }}</td></tr>
+    <tr><td>校验错误 / 警告</td><td>{{ stats.validate_errors }} / {{ stats.validate_warnings }}</td></tr>
+    <tr><td>待处理 Inbox</td><td>{{ stats.events_pending }}</td></tr>
+  </table>
+</section>
+
+<p class="muted">CLI 等价命令：<code>gwyiki stats</code> / <code>gwyiki validate</code> / <code>gwyiki rebuild</code></p>
+{% endblock %}

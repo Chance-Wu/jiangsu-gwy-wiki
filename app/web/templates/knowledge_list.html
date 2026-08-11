@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+{% block title %}知识 · 江苏省考 AI 知识库{% endblock %}
+{% block content %}
+<h1>知识库</h1>
+
+<form class="filters" id="filter-form" onsubmit="return false;">
+  <input type="search" name="q" value="{{ q }}" placeholder="搜索标题 / 摘要 / 内容…" id="filter-q">
+  <select name="category">
+    <option value="">科目：全部</option>
+    {% for c in categories %}<option value="{{ c }}" {{ 'selected' if category == c }}>{{ c }}</option>{% endfor %}
+  </select>
+  <input type="text" name="tag" value="{{ tag }}" placeholder="标签">
+  <select name="difficulty">
+    <option value="">难度：全部</option>
+    {% for d in [1, 2, 3, 4, 5] %}<option value="{{ d }}" {{ 'selected' if difficulty == d|string }}>{{ d }}</option>{% endfor %}
+  </select>
+  <select name="status">
+    <option value="">状态：全部</option>
+    {% for s in ['published', 'verified', 'reviewing', 'candidate', 'deprecated'] %}
+    <option value="{{ s }}" {{ 'selected' if status == s }}>{{ s }}</option>
+    {% endfor %}
+  </select>
+  <select name="mastery_min">
+    <option value="">掌握度：不限</option>
+    <option value="0.5" {{ 'selected' if mastery_min == '0.5' }}>≥ 0.5</option>
+    <option value="0.7" {{ 'selected' if mastery_min == '0.7' }}>≥ 0.7</option>
+  </select>
+  <select name="sort">
+    <option value="updated" {{ 'selected' if sort == 'updated' }}>按更新时间</option>
+    <option value="mastery" {{ 'selected' if sort == 'mastery' }}>按掌握度</option>
+  </select>
+</form>
+
+<div id="table-container">
+{% include "knowledge_table.html" %}
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="/static/filter.js"></script>
+{% endblock %}

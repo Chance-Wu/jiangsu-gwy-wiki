@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+{% block title %}复习 · 江苏省考 AI 知识库{% endblock %}
+{% block content %}
+<h1>今日复习</h1>
+
+<section class="panel">
+  <h2>复习列表（按评分排序，第 40 节公式）</h2>
+  <table class="data">
+    <tr><th>评分</th><th>标题</th><th>分类</th><th>掌握度</th><th>错题</th><th>到期</th><th>操作</th></tr>
+    {% for item in items %}
+    <tr>
+      <td class="right">{{ "%.2f"|format(item.score) }}</td>
+      <td><a href="/knowledge/{{ item.knowledge_id }}">{{ item.title }}</a></td>
+      <td class="muted">{{ item.category or '-' }}</td>
+      <td class="right">{{ "%.2f"|format(item.mastery.score) }}</td>
+      <td class="right">{{ item.mastery.mistake_count }}</td>
+      <td>{% if item.due_days > 0 %}逾期 {{ item.due_days }} 天{% elif item.due_days == 0 %}今日{% else %}{{ -item.due_days }} 天后{% endif %}</td>
+      <td>
+        <form method="post" action="/knowledge/{{ item.knowledge_id }}/review" class="inline-form">
+          <select name="result">
+            <option value="correct">✓ 正确</option>
+            <option value="wrong">✗ 错误</option>
+          </select>
+          <input type="hidden" name="confidence" value="0.8">
+          <button type="submit" class="btn btn-sm">记录</button>
+        </form>
+      </td>
+    </tr>
+    {% else %}
+    <tr><td colspan="7" class="muted">今日无需复习 ✓</td></tr>
+    {% endfor %}
+  </table>
+</section>
+
+<section class="panel">
+  <h2>掌握度总览</h2>
+  <table class="data">
+    <tr><th>标题</th><th>掌握度</th><th>置信度</th><th>复习</th><th>正确</th><th>错误</th><th>上次复习</th></tr>
+    {% for k, mastery in mastery_rows %}
+    <tr>
+      <td><a href="/knowledge/{{ k.id }}">{{ k.title }}</a></td>
+      <td class="right">{{ "%.2f"|format(mastery.score) }}</td>
+      <td class="right">{{ "%.2f"|format(mastery.confidence) }}</td>
+      <td class="right">{{ mastery.review_count }}</td>
+      <td class="right">{{ mastery.correct_count }}</td>
+      <td class="right">{{ mastery.mistake_count }}</td>
+      <td>{{ mastery.last_review or '从未' }}</td>
+    </tr>
+    {% endfor %}
+  </table>
+</section>
+{% endblock %}

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}江苏省考 AI 知识库{% endblock %}</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="layout">
+  <nav class="sidebar">
+    <div class="brand">📚 江苏省考 AI 知识库</div>
+    <a href="/" class="{{ 'active' if active == 'dashboard' else '' }}">📊 Dashboard</a>
+    <a href="/knowledge" class="{{ 'active' if active == 'knowledge' else '' }}">🧠 知识</a>
+    <a href="/questions" class="{{ 'active' if active == 'questions' else '' }}">📝 题目</a>
+    <a href="/mistakes" class="{{ 'active' if active == 'mistakes' else '' }}">❌ 错题</a>
+    <a href="/graph" class="{{ 'active' if active == 'graph' else '' }}">🕸️ 知识图谱</a>
+    <a href="/review" class="{{ 'active' if active == 'review' else '' }}">🔁 复习</a>
+    <a href="/search" class="{{ 'active' if active == 'search' else '' }}">🔍 搜索</a>
+    <a href="/inbox" class="{{ 'active' if active == 'inbox' else '' }}">📥 Inbox</a>
+    <a href="/settings" class="{{ 'active' if active == 'settings' else '' }}">⚙️ 设置</a>
+  </nav>
+  <main class="content">
+    {% block content %}{% endblock %}
+  </main>
+</div>
+{% block scripts %}{% endblock %}
+</body>
+</html>

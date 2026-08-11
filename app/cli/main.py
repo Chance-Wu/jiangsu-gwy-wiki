@@ -260,6 +260,24 @@ def stats_alias():
     stats_cmd.show_stats()
 
 
+# ---------- Web UI（第 35-38 节 / Milestone 6） ----------
+
+@app.command("web")
+def web_cmd(
+    host: str = typer.Option("127.0.0.1", "--host", help="监听地址"),
+    port: int = typer.Option(8000, "--port", min=1, max=65535, help="端口"),
+    reload: bool = typer.Option(False, "--reload", help="开发模式热重载"),
+):
+    """启动 Web UI（Dashboard / 知识 / 题目 / 错题 / 图谱 / 复习 / Inbox）"""
+    import uvicorn
+
+    from app.web.server import app as web_app
+
+    console.print(f"[green]Web UI 已启动[/green] http://{host}:{port}")
+    console.print("  Ctrl+C 停止")
+    uvicorn.run(web_app, host=host, port=port, reload=reload)
+
+
 # ---------- 分类树 ----------
 
 taxonomy_app = typer.Typer(help="分类体系", no_args_is_help=True)

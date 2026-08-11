@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block title %}{{ m.id }} · 江苏省考 AI 知识库{% endblock %}
+{% block content %}
+<p><a href="/mistakes">← 返回错题</a></p>
+<h1>错题 {{ m.id }}</h1>
+<p class="muted">{{ m.subject }} · <span class="tag {{ m.mistake_type.value }}">{{ m.mistake_type.value }}</span>
+   · {{ '已解决' if m.resolved else '未解决' }} · {{ m.created_at }}</p>
+
+<section class="panel">
+  <h2>错在哪里</h2>
+  <div class="markdown">{{ m.reason|md|safe }}</div>
+</section>
+<section class="panel">
+  <h2>如何避免</h2>
+  <div class="markdown">{{ m.correction|md|safe }}</div>
+</section>
+
+{% if m.question_id %}<p>对应题目：<a href="/questions/{{ m.question_id }}">{{ m.question_id }}</a></p>{% endif %}
+{% if m.knowledge_id %}<p>关联知识点：<a href="/knowledge/{{ m.knowledge_id }}">{{ m.knowledge_id }}</a></p>{% endif %}
+
+<form method="post" action="/mistakes/{{ m.id }}/resolve">
+  <button type="submit" class="btn">{{ '取消解决' if m.resolved else '标记为已解决' }}</button>
+</form>
+{% endblock %}

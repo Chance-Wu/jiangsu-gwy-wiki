@@ -1,0 +1,73 @@
+{% extends "base.html" %}
+{% block title %}Dashboard · 江苏省考 AI 知识库{% endblock %}
+{% block content %}
+<h1>Dashboard</h1>
+
+<div class="cards">
+  <div class="card"><div class="num">{{ stats.knowledge_total }}</div><div class="label">知识点</div></div>
+  <div class="card"><div class="num">{{ stats.questions }}</div><div class="label">题目</div></div>
+  <div class="card"><div class="num">{{ stats.mistakes }}</div><div class="label">错题（未解决 {{ stats.unresolved_mistakes }}）</div></div>
+  <div class="card"><div class="num">{{ stats.relations }}</div><div class="label">知识关系</div></div>
+  <div class="card"><div class="num">{{ stats.knowledge_by_status.get('candidate', 0) }}</div><div class="label">待审核知识</div></div>
+  <div class="card"><div class="num">{{ pending_count }}</div><div class="label">待处理 Inbox</div></div>
+</div>
+
+<div class="grid-2">
+  <section class="panel">
+    <h2>今日复习</h2>
+    {% if review_items %}
+    <table class="data">
+      <tr><th>评分</th><th>标题</th><th>掌握度</th><th>状态</th></tr>
+      {% for item in review_items %}
+      <tr>
+        <td class="right">{{ "%.2f"|format(item.score) }}</td>
+        <td><a href="/knowledge/{{ item.knowledge_id }}">{{ item.title }}</a></td>
+        <td class="right">{{ "%.2f"|format(item.mastery.score) }}</td>
+        <td>{% if item.due_days > 0 %}逾期 {{ item.due_days }} 天{% elif item.due_days == 0 %}今日到期{% else %}未到期{% endif %}</td>
+      </tr>
+      {% endfor %}
+    </table>
+    <a class="btn" href="/review">去复习 →</a>
+    {% else %}<p class="muted">今日无需复习 ✓</p>{% endif %}
+  </section>
+
+  <section class="panel">
+    <h2>近期新增知识</h2>
+    {% if recent_knowledge %}
+    <ul class="list">
+      {% for k in recent_knowledge %}
+      <li><a href="/knowledge/{{ k.id }}">{{ k.title }}</a> <span class="muted">{{ k.category_path }}</span></li>
+      {% endfor %}
+    </ul>
+    {% else %}<p class="muted">暂无知识，用 gwyiki knowledge add 或 Inbox 采集</p>{% endif %}
+  </section>
+
+  <section class="panel">
+    <h2>近期错题</h2>
+    {% if recent_mistakes %}
+    <ul class="list">
+      {% for m in recent_mistakes %}
+      <li>
+        <a href="/mistakes/{{ m.id }}">{{ m.id }}</a>
+        <span class="tag {{ m.mistake_type.value }}">{{ m.mistake_type.value }}</span>
+        {{ m.reason[:30] }}
+        {% if m.resolved %}<span class="ok">已解决</span>{% endif %}
+      </li>
+      {% endfor %}
+    </ul>
+    {% else %}<p class="muted">暂无错题</p>{% endif %}
+  </section>
+
+  <section class="panel">
+    <h2>薄弱知识点</h2>
+    {% if weak.weak %}
+    <ul class="list">
+      {% for w in weak.weak %}
+      <li><a href="/knowledge?q={{ w.title }}">{{ w.title }}</a>
+        <span class="muted">掌握度 {{ "%.2f"|format(w.score) }} · 错 {{ w.mistakes }} 次</span></li>
+      {% endfor %}
+    </ul>
+    {% else %}<p class="muted">暂无数据</p>{% endif %}
+  </section>
+</div>
+{% endblock %}

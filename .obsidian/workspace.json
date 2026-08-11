@@ -4,17 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "c36b1999ad7d051a",
+        "id": "5d292fe2dd9a7ffe",
         "type": "tabs",
         "children": [
           {
-            "id": "c9f65304c83d74c5",
+            "id": "5e24826349a6d446",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "关系图谱"
+              "type": "markdown",
+              "state": {
+                "file": "README.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "README"
             }
           }
         ]
@@ -95,6 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "README.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -113,6 +118,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
+                "file": "README.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -155,6 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "README.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -181,33 +188,34 @@
       "bases:新建数据库": false
     }
   },
-  "active": "c9f65304c83d74c5",
+  "active": "5e24826349a6d446",
   "lastOpenFiles": [
-    "data/knowledge.db-journal",
-    "data/knowledge.db",
+    "README.md.tmp.4116.7979a0649eaf",
+    "PROJECT_PLAN.md",
+    "README.md",
+    "logs/web.log",
+    "app/web/templates/knowledge_detail.html.tmp.4116.1000a250e054",
+    "app/web/server.py.tmp.4116.a3a142453ab7",
+    "app/web/__pycache__/server.cpython-314.pyc",
+    "app/web/__pycache__/__init__.cpython-314.pyc",
+    "app/web/__pycache__",
+    "tests/integration/__pycache__/test_web.cpython-314-pytest-9.1.1.pyc",
+    "tests/integration/test_web.py",
+    "app/cli/main.py.tmp.4116.36f8d6c44b7e",
+    "app/web/static/filter.js",
+    "关联知识点.md",
     "knowledge/行测/资料分析/增长/把现期量当成基期量直接乘了增长率.md",
-    "sources/inbox/20260811-003.json",
+    "AGENTS.md",
+    "基期量.md",
     "mistakes/行测/ms-20260811-003.md",
     "knowledge/行测/资料分析/增长/基期量.md",
     "knowledge/行测/资料分析/增长/现期量.md",
-    "sources/inbox/20260811-002.json",
     "questions/行测/资料分析/2024/001.md",
-    "questions/行测/资料分析/2024",
-    "questions/行测/资料分析",
-    "app/cli/__pycache__/mistake.cpython-314.pyc",
-    "tests/unit/test_mastery.py.tmp.4116.00e94c345521",
-    "app/repository/sqlite.py.tmp.4116.18a8302f9983",
-    "app/repository/markdown.py.tmp.4116.f0e3f20f81c8",
-    "app/repository/mistake.py.tmp.4116.38403f3f5474",
-    "PROJECT_PLAN.md",
-    "AGENTS.md",
     "knowledge/行测/资料分析/增长/增长率.md",
     "knowledge/行测/资料分析/增长/基期量是资料分析的基础概念.md",
     "knowledge/行测/资料分析/增长/增长量.md",
     "knowledge/行测/资料分析/增长/基期量是资料分析的基础概念，指比较基准期的数值.md",
-    "README.md",
     "tests/fixtures/sample_knowledge.md",
-    "增长量.md",
-    "基期量.md"
+    "增长量.md"
   ]
 }

@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block title %}Inbox · 江苏省考 AI 知识库{% endblock %}
+{% block content %}
+<h1>Inbox 事件</h1>
+<form method="post" action="/inbox/process">
+  <button type="submit" class="btn">处理待处理事件</button>
+</form>
+{% if request.query_params.get('processed') is not none %}
+<p class="ok">处理完成：成功 {{ request.query_params.get('processed') }} / 失败 {{ request.query_params.get('failed') }}</p>
+{% endif %}
+<table class="data">
+  <tr><th>event_id</th><th>来源</th><th>类型</th><th>状态</th><th>会话</th><th>内容预览</th></tr>
+  {% for e in events %}
+  <tr>
+    <td>{{ e.event_id }}</td>
+    <td>{{ e.source.value }}</td>
+    <td>{{ e.event_type.value }}</td>
+    <td>{{ e.status.value }}</td>
+    <td class="muted">{{ e.session_id[:20] }}</td>
+    <td class="muted">{{ e.content[:50] or e.metadata }}</td>
+  </tr>
+  {% else %}
+  <tr><td colspan="6" class="muted">Inbox 为空</td></tr>
+  {% endfor %}
+</table>
+{% endblock %}

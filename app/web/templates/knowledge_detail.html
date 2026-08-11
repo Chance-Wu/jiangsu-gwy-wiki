@@ -1,0 +1,64 @@
+{% extends "base.html" %}
+{% block title %}{{ k.title }} · 江苏省考 AI 知识库{% endblock %}
+{% block content %}
+<p><a href="/knowledge">← 返回知识库</a></p>
+<h1>{{ k.title }}</h1>
+<p class="muted">{{ k.category_path }} · {{ k.type.value }} · {{ k.status.value }} · 难度 {{ k.difficulty }}/5 · 重要度 {{ k.importance }}/5</p>
+{% if k.summary %}<blockquote class="panel">{{ k.summary }}</blockquote>{% endif %}
+
+<div class="grid-2">
+  <section class="panel">
+    <h2>掌握度</h2>
+    <div class="mastery-bar"><div class="mastery-fill" style="width: {{ mastery.score * 100 }}%"></div></div>
+    <p>掌握度 <b>{{ "%.2f"|format(mastery.score) }}</b> · 置信度 {{ "%.2f"|format(mastery.confidence) }}
+       · 复习 {{ mastery.review_count }} · 正确 {{ mastery.correct_count }} · 错误 {{ mastery.mistake_count }}
+       · 上次复习 {{ mastery.last_review or '从未' }}</p>
+    <form method="post" action="/knowledge/{{ k.id }}/review" class="inline-form">
+      <select name="result">
+        <option value="correct">✓ 正确</option>
+        <option value="wrong">✗ 错误</option>
+      </select>
+      <input type="number" name="confidence" value="0.8" min="0" max="1" step="0.1" title="置信度">
+      <button type="submit" class="btn">记录复习</button>
+    </form>
+  </section>
+
+  <section class="panel">
+    <h2>关联</h2>
+    <p><b>知识关系：</b>
+      {% for r in related %}<a href="/knowledge/{{ r.id }}">{{ r.title }}</a>{% if not loop.last %} · {% endif %}
+      {% else %}<span class="muted">无</span>{% endfor %}
+    </p>
+    <p><b>对应题目：</b>
+      {% for q in questions %}<a href="/questions/{{ q.id }}">{{ q.id }}</a>{% if not loop.last %} · {% endif %}
+      {% else %}<span class="muted">无</span>{% endfor %}
+    </p>
+    <p><b>相关错题：</b>
+      {% for m in mistakes %}<a href="/mistakes/{{ m.id }}">{{ m.id }}</a>{% if not loop.last %} · {% endif %}
+      {% else %}<span class="muted">无</span>{% endfor %}
+    </p>
+    {% if k.relations %}
+    <ul class="list">
+      {% for rel in k.relations %}<li>{{ rel.target }} <span class="tag">{{ rel.type.value }}</span></li>{% endfor %}
+    </ul>
+    {% endif %}
+  </section>
+</div>
+
+<section class="panel">
+  <h2>内容</h2>
+  <div class="markdown">{{ k.content|md|safe }}</div>
+</section>
+
+{% if history %}
+<section class="panel">
+  <h2>复习历史</h2>
+  <table class="data">
+    <tr><th>日期</th><th>结果</th><th>置信度</th><th>耗时(秒)</th></tr>
+    {% for r in history %}
+    <tr><td>{{ r.review_date }}</td><td>{{ r.result.value }}</td><td>{{ "%.2f"|format(r.confidence) }}</td><td>{{ r.duration }}</td></tr>
+    {% endfor %}
+  </table>
+</section>
+{% endif %}
+{% endblock %}
