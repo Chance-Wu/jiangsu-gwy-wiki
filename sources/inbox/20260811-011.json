@@ -1,0 +1,14 @@
+{
+  "event_id": "20260811-011",
+  "source": "zcode",
+  "event_type": "session_end",
+  "session_id": "verify-s1",
+  "timestamp": "2026-08-11T22:10:16",
+  "content": "增长量是绝对量，增长率是相对量",
+  "metadata": {
+    "hook_event_name": "Stop",
+    "session_id": "verify-s1",
+    "response": "增长量是绝对量，增长率是相对量"
+  },
+  "status": "pending"
+}

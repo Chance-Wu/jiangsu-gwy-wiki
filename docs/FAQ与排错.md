@@ -62,9 +62,10 @@ gwyiki knowledge update <ref> --status verified --verified
 ## 7. Hook 没有生成 Inbox 事件？
 
 1. 手动测试：`echo '{"hook_event_name":"Stop","prompt":"测试"}' | uv run python .codex/hooks/stop.py`
-2. 查看 `logs/hook.log` 是否有异常
-3. 确认在项目根目录运行 Codex（Hook 相对路径依赖 cwd）
-4. 确认 `uv` 在 PATH 中（Hook 通过 `uv run python` 执行）
+2. 查看 `logs/hook.log` 是否有 `hook fired` 记录——有则 Hook 已被触发（问题在解析/写入），没有则 Hook 根本没被拉起
+3. 确认 `.zcode/config.json` 的 `hooks.enabled` 为 `true`，且修改后**重启过 ZCode / 重新打开过工作区**
+4. 确认在项目目录内会话（ZCode 的 workspace 指向本项目根目录）
+5. Hook 命令使用 `${ZCODE_PROJECT_DIR}` 绝对路径 + 项目 `.venv/bin/python`，无需 `uv`、与当前目录无关
 
 ## 8. 掌握度一直不变？
 

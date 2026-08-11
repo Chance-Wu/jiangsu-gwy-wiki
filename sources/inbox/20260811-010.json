@@ -1,0 +1,13 @@
+{
+  "event_id": "20260811-010",
+  "source": "zcode",
+  "event_type": "prompt_submit",
+  "session_id": "verify-s1",
+  "timestamp": "2026-08-11T22:10:16",
+  "content": "增长率与增长量有什么区别？",
+  "metadata": {
+    "hook_event_name": "UserPromptSubmit",
+    "session_id": "verify-s1"
+  },
+  "status": "pending"
+}

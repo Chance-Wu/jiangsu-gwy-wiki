@@ -60,6 +60,7 @@ stop = "uv run --quiet python .codex/hooks/stop.py"
 3. 执行 `gwyiki inbox process` 提取知识
 
 > Hook 只做采集（第 23 节），不做任何分析，不会拖慢 Codex；任何异常都静默退出（exit 0）。
+> 所有 Hook 脚本启动时会 `chdir` 到项目根目录，因此**与进程当前目录无关**，在任何工作目录下被拉起都能正确写入 `sources/inbox/`。
 
 手动测试 Hook：
 
@@ -72,6 +73,25 @@ ls sources/inbox/
 ## 四、ZCode Hook
 
 `.zcode/config.json` 已配置 `SessionStart` / `UserPromptSubmit` / `Stop` 三个事件，与 Codex 采用相同事件格式（第 24 节），事件统一进入 Inbox。
+
+Hook 使用 `${ZCODE_PROJECT_DIR}` 模板变量与项目内 `.venv/bin/python` 的**绝对路径**调用，不依赖进程当前目录，也不依赖 PATH 中的 `uv`（规避了 GUI 应用环境变量缺失问题）。
+
+**验证 ZCode Hook 是否生效**（按顺序）：
+
+```bash
+# 1. 会话中随便说一句话后，检查是否生成新事件（source 应为 zcode）
+ls -lt sources/inbox/ | head
+gwyiki inbox list --status pending
+
+# 2. 查看 hook.log 的触发留痕（每触发一次会记录 "hook fired"）
+tail -f logs/hook.log
+
+# 3. 手动模拟一次触发
+echo '{"hook_event_name":"UserPromptSubmit","prompt":"测试","session_id":"x"}' \
+  | .venv/bin/python .zcode/hooks/prompt_submit.py
+```
+
+> ⚠️ 修改 `.zcode/config.json` 后需**重启 ZCode 或重新打开工作区**才会重新加载 Hook 配置。
 
 ## 五、Obsidian 集成
 

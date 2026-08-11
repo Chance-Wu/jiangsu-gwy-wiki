@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "96b89b77e9054244",
+        "id": "65164be910c129d9",
         "type": "tabs",
         "children": [
           {
-            "id": "608001191d5044ae",
+            "id": "1006a1109f85e4fa",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "docs/使用指南.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "使用指南"
+              "title": "新标签页"
             }
           }
         ]
@@ -187,25 +183,26 @@
   },
   "active": "aad4e954b37da58e",
   "lastOpenFiles": [
+    "docs/配置与AI集成.md.tmp.29080.f20ac09336ec",
+    "sources/inbox/20260811-012.json",
+    "sources/inbox/20260811-011.json",
+    "sources/inbox/20260811-010.json",
+    "sources/inbox/20260811-009.json",
+    "knowledge/行测/资料分析/增长/混合增长率.md",
+    "docs/CLI命令参考.md",
+    "docs/配置与AI集成.md",
+    "docs/使用指南.md",
     "data/knowledge.db-journal",
     "app/cli/knowledge.py.tmp.4116.594334e58666",
     "README.md.tmp.4116.491e11af54e8",
     "README.md.tmp.4116.274697221faa",
     "docs/FAQ与排错.md",
-    "docs/配置与AI集成.md",
     "README.md",
     "docs/Web界面指南.md",
     "docs/Web界面指南.md.tmp.4116.d2e46d4f9589",
-    "docs/CLI命令参考.md",
-    "docs/使用指南.md",
     "docs/使用指南.md.tmp.4116.34f9b97176e9",
-    "docs",
     "AGENTS.md",
-    "app/graph/builder.py.tmp.4116.77c0450e1ecb",
-    "README.md.tmp.4116.7979a0649eaf",
     "PROJECT_PLAN.md",
-    "logs/web.log",
-    "app/web/templates/knowledge_detail.html.tmp.4116.1000a250e054",
     "关联知识点.md",
     "knowledge/行测/资料分析/增长/把现期量当成基期量直接乘了增长率.md",
     "基期量.md",

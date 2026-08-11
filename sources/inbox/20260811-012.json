@@ -1,0 +1,14 @@
+{
+  "event_id": "20260811-012",
+  "source": "codex",
+  "event_type": "session_end",
+  "session_id": "codex-check",
+  "timestamp": "2026-08-11T22:11:10",
+  "content": "",
+  "metadata": {
+    "hook_event_name": "Stop",
+    "session_id": "codex-check",
+    "transcript_path": ""
+  },
+  "status": "pending"
+}
