@@ -1,0 +1,14 @@
+{
+  "event_id": "20260811-001",
+  "source": "codex",
+  "event_type": "session_end",
+  "session_id": "demo-20260811",
+  "timestamp": "2026-08-11T21:33:31",
+  "content": "基期量是资料分析的基础概念，指比较基准期的数值。公式：基期量 = 现期量 ÷ (1 + 增长率)。\n现期量指当前统计期的数值。现期量 = 基期量 × (1 + 增长率)。",
+  "metadata": {
+    "hook_event_name": "Stop",
+    "session_id": "demo-20260811",
+    "transcript_path": "/tmp/codex-transcript.jsonl"
+  },
+  "status": "processed"
+}

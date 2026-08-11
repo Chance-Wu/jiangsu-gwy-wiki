@@ -1,0 +1,19 @@
+app:
+  name: jiangsu-gwy-wiki
+  log_level: INFO
+paths:
+  knowledge_dir: knowledge
+  questions_dir: questions
+  mistakes_dir: mistakes
+  taxonomy_dir: taxonomy
+  sources_dir: sources
+  inbox_dir: sources/inbox
+  graph_dir: graph
+  data_dir: data
+  templates_dir: templates
+  logs_dir: logs
+llm:
+  enabled: false
+  base_url: ''
+  model: ''
+  temperature: 0.1

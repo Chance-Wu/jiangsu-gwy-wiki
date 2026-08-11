@@ -1,0 +1,12 @@
+# Codex CLI 配置（PROJECT_PLAN.md 第 23 节）
+#
+# Hook 只负责：监听 → 采集 → 写入 Event（sources/inbox/）
+# 不负责：LLM 分析、数据库写入、知识分类（第 23 节）
+
+model = ""
+temperature = 0.1
+
+[hooks]
+session_start = "uv run --quiet python .codex/hooks/session_start.py"
+prompt_submit = "uv run --quiet python .codex/hooks/prompt_submit.py"
+stop = "uv run --quiet python .codex/hooks/stop.py"

@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+dist/
+build/
+
+# 环境与密钥（禁止提交）
+.env
+.env.local
+*.pem
+
+# 本地数据库与图谱产物（可重建，非核心资产）
+data/*.db
+data/*.db-journal
+data/*.db-wal
+data/*.db-shm
+
+# 日志（不进知识库，也不进 Git）
+logs/*.log
+
+# 操作系统
+.DS_Store
+Thumbs.db
+
+# 编辑器
+.idea/
+.vscode/
+*.swp
+
+# ZCode 会话计划产物
+.zcode/plans/
+.zcode/config.json

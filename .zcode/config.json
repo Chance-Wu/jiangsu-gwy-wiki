@@ -1,0 +1,29 @@
+{
+  "hooks": {
+    "enabled": true,
+    "events": {
+      "SessionStart": [
+        {
+          "matcher": "startup",
+          "hooks": [
+            { "type": "command", "command": "uv run --quiet python .zcode/hooks/session_start.py", "timeout": 15 }
+          ]
+        }
+      ],
+      "UserPromptSubmit": [
+        {
+          "hooks": [
+            { "type": "command", "command": "uv run --quiet python .zcode/hooks/prompt_submit.py", "timeout": 15 }
+          ]
+        }
+      ],
+      "Stop": [
+        {
+          "hooks": [
+            { "type": "command", "command": "uv run --quiet python .zcode/hooks/stop.py", "timeout": 15 }
+          ]
+        }
+      ]
+    }
+  }
+}

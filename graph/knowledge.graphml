@@ -1,0 +1,846 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d10" for="edge" attr.name="type" attr.type="string" />
+  <key id="d9" for="node" attr.name="verified" attr.type="boolean" />
+  <key id="d8" for="node" attr.name="difficulty" attr.type="long" />
+  <key id="d7" for="node" attr.name="importance" attr.type="long" />
+  <key id="d6" for="node" attr.name="status" attr.type="string" />
+  <key id="d5" for="node" attr.name="type" attr.type="string" />
+  <key id="d4" for="node" attr.name="level" attr.type="long" />
+  <key id="d3" for="node" attr.name="subject" attr.type="string" />
+  <key id="d2" for="node" attr.name="category" attr.type="string" />
+  <key id="d1" for="node" attr.name="kind" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="directed">
+    <node id="cat:行测">
+      <data key="d0">行测</data>
+      <data key="d1">category</data>
+      <data key="d2">行测</data>
+      <data key="d3">行测</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="cat:行测/言语理解与表达">
+      <data key="d0">言语理解与表达</data>
+      <data key="d1">category</data>
+      <data key="d2">行测/言语理解与表达</data>
+      <data key="d3">行测</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="cat:行测/言语理解与表达/逻辑填空">
+      <data key="d0">逻辑填空</data>
+      <data key="d1">category</data>
+      <data key="d2">行测/言语理解与表达/逻辑填空</data>
+      <data key="d3">行测</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="cat:行测/言语理解与表达/片段阅读">
+      <data key="d0">片段阅读</data>
+      <data key="d1">category</data>
+      <data key="d2">行测/言语理解与表达/片段阅读</data>
+      <data key="d3">行测</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="cat:行测/言语理解与表达/语句表达">
+      <data key="d0">语句表达</data>
+      <data key="d1">category</data>
+      <data key="d2">行测/言语理解与表达/语句表达</data>
+      <data key="d3">行测</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="cat:行测/言语理解与表达/语篇阅读">
+      <data key="d0">语篇阅读</data>
+      <data key="d1">category</data>
+      <data key="d2">行测/言语理解与表达/语篇阅读</data>
+      <data key="d3">行测</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="cat:行测/判断推理">
+      <data key="d0">判断推理</data>
+      <data key="d1">category</data>
+      <data key="d2">行测/判断推理</data>
+      <data key="d3">行测</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="cat:行测/判断推理/图形推理">
+      <data key="d0">图形推理</data>
+      <data key="d1">category</data>
+      <data key="d2">行测/判断推理/图形推理</data>
+      <data key="d3">行测</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="cat:行测/判断推理/定义判断">
+      <data key="d0">定义判断</data>
+      <data key="d1">category</data>
+      <data key="d2">行测/判断推理/定义判断</data>
+      <data key="d3">行测</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="cat:行测/判断推理/类比推理">
+      <data key="d0">类比推理</data>
+      <data key="d1">category</data>
+      <data key="d2">行测/判断推理/类比推理</data>
+      <data key="d3">行测</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="cat:行测/判断推理/逻辑判断">
+      <data key="d0">逻辑判断</data>
+      <data key="d1">category</data>
+      <data key="d2">行测/判断推理/逻辑判断</data>
+      <data key="d3">行测</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="cat:行测/数量关系">
+      <data key="d0">数量关系</data>
+      <data key="d1">category</data>
+      <data key="d2">行测/数量关系</data>
+      <data key="d3">行测</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="cat:行测/数量关系/基础数学">
+      <data key="d0">基础数学</data>
+      <data key="d1">category</data>
+      <data key="d2">行测/数量关系/基础数学</data>
+      <data key="d3">行测</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="cat:行测/数量关系/数列">
+      <data key="d0">数列</data>
+      <data key="d1">category</data>
+      <data key="d2">行测/数量关系/数列</data>
+      <data key="d3">行测</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="cat:行测/数量关系/工程问题">
+      <data key="d0">工程问题</data>
+      <data key="d1">category</data>
+      <data key="d2">行测/数量关系/工程问题</data>
+      <data key="d3">行测</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="cat:行测/数量关系/行程问题">
+      <data key="d0">行程问题</data>
+      <data key="d1">category</data>
+      <data key="d2">行测/数量关系/行程问题</data>
+      <data key="d3">行测</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="cat:行测/数量关系/排列组合">
+      <data key="d0">排列组合</data>
+      <data key="d1">category</data>
+      <data key="d2">行测/数量关系/排列组合</data>
+      <data key="d3">行测</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="cat:行测/数量关系/概率">
+      <data key="d0">概率</data>
+      <data key="d1">category</data>
+      <data key="d2">行测/数量关系/概率</data>
+      <data key="d3">行测</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="cat:行测/数量关系/容斥">
+      <data key="d0">容斥</data>
+      <data key="d1">category</data>
+      <data key="d2">行测/数量关系/容斥</data>
+      <data key="d3">行测</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="cat:行测/数量关系/几何">
+      <data key="d0">几何</data>
+      <data key="d1">category</data>
+      <data key="d2">行测/数量关系/几何</data>
+      <data key="d3">行测</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="cat:行测/数量关系/经济利润">
+      <data key="d0">经济利润</data>
+      <data key="d1">category</data>
+      <data key="d2">行测/数量关系/经济利润</data>
+      <data key="d3">行测</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="cat:行测/数量关系/年龄问题">
+      <data key="d0">年龄问题</data>
+      <data key="d1">category</data>
+      <data key="d2">行测/数量关系/年龄问题</data>
+      <data key="d3">行测</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="cat:行测/数量关系/鸡兔同笼">
+      <data key="d0">鸡兔同笼</data>
+      <data key="d1">category</data>
+      <data key="d2">行测/数量关系/鸡兔同笼</data>
+      <data key="d3">行测</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="cat:行测/数量关系/最值问题">
+      <data key="d0">最值问题</data>
+      <data key="d1">category</data>
+      <data key="d2">行测/数量关系/最值问题</data>
+      <data key="d3">行测</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="cat:行测/资料分析">
+      <data key="d0">资料分析</data>
+      <data key="d1">category</data>
+      <data key="d2">行测/资料分析</data>
+      <data key="d3">行测</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="cat:行测/资料分析/增长">
+      <data key="d0">增长</data>
+      <data key="d1">category</data>
+      <data key="d2">行测/资料分析/增长</data>
+      <data key="d3">行测</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="cat:行测/资料分析/增长/基期量">
+      <data key="d0">基期量</data>
+      <data key="d1">category</data>
+      <data key="d2">行测/资料分析/增长/基期量</data>
+      <data key="d3">行测</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="cat:行测/资料分析/增长/现期量">
+      <data key="d0">现期量</data>
+      <data key="d1">category</data>
+      <data key="d2">行测/资料分析/增长/现期量</data>
+      <data key="d3">行测</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="cat:行测/资料分析/增长/增长量">
+      <data key="d0">增长量</data>
+      <data key="d1">category</data>
+      <data key="d2">行测/资料分析/增长/增长量</data>
+      <data key="d3">行测</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="cat:行测/资料分析/增长/增长率">
+      <data key="d0">增长率</data>
+      <data key="d1">category</data>
+      <data key="d2">行测/资料分析/增长/增长率</data>
+      <data key="d3">行测</data>
+      <data key="d4">4</data>
+    </node>
+    <node id="cat:行测/资料分析/比重">
+      <data key="d0">比重</data>
+      <data key="d1">category</data>
+      <data key="d2">行测/资料分析/比重</data>
+      <data key="d3">行测</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="cat:行测/资料分析/平均数">
+      <data key="d0">平均数</data>
+      <data key="d1">category</data>
+      <data key="d2">行测/资料分析/平均数</data>
+      <data key="d3">行测</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="cat:行测/资料分析/倍数">
+      <data key="d0">倍数</data>
+      <data key="d1">category</data>
+      <data key="d2">行测/资料分析/倍数</data>
+      <data key="d3">行测</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="cat:行测/资料分析/百分点">
+      <data key="d0">百分点</data>
+      <data key="d1">category</data>
+      <data key="d2">行测/资料分析/百分点</data>
+      <data key="d3">行测</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="cat:行测/资料分析/隔年增长">
+      <data key="d0">隔年增长</data>
+      <data key="d1">category</data>
+      <data key="d2">行测/资料分析/隔年增长</data>
+      <data key="d3">行测</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="cat:行测/资料分析/混合增长率">
+      <data key="d0">混合增长率</data>
+      <data key="d1">category</data>
+      <data key="d2">行测/资料分析/混合增长率</data>
+      <data key="d3">行测</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="cat:行测/资料分析/综合分析">
+      <data key="d0">综合分析</data>
+      <data key="d1">category</data>
+      <data key="d2">行测/资料分析/综合分析</data>
+      <data key="d3">行测</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="cat:行测/常识判断">
+      <data key="d0">常识判断</data>
+      <data key="d1">category</data>
+      <data key="d2">行测/常识判断</data>
+      <data key="d3">行测</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="cat:行测/常识判断/政治">
+      <data key="d0">政治</data>
+      <data key="d1">category</data>
+      <data key="d2">行测/常识判断/政治</data>
+      <data key="d3">行测</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="cat:行测/常识判断/法律">
+      <data key="d0">法律</data>
+      <data key="d1">category</data>
+      <data key="d2">行测/常识判断/法律</data>
+      <data key="d3">行测</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="cat:行测/常识判断/经济">
+      <data key="d0">经济</data>
+      <data key="d1">category</data>
+      <data key="d2">行测/常识判断/经济</data>
+      <data key="d3">行测</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="cat:行测/常识判断/历史">
+      <data key="d0">历史</data>
+      <data key="d1">category</data>
+      <data key="d2">行测/常识判断/历史</data>
+      <data key="d3">行测</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="cat:行测/常识判断/地理">
+      <data key="d0">地理</data>
+      <data key="d1">category</data>
+      <data key="d2">行测/常识判断/地理</data>
+      <data key="d3">行测</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="cat:行测/常识判断/科技">
+      <data key="d0">科技</data>
+      <data key="d1">category</data>
+      <data key="d2">行测/常识判断/科技</data>
+      <data key="d3">行测</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="cat:行测/常识判断/文化">
+      <data key="d0">文化</data>
+      <data key="d1">category</data>
+      <data key="d2">行测/常识判断/文化</data>
+      <data key="d3">行测</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="cat:行测/常识判断/江苏省情">
+      <data key="d0">江苏省情</data>
+      <data key="d1">category</data>
+      <data key="d2">行测/常识判断/江苏省情</data>
+      <data key="d3">行测</data>
+      <data key="d4">3</data>
+    </node>
+    <node id="cat:申论">
+      <data key="d0">申论</data>
+      <data key="d1">category</data>
+      <data key="d2">申论</data>
+      <data key="d3">申论</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="cat:申论/归纳概括">
+      <data key="d0">归纳概括</data>
+      <data key="d1">category</data>
+      <data key="d2">申论/归纳概括</data>
+      <data key="d3">申论</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="cat:申论/综合分析">
+      <data key="d0">综合分析</data>
+      <data key="d1">category</data>
+      <data key="d2">申论/综合分析</data>
+      <data key="d3">申论</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="cat:申论/提出对策">
+      <data key="d0">提出对策</data>
+      <data key="d1">category</data>
+      <data key="d2">申论/提出对策</data>
+      <data key="d3">申论</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="cat:申论/应用文">
+      <data key="d0">应用文</data>
+      <data key="d1">category</data>
+      <data key="d2">申论/应用文</data>
+      <data key="d3">申论</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="cat:申论/大作文">
+      <data key="d0">大作文</data>
+      <data key="d1">category</data>
+      <data key="d2">申论/大作文</data>
+      <data key="d3">申论</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="cat:申论/公文写作">
+      <data key="d0">公文写作</data>
+      <data key="d1">category</data>
+      <data key="d2">申论/公文写作</data>
+      <data key="d3">申论</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="cat:申论/材料阅读">
+      <data key="d0">材料阅读</data>
+      <data key="d1">category</data>
+      <data key="d2">申论/材料阅读</data>
+      <data key="d3">申论</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="cat:申论/答题结构">
+      <data key="d0">答题结构</data>
+      <data key="d1">category</data>
+      <data key="d2">申论/答题结构</data>
+      <data key="d3">申论</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="cat:申论/答题语言">
+      <data key="d0">答题语言</data>
+      <data key="d1">category</data>
+      <data key="d2">申论/答题语言</data>
+      <data key="d3">申论</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="cat:申论/热点分析">
+      <data key="d0">热点分析</data>
+      <data key="d1">category</data>
+      <data key="d2">申论/热点分析</data>
+      <data key="d3">申论</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="cat:公基">
+      <data key="d0">公基</data>
+      <data key="d1">category</data>
+      <data key="d2">公基</data>
+      <data key="d3">公基</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="cat:公基/政治">
+      <data key="d0">政治</data>
+      <data key="d1">category</data>
+      <data key="d2">公基/政治</data>
+      <data key="d3">公基</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="cat:公基/法律">
+      <data key="d0">法律</data>
+      <data key="d1">category</data>
+      <data key="d2">公基/法律</data>
+      <data key="d3">公基</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="cat:公基/经济">
+      <data key="d0">经济</data>
+      <data key="d1">category</data>
+      <data key="d2">公基/经济</data>
+      <data key="d3">公基</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="cat:公基/管理">
+      <data key="d0">管理</data>
+      <data key="d1">category</data>
+      <data key="d2">公基/管理</data>
+      <data key="d3">公基</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="cat:公基/历史">
+      <data key="d0">历史</data>
+      <data key="d1">category</data>
+      <data key="d2">公基/历史</data>
+      <data key="d3">公基</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="cat:公基/地理">
+      <data key="d0">地理</data>
+      <data key="d1">category</data>
+      <data key="d2">公基/地理</data>
+      <data key="d3">公基</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="cat:公基/科技">
+      <data key="d0">科技</data>
+      <data key="d1">category</data>
+      <data key="d2">公基/科技</data>
+      <data key="d3">公基</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="cat:公基/文化">
+      <data key="d0">文化</data>
+      <data key="d1">category</data>
+      <data key="d2">公基/文化</data>
+      <data key="d3">公基</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="cat:公基/公文">
+      <data key="d0">公文</data>
+      <data key="d1">category</data>
+      <data key="d2">公基/公文</data>
+      <data key="d3">公基</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="cat:公基/行政管理">
+      <data key="d0">行政管理</data>
+      <data key="d1">category</data>
+      <data key="d2">公基/行政管理</data>
+      <data key="d3">公基</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="cat:江苏特色">
+      <data key="d0">江苏特色</data>
+      <data key="d1">category</data>
+      <data key="d2">江苏特色</data>
+      <data key="d3">江苏特色</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="cat:江苏特色/江苏省情">
+      <data key="d0">江苏省情</data>
+      <data key="d1">category</data>
+      <data key="d2">江苏特色/江苏省情</data>
+      <data key="d3">江苏特色</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="cat:江苏特色/江苏历史">
+      <data key="d0">江苏历史</data>
+      <data key="d1">category</data>
+      <data key="d2">江苏特色/江苏历史</data>
+      <data key="d3">江苏特色</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="cat:江苏特色/江苏文化">
+      <data key="d0">江苏文化</data>
+      <data key="d1">category</data>
+      <data key="d2">江苏特色/江苏文化</data>
+      <data key="d3">江苏特色</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="cat:江苏特色/江苏经济">
+      <data key="d0">江苏经济</data>
+      <data key="d1">category</data>
+      <data key="d2">江苏特色/江苏经济</data>
+      <data key="d3">江苏特色</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="cat:江苏特色/江苏政治">
+      <data key="d0">江苏政治</data>
+      <data key="d1">category</data>
+      <data key="d2">江苏特色/江苏政治</data>
+      <data key="d3">江苏特色</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="cat:江苏特色/江苏地理">
+      <data key="d0">江苏地理</data>
+      <data key="d1">category</data>
+      <data key="d2">江苏特色/江苏地理</data>
+      <data key="d3">江苏特色</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="cat:江苏特色/江苏产业">
+      <data key="d0">江苏产业</data>
+      <data key="d1">category</data>
+      <data key="d2">江苏特色/江苏产业</data>
+      <data key="d3">江苏特色</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="cat:江苏特色/江苏城市">
+      <data key="d0">江苏城市</data>
+      <data key="d1">category</data>
+      <data key="d2">江苏特色/江苏城市</data>
+      <data key="d3">江苏特色</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="cat:江苏特色/江苏发展战略">
+      <data key="d0">江苏发展战略</data>
+      <data key="d1">category</data>
+      <data key="d2">江苏特色/江苏发展战略</data>
+      <data key="d3">江苏特色</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="cat:江苏特色/江苏政策">
+      <data key="d0">江苏政策</data>
+      <data key="d1">category</data>
+      <data key="d2">江苏特色/江苏政策</data>
+      <data key="d3">江苏特色</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="cat:江苏特色/江苏时政">
+      <data key="d0">江苏时政</data>
+      <data key="d1">category</data>
+      <data key="d2">江苏特色/江苏时政</data>
+      <data key="d3">江苏特色</data>
+      <data key="d4">2</data>
+    </node>
+    <node id="xingce-ziliaofenxi-zengzhang-jiqiliangshiziliaofenxidejichugainian">
+      <data key="d0">基期量是资料分析的基础概念</data>
+      <data key="d1">knowledge</data>
+      <data key="d2">行测/资料分析/增长</data>
+      <data key="d5">concept</data>
+      <data key="d6">candidate</data>
+      <data key="d7">3</data>
+      <data key="d8">2</data>
+      <data key="d9">False</data>
+    </node>
+    <node id="xingce-ziliaofenxi-zengzhang-zengzhanglv">
+      <data key="d0">增长率</data>
+      <data key="d1">knowledge</data>
+      <data key="d2">行测/资料分析/增长</data>
+      <data key="d5">concept</data>
+      <data key="d6">published</data>
+      <data key="d7">5</data>
+      <data key="d8">2</data>
+      <data key="d9">False</data>
+    </node>
+    <node id="xingce-ziliaofenxi-zengzhang-zengzhangliang">
+      <data key="d0">增长量</data>
+      <data key="d1">knowledge</data>
+      <data key="d2">行测/资料分析/增长</data>
+      <data key="d5">concept</data>
+      <data key="d6">published</data>
+      <data key="d7">3</data>
+      <data key="d8">2</data>
+      <data key="d9">False</data>
+    </node>
+    <edge source="cat:行测/言语理解与表达" target="cat:行测">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="cat:行测/言语理解与表达/逻辑填空" target="cat:行测/言语理解与表达">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="cat:行测/言语理解与表达/片段阅读" target="cat:行测/言语理解与表达">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="cat:行测/言语理解与表达/语句表达" target="cat:行测/言语理解与表达">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="cat:行测/言语理解与表达/语篇阅读" target="cat:行测/言语理解与表达">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="cat:行测/判断推理" target="cat:行测">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="cat:行测/判断推理/图形推理" target="cat:行测/判断推理">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="cat:行测/判断推理/定义判断" target="cat:行测/判断推理">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="cat:行测/判断推理/类比推理" target="cat:行测/判断推理">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="cat:行测/判断推理/逻辑判断" target="cat:行测/判断推理">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="cat:行测/数量关系" target="cat:行测">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="cat:行测/数量关系/基础数学" target="cat:行测/数量关系">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="cat:行测/数量关系/数列" target="cat:行测/数量关系">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="cat:行测/数量关系/工程问题" target="cat:行测/数量关系">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="cat:行测/数量关系/行程问题" target="cat:行测/数量关系">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="cat:行测/数量关系/排列组合" target="cat:行测/数量关系">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="cat:行测/数量关系/概率" target="cat:行测/数量关系">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="cat:行测/数量关系/容斥" target="cat:行测/数量关系">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="cat:行测/数量关系/几何" target="cat:行测/数量关系">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="cat:行测/数量关系/经济利润" target="cat:行测/数量关系">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="cat:行测/数量关系/年龄问题" target="cat:行测/数量关系">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="cat:行测/数量关系/鸡兔同笼" target="cat:行测/数量关系">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="cat:行测/数量关系/最值问题" target="cat:行测/数量关系">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="cat:行测/资料分析" target="cat:行测">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="cat:行测/资料分析/增长" target="cat:行测/资料分析">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="cat:行测/资料分析/增长/基期量" target="cat:行测/资料分析/增长">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="cat:行测/资料分析/增长/现期量" target="cat:行测/资料分析/增长">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="cat:行测/资料分析/增长/增长量" target="cat:行测/资料分析/增长">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="cat:行测/资料分析/增长/增长率" target="cat:行测/资料分析/增长">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="cat:行测/资料分析/比重" target="cat:行测/资料分析">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="cat:行测/资料分析/平均数" target="cat:行测/资料分析">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="cat:行测/资料分析/倍数" target="cat:行测/资料分析">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="cat:行测/资料分析/百分点" target="cat:行测/资料分析">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="cat:行测/资料分析/隔年增长" target="cat:行测/资料分析">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="cat:行测/资料分析/混合增长率" target="cat:行测/资料分析">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="cat:行测/资料分析/综合分析" target="cat:行测/资料分析">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="cat:行测/常识判断" target="cat:行测">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="cat:行测/常识判断/政治" target="cat:行测/常识判断">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="cat:行测/常识判断/法律" target="cat:行测/常识判断">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="cat:行测/常识判断/经济" target="cat:行测/常识判断">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="cat:行测/常识判断/历史" target="cat:行测/常识判断">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="cat:行测/常识判断/地理" target="cat:行测/常识判断">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="cat:行测/常识判断/科技" target="cat:行测/常识判断">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="cat:行测/常识判断/文化" target="cat:行测/常识判断">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="cat:行测/常识判断/江苏省情" target="cat:行测/常识判断">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="cat:申论/归纳概括" target="cat:申论">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="cat:申论/综合分析" target="cat:申论">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="cat:申论/提出对策" target="cat:申论">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="cat:申论/应用文" target="cat:申论">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="cat:申论/大作文" target="cat:申论">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="cat:申论/公文写作" target="cat:申论">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="cat:申论/材料阅读" target="cat:申论">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="cat:申论/答题结构" target="cat:申论">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="cat:申论/答题语言" target="cat:申论">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="cat:申论/热点分析" target="cat:申论">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="cat:公基/政治" target="cat:公基">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="cat:公基/法律" target="cat:公基">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="cat:公基/经济" target="cat:公基">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="cat:公基/管理" target="cat:公基">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="cat:公基/历史" target="cat:公基">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="cat:公基/地理" target="cat:公基">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="cat:公基/科技" target="cat:公基">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="cat:公基/文化" target="cat:公基">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="cat:公基/公文" target="cat:公基">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="cat:公基/行政管理" target="cat:公基">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="cat:江苏特色/江苏省情" target="cat:江苏特色">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="cat:江苏特色/江苏历史" target="cat:江苏特色">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="cat:江苏特色/江苏文化" target="cat:江苏特色">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="cat:江苏特色/江苏经济" target="cat:江苏特色">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="cat:江苏特色/江苏政治" target="cat:江苏特色">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="cat:江苏特色/江苏地理" target="cat:江苏特色">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="cat:江苏特色/江苏产业" target="cat:江苏特色">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="cat:江苏特色/江苏城市" target="cat:江苏特色">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="cat:江苏特色/江苏发展战略" target="cat:江苏特色">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="cat:江苏特色/江苏政策" target="cat:江苏特色">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="cat:江苏特色/江苏时政" target="cat:江苏特色">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="xingce-ziliaofenxi-zengzhang-jiqiliangshiziliaofenxidejichugainian" target="cat:行测/资料分析/增长">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="xingce-ziliaofenxi-zengzhang-zengzhanglv" target="cat:行测/资料分析/增长">
+      <data key="d10">belongs_to</data>
+    </edge>
+    <edge source="xingce-ziliaofenxi-zengzhang-zengzhanglv" target="xingce-ziliaofenxi-zengzhang-zengzhangliang">
+      <data key="d10">related</data>
+    </edge>
+    <edge source="xingce-ziliaofenxi-zengzhang-zengzhangliang" target="cat:行测/资料分析/增长">
+      <data key="d10">belongs_to</data>
+    </edge>
+  </graph>
+</graphml>

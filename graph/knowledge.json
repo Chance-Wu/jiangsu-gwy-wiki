@@ -1,0 +1,1083 @@
+{
+  "meta": {
+    "nodes": 83,
+    "edges": 80
+  },
+  "nodes": [
+    {
+      "id": "cat:行测",
+      "label": "行测",
+      "kind": "category",
+      "category": "行测",
+      "subject": "行测",
+      "level": 1
+    },
+    {
+      "id": "cat:行测/言语理解与表达",
+      "label": "言语理解与表达",
+      "kind": "category",
+      "category": "行测/言语理解与表达",
+      "subject": "行测",
+      "level": 2
+    },
+    {
+      "id": "cat:行测/言语理解与表达/逻辑填空",
+      "label": "逻辑填空",
+      "kind": "category",
+      "category": "行测/言语理解与表达/逻辑填空",
+      "subject": "行测",
+      "level": 3
+    },
+    {
+      "id": "cat:行测/言语理解与表达/片段阅读",
+      "label": "片段阅读",
+      "kind": "category",
+      "category": "行测/言语理解与表达/片段阅读",
+      "subject": "行测",
+      "level": 3
+    },
+    {
+      "id": "cat:行测/言语理解与表达/语句表达",
+      "label": "语句表达",
+      "kind": "category",
+      "category": "行测/言语理解与表达/语句表达",
+      "subject": "行测",
+      "level": 3
+    },
+    {
+      "id": "cat:行测/言语理解与表达/语篇阅读",
+      "label": "语篇阅读",
+      "kind": "category",
+      "category": "行测/言语理解与表达/语篇阅读",
+      "subject": "行测",
+      "level": 3
+    },
+    {
+      "id": "cat:行测/判断推理",
+      "label": "判断推理",
+      "kind": "category",
+      "category": "行测/判断推理",
+      "subject": "行测",
+      "level": 2
+    },
+    {
+      "id": "cat:行测/判断推理/图形推理",
+      "label": "图形推理",
+      "kind": "category",
+      "category": "行测/判断推理/图形推理",
+      "subject": "行测",
+      "level": 3
+    },
+    {
+      "id": "cat:行测/判断推理/定义判断",
+      "label": "定义判断",
+      "kind": "category",
+      "category": "行测/判断推理/定义判断",
+      "subject": "行测",
+      "level": 3
+    },
+    {
+      "id": "cat:行测/判断推理/类比推理",
+      "label": "类比推理",
+      "kind": "category",
+      "category": "行测/判断推理/类比推理",
+      "subject": "行测",
+      "level": 3
+    },
+    {
+      "id": "cat:行测/判断推理/逻辑判断",
+      "label": "逻辑判断",
+      "kind": "category",
+      "category": "行测/判断推理/逻辑判断",
+      "subject": "行测",
+      "level": 3
+    },
+    {
+      "id": "cat:行测/数量关系",
+      "label": "数量关系",
+      "kind": "category",
+      "category": "行测/数量关系",
+      "subject": "行测",
+      "level": 2
+    },
+    {
+      "id": "cat:行测/数量关系/基础数学",
+      "label": "基础数学",
+      "kind": "category",
+      "category": "行测/数量关系/基础数学",
+      "subject": "行测",
+      "level": 3
+    },
+    {
+      "id": "cat:行测/数量关系/数列",
+      "label": "数列",
+      "kind": "category",
+      "category": "行测/数量关系/数列",
+      "subject": "行测",
+      "level": 3
+    },
+    {
+      "id": "cat:行测/数量关系/工程问题",
+      "label": "工程问题",
+      "kind": "category",
+      "category": "行测/数量关系/工程问题",
+      "subject": "行测",
+      "level": 3
+    },
+    {
+      "id": "cat:行测/数量关系/行程问题",
+      "label": "行程问题",
+      "kind": "category",
+      "category": "行测/数量关系/行程问题",
+      "subject": "行测",
+      "level": 3
+    },
+    {
+      "id": "cat:行测/数量关系/排列组合",
+      "label": "排列组合",
+      "kind": "category",
+      "category": "行测/数量关系/排列组合",
+      "subject": "行测",
+      "level": 3
+    },
+    {
+      "id": "cat:行测/数量关系/概率",
+      "label": "概率",
+      "kind": "category",
+      "category": "行测/数量关系/概率",
+      "subject": "行测",
+      "level": 3
+    },
+    {
+      "id": "cat:行测/数量关系/容斥",
+      "label": "容斥",
+      "kind": "category",
+      "category": "行测/数量关系/容斥",
+      "subject": "行测",
+      "level": 3
+    },
+    {
+      "id": "cat:行测/数量关系/几何",
+      "label": "几何",
+      "kind": "category",
+      "category": "行测/数量关系/几何",
+      "subject": "行测",
+      "level": 3
+    },
+    {
+      "id": "cat:行测/数量关系/经济利润",
+      "label": "经济利润",
+      "kind": "category",
+      "category": "行测/数量关系/经济利润",
+      "subject": "行测",
+      "level": 3
+    },
+    {
+      "id": "cat:行测/数量关系/年龄问题",
+      "label": "年龄问题",
+      "kind": "category",
+      "category": "行测/数量关系/年龄问题",
+      "subject": "行测",
+      "level": 3
+    },
+    {
+      "id": "cat:行测/数量关系/鸡兔同笼",
+      "label": "鸡兔同笼",
+      "kind": "category",
+      "category": "行测/数量关系/鸡兔同笼",
+      "subject": "行测",
+      "level": 3
+    },
+    {
+      "id": "cat:行测/数量关系/最值问题",
+      "label": "最值问题",
+      "kind": "category",
+      "category": "行测/数量关系/最值问题",
+      "subject": "行测",
+      "level": 3
+    },
+    {
+      "id": "cat:行测/资料分析",
+      "label": "资料分析",
+      "kind": "category",
+      "category": "行测/资料分析",
+      "subject": "行测",
+      "level": 2
+    },
+    {
+      "id": "cat:行测/资料分析/增长",
+      "label": "增长",
+      "kind": "category",
+      "category": "行测/资料分析/增长",
+      "subject": "行测",
+      "level": 3
+    },
+    {
+      "id": "cat:行测/资料分析/增长/基期量",
+      "label": "基期量",
+      "kind": "category",
+      "category": "行测/资料分析/增长/基期量",
+      "subject": "行测",
+      "level": 4
+    },
+    {
+      "id": "cat:行测/资料分析/增长/现期量",
+      "label": "现期量",
+      "kind": "category",
+      "category": "行测/资料分析/增长/现期量",
+      "subject": "行测",
+      "level": 4
+    },
+    {
+      "id": "cat:行测/资料分析/增长/增长量",
+      "label": "增长量",
+      "kind": "category",
+      "category": "行测/资料分析/增长/增长量",
+      "subject": "行测",
+      "level": 4
+    },
+    {
+      "id": "cat:行测/资料分析/增长/增长率",
+      "label": "增长率",
+      "kind": "category",
+      "category": "行测/资料分析/增长/增长率",
+      "subject": "行测",
+      "level": 4
+    },
+    {
+      "id": "cat:行测/资料分析/比重",
+      "label": "比重",
+      "kind": "category",
+      "category": "行测/资料分析/比重",
+      "subject": "行测",
+      "level": 3
+    },
+    {
+      "id": "cat:行测/资料分析/平均数",
+      "label": "平均数",
+      "kind": "category",
+      "category": "行测/资料分析/平均数",
+      "subject": "行测",
+      "level": 3
+    },
+    {
+      "id": "cat:行测/资料分析/倍数",
+      "label": "倍数",
+      "kind": "category",
+      "category": "行测/资料分析/倍数",
+      "subject": "行测",
+      "level": 3
+    },
+    {
+      "id": "cat:行测/资料分析/百分点",
+      "label": "百分点",
+      "kind": "category",
+      "category": "行测/资料分析/百分点",
+      "subject": "行测",
+      "level": 3
+    },
+    {
+      "id": "cat:行测/资料分析/隔年增长",
+      "label": "隔年增长",
+      "kind": "category",
+      "category": "行测/资料分析/隔年增长",
+      "subject": "行测",
+      "level": 3
+    },
+    {
+      "id": "cat:行测/资料分析/混合增长率",
+      "label": "混合增长率",
+      "kind": "category",
+      "category": "行测/资料分析/混合增长率",
+      "subject": "行测",
+      "level": 3
+    },
+    {
+      "id": "cat:行测/资料分析/综合分析",
+      "label": "综合分析",
+      "kind": "category",
+      "category": "行测/资料分析/综合分析",
+      "subject": "行测",
+      "level": 3
+    },
+    {
+      "id": "cat:行测/常识判断",
+      "label": "常识判断",
+      "kind": "category",
+      "category": "行测/常识判断",
+      "subject": "行测",
+      "level": 2
+    },
+    {
+      "id": "cat:行测/常识判断/政治",
+      "label": "政治",
+      "kind": "category",
+      "category": "行测/常识判断/政治",
+      "subject": "行测",
+      "level": 3
+    },
+    {
+      "id": "cat:行测/常识判断/法律",
+      "label": "法律",
+      "kind": "category",
+      "category": "行测/常识判断/法律",
+      "subject": "行测",
+      "level": 3
+    },
+    {
+      "id": "cat:行测/常识判断/经济",
+      "label": "经济",
+      "kind": "category",
+      "category": "行测/常识判断/经济",
+      "subject": "行测",
+      "level": 3
+    },
+    {
+      "id": "cat:行测/常识判断/历史",
+      "label": "历史",
+      "kind": "category",
+      "category": "行测/常识判断/历史",
+      "subject": "行测",
+      "level": 3
+    },
+    {
+      "id": "cat:行测/常识判断/地理",
+      "label": "地理",
+      "kind": "category",
+      "category": "行测/常识判断/地理",
+      "subject": "行测",
+      "level": 3
+    },
+    {
+      "id": "cat:行测/常识判断/科技",
+      "label": "科技",
+      "kind": "category",
+      "category": "行测/常识判断/科技",
+      "subject": "行测",
+      "level": 3
+    },
+    {
+      "id": "cat:行测/常识判断/文化",
+      "label": "文化",
+      "kind": "category",
+      "category": "行测/常识判断/文化",
+      "subject": "行测",
+      "level": 3
+    },
+    {
+      "id": "cat:行测/常识判断/江苏省情",
+      "label": "江苏省情",
+      "kind": "category",
+      "category": "行测/常识判断/江苏省情",
+      "subject": "行测",
+      "level": 3
+    },
+    {
+      "id": "cat:申论",
+      "label": "申论",
+      "kind": "category",
+      "category": "申论",
+      "subject": "申论",
+      "level": 1
+    },
+    {
+      "id": "cat:申论/归纳概括",
+      "label": "归纳概括",
+      "kind": "category",
+      "category": "申论/归纳概括",
+      "subject": "申论",
+      "level": 2
+    },
+    {
+      "id": "cat:申论/综合分析",
+      "label": "综合分析",
+      "kind": "category",
+      "category": "申论/综合分析",
+      "subject": "申论",
+      "level": 2
+    },
+    {
+      "id": "cat:申论/提出对策",
+      "label": "提出对策",
+      "kind": "category",
+      "category": "申论/提出对策",
+      "subject": "申论",
+      "level": 2
+    },
+    {
+      "id": "cat:申论/应用文",
+      "label": "应用文",
+      "kind": "category",
+      "category": "申论/应用文",
+      "subject": "申论",
+      "level": 2
+    },
+    {
+      "id": "cat:申论/大作文",
+      "label": "大作文",
+      "kind": "category",
+      "category": "申论/大作文",
+      "subject": "申论",
+      "level": 2
+    },
+    {
+      "id": "cat:申论/公文写作",
+      "label": "公文写作",
+      "kind": "category",
+      "category": "申论/公文写作",
+      "subject": "申论",
+      "level": 2
+    },
+    {
+      "id": "cat:申论/材料阅读",
+      "label": "材料阅读",
+      "kind": "category",
+      "category": "申论/材料阅读",
+      "subject": "申论",
+      "level": 2
+    },
+    {
+      "id": "cat:申论/答题结构",
+      "label": "答题结构",
+      "kind": "category",
+      "category": "申论/答题结构",
+      "subject": "申论",
+      "level": 2
+    },
+    {
+      "id": "cat:申论/答题语言",
+      "label": "答题语言",
+      "kind": "category",
+      "category": "申论/答题语言",
+      "subject": "申论",
+      "level": 2
+    },
+    {
+      "id": "cat:申论/热点分析",
+      "label": "热点分析",
+      "kind": "category",
+      "category": "申论/热点分析",
+      "subject": "申论",
+      "level": 2
+    },
+    {
+      "id": "cat:公基",
+      "label": "公基",
+      "kind": "category",
+      "category": "公基",
+      "subject": "公基",
+      "level": 1
+    },
+    {
+      "id": "cat:公基/政治",
+      "label": "政治",
+      "kind": "category",
+      "category": "公基/政治",
+      "subject": "公基",
+      "level": 2
+    },
+    {
+      "id": "cat:公基/法律",
+      "label": "法律",
+      "kind": "category",
+      "category": "公基/法律",
+      "subject": "公基",
+      "level": 2
+    },
+    {
+      "id": "cat:公基/经济",
+      "label": "经济",
+      "kind": "category",
+      "category": "公基/经济",
+      "subject": "公基",
+      "level": 2
+    },
+    {
+      "id": "cat:公基/管理",
+      "label": "管理",
+      "kind": "category",
+      "category": "公基/管理",
+      "subject": "公基",
+      "level": 2
+    },
+    {
+      "id": "cat:公基/历史",
+      "label": "历史",
+      "kind": "category",
+      "category": "公基/历史",
+      "subject": "公基",
+      "level": 2
+    },
+    {
+      "id": "cat:公基/地理",
+      "label": "地理",
+      "kind": "category",
+      "category": "公基/地理",
+      "subject": "公基",
+      "level": 2
+    },
+    {
+      "id": "cat:公基/科技",
+      "label": "科技",
+      "kind": "category",
+      "category": "公基/科技",
+      "subject": "公基",
+      "level": 2
+    },
+    {
+      "id": "cat:公基/文化",
+      "label": "文化",
+      "kind": "category",
+      "category": "公基/文化",
+      "subject": "公基",
+      "level": 2
+    },
+    {
+      "id": "cat:公基/公文",
+      "label": "公文",
+      "kind": "category",
+      "category": "公基/公文",
+      "subject": "公基",
+      "level": 2
+    },
+    {
+      "id": "cat:公基/行政管理",
+      "label": "行政管理",
+      "kind": "category",
+      "category": "公基/行政管理",
+      "subject": "公基",
+      "level": 2
+    },
+    {
+      "id": "cat:江苏特色",
+      "label": "江苏特色",
+      "kind": "category",
+      "category": "江苏特色",
+      "subject": "江苏特色",
+      "level": 1
+    },
+    {
+      "id": "cat:江苏特色/江苏省情",
+      "label": "江苏省情",
+      "kind": "category",
+      "category": "江苏特色/江苏省情",
+      "subject": "江苏特色",
+      "level": 2
+    },
+    {
+      "id": "cat:江苏特色/江苏历史",
+      "label": "江苏历史",
+      "kind": "category",
+      "category": "江苏特色/江苏历史",
+      "subject": "江苏特色",
+      "level": 2
+    },
+    {
+      "id": "cat:江苏特色/江苏文化",
+      "label": "江苏文化",
+      "kind": "category",
+      "category": "江苏特色/江苏文化",
+      "subject": "江苏特色",
+      "level": 2
+    },
+    {
+      "id": "cat:江苏特色/江苏经济",
+      "label": "江苏经济",
+      "kind": "category",
+      "category": "江苏特色/江苏经济",
+      "subject": "江苏特色",
+      "level": 2
+    },
+    {
+      "id": "cat:江苏特色/江苏政治",
+      "label": "江苏政治",
+      "kind": "category",
+      "category": "江苏特色/江苏政治",
+      "subject": "江苏特色",
+      "level": 2
+    },
+    {
+      "id": "cat:江苏特色/江苏地理",
+      "label": "江苏地理",
+      "kind": "category",
+      "category": "江苏特色/江苏地理",
+      "subject": "江苏特色",
+      "level": 2
+    },
+    {
+      "id": "cat:江苏特色/江苏产业",
+      "label": "江苏产业",
+      "kind": "category",
+      "category": "江苏特色/江苏产业",
+      "subject": "江苏特色",
+      "level": 2
+    },
+    {
+      "id": "cat:江苏特色/江苏城市",
+      "label": "江苏城市",
+      "kind": "category",
+      "category": "江苏特色/江苏城市",
+      "subject": "江苏特色",
+      "level": 2
+    },
+    {
+      "id": "cat:江苏特色/江苏发展战略",
+      "label": "江苏发展战略",
+      "kind": "category",
+      "category": "江苏特色/江苏发展战略",
+      "subject": "江苏特色",
+      "level": 2
+    },
+    {
+      "id": "cat:江苏特色/江苏政策",
+      "label": "江苏政策",
+      "kind": "category",
+      "category": "江苏特色/江苏政策",
+      "subject": "江苏特色",
+      "level": 2
+    },
+    {
+      "id": "cat:江苏特色/江苏时政",
+      "label": "江苏时政",
+      "kind": "category",
+      "category": "江苏特色/江苏时政",
+      "subject": "江苏特色",
+      "level": 2
+    },
+    {
+      "id": "xingce-ziliaofenxi-zengzhang-jiqiliangshiziliaofenxidejichugainian",
+      "label": "基期量是资料分析的基础概念",
+      "kind": "knowledge",
+      "category": "行测/资料分析/增长",
+      "type": "concept",
+      "status": "candidate",
+      "importance": 3,
+      "difficulty": 2,
+      "verified": false
+    },
+    {
+      "id": "xingce-ziliaofenxi-zengzhang-zengzhanglv",
+      "label": "增长率",
+      "kind": "knowledge",
+      "category": "行测/资料分析/增长",
+      "type": "concept",
+      "status": "published",
+      "importance": 5,
+      "difficulty": 2,
+      "verified": false
+    },
+    {
+      "id": "xingce-ziliaofenxi-zengzhang-zengzhangliang",
+      "label": "增长量",
+      "kind": "knowledge",
+      "category": "行测/资料分析/增长",
+      "type": "concept",
+      "status": "published",
+      "importance": 3,
+      "difficulty": 2,
+      "verified": false
+    }
+  ],
+  "edges": [
+    {
+      "source": "cat:行测/言语理解与表达",
+      "target": "cat:行测",
+      "type": "belongs_to"
+    },
+    {
+      "source": "cat:行测/言语理解与表达/逻辑填空",
+      "target": "cat:行测/言语理解与表达",
+      "type": "belongs_to"
+    },
+    {
+      "source": "cat:行测/言语理解与表达/片段阅读",
+      "target": "cat:行测/言语理解与表达",
+      "type": "belongs_to"
+    },
+    {
+      "source": "cat:行测/言语理解与表达/语句表达",
+      "target": "cat:行测/言语理解与表达",
+      "type": "belongs_to"
+    },
+    {
+      "source": "cat:行测/言语理解与表达/语篇阅读",
+      "target": "cat:行测/言语理解与表达",
+      "type": "belongs_to"
+    },
+    {
+      "source": "cat:行测/判断推理",
+      "target": "cat:行测",
+      "type": "belongs_to"
+    },
+    {
+      "source": "cat:行测/判断推理/图形推理",
+      "target": "cat:行测/判断推理",
+      "type": "belongs_to"
+    },
+    {
+      "source": "cat:行测/判断推理/定义判断",
+      "target": "cat:行测/判断推理",
+      "type": "belongs_to"
+    },
+    {
+      "source": "cat:行测/判断推理/类比推理",
+      "target": "cat:行测/判断推理",
+      "type": "belongs_to"
+    },
+    {
+      "source": "cat:行测/判断推理/逻辑判断",
+      "target": "cat:行测/判断推理",
+      "type": "belongs_to"
+    },
+    {
+      "source": "cat:行测/数量关系",
+      "target": "cat:行测",
+      "type": "belongs_to"
+    },
+    {
+      "source": "cat:行测/数量关系/基础数学",
+      "target": "cat:行测/数量关系",
+      "type": "belongs_to"
+    },
+    {
+      "source": "cat:行测/数量关系/数列",
+      "target": "cat:行测/数量关系",
+      "type": "belongs_to"
+    },
+    {
+      "source": "cat:行测/数量关系/工程问题",
+      "target": "cat:行测/数量关系",
+      "type": "belongs_to"
+    },
+    {
+      "source": "cat:行测/数量关系/行程问题",
+      "target": "cat:行测/数量关系",
+      "type": "belongs_to"
+    },
+    {
+      "source": "cat:行测/数量关系/排列组合",
+      "target": "cat:行测/数量关系",
+      "type": "belongs_to"
+    },
+    {
+      "source": "cat:行测/数量关系/概率",
+      "target": "cat:行测/数量关系",
+      "type": "belongs_to"
+    },
+    {
+      "source": "cat:行测/数量关系/容斥",
+      "target": "cat:行测/数量关系",
+      "type": "belongs_to"
+    },
+    {
+      "source": "cat:行测/数量关系/几何",
+      "target": "cat:行测/数量关系",
+      "type": "belongs_to"
+    },
+    {
+      "source": "cat:行测/数量关系/经济利润",
+      "target": "cat:行测/数量关系",
+      "type": "belongs_to"
+    },
+    {
+      "source": "cat:行测/数量关系/年龄问题",
+      "target": "cat:行测/数量关系",
+      "type": "belongs_to"
+    },
+    {
+      "source": "cat:行测/数量关系/鸡兔同笼",
+      "target": "cat:行测/数量关系",
+      "type": "belongs_to"
+    },
+    {
+      "source": "cat:行测/数量关系/最值问题",
+      "target": "cat:行测/数量关系",
+      "type": "belongs_to"
+    },
+    {
+      "source": "cat:行测/资料分析",
+      "target": "cat:行测",
+      "type": "belongs_to"
+    },
+    {
+      "source": "cat:行测/资料分析/增长",
+      "target": "cat:行测/资料分析",
+      "type": "belongs_to"
+    },
+    {
+      "source": "cat:行测/资料分析/增长/基期量",
+      "target": "cat:行测/资料分析/增长",
+      "type": "belongs_to"
+    },
+    {
+      "source": "cat:行测/资料分析/增长/现期量",
+      "target": "cat:行测/资料分析/增长",
+      "type": "belongs_to"
+    },
+    {
+      "source": "cat:行测/资料分析/增长/增长量",
+      "target": "cat:行测/资料分析/增长",
+      "type": "belongs_to"
+    },
+    {
+      "source": "cat:行测/资料分析/增长/增长率",
+      "target": "cat:行测/资料分析/增长",
+      "type": "belongs_to"
+    },
+    {
+      "source": "cat:行测/资料分析/比重",
+      "target": "cat:行测/资料分析",
+      "type": "belongs_to"
+    },
+    {
+      "source": "cat:行测/资料分析/平均数",
+      "target": "cat:行测/资料分析",
+      "type": "belongs_to"
+    },
+    {
+      "source": "cat:行测/资料分析/倍数",
+      "target": "cat:行测/资料分析",
+      "type": "belongs_to"
+    },
+    {
+      "source": "cat:行测/资料分析/百分点",
+      "target": "cat:行测/资料分析",
+      "type": "belongs_to"
+    },
+    {
+      "source": "cat:行测/资料分析/隔年增长",
+      "target": "cat:行测/资料分析",
+      "type": "belongs_to"
+    },
+    {
+      "source": "cat:行测/资料分析/混合增长率",
+      "target": "cat:行测/资料分析",
+      "type": "belongs_to"
+    },
+    {
+      "source": "cat:行测/资料分析/综合分析",
+      "target": "cat:行测/资料分析",
+      "type": "belongs_to"
+    },
+    {
+      "source": "cat:行测/常识判断",
+      "target": "cat:行测",
+      "type": "belongs_to"
+    },
+    {
+      "source": "cat:行测/常识判断/政治",
+      "target": "cat:行测/常识判断",
+      "type": "belongs_to"
+    },
+    {
+      "source": "cat:行测/常识判断/法律",
+      "target": "cat:行测/常识判断",
+      "type": "belongs_to"
+    },
+    {
+      "source": "cat:行测/常识判断/经济",
+      "target": "cat:行测/常识判断",
+      "type": "belongs_to"
+    },
+    {
+      "source": "cat:行测/常识判断/历史",
+      "target": "cat:行测/常识判断",
+      "type": "belongs_to"
+    },
+    {
+      "source": "cat:行测/常识判断/地理",
+      "target": "cat:行测/常识判断",
+      "type": "belongs_to"
+    },
+    {
+      "source": "cat:行测/常识判断/科技",
+      "target": "cat:行测/常识判断",
+      "type": "belongs_to"
+    },
+    {
+      "source": "cat:行测/常识判断/文化",
+      "target": "cat:行测/常识判断",
+      "type": "belongs_to"
+    },
+    {
+      "source": "cat:行测/常识判断/江苏省情",
+      "target": "cat:行测/常识判断",
+      "type": "belongs_to"
+    },
+    {
+      "source": "cat:申论/归纳概括",
+      "target": "cat:申论",
+      "type": "belongs_to"
+    },
+    {
+      "source": "cat:申论/综合分析",
+      "target": "cat:申论",
+      "type": "belongs_to"
+    },
+    {
+      "source": "cat:申论/提出对策",
+      "target": "cat:申论",
+      "type": "belongs_to"
+    },
+    {
+      "source": "cat:申论/应用文",
+      "target": "cat:申论",
+      "type": "belongs_to"
+    },
+    {
+      "source": "cat:申论/大作文",
+      "target": "cat:申论",
+      "type": "belongs_to"
+    },
+    {
+      "source": "cat:申论/公文写作",
+      "target": "cat:申论",
+      "type": "belongs_to"
+    },
+    {
+      "source": "cat:申论/材料阅读",
+      "target": "cat:申论",
+      "type": "belongs_to"
+    },
+    {
+      "source": "cat:申论/答题结构",
+      "target": "cat:申论",
+      "type": "belongs_to"
+    },
+    {
+      "source": "cat:申论/答题语言",
+      "target": "cat:申论",
+      "type": "belongs_to"
+    },
+    {
+      "source": "cat:申论/热点分析",
+      "target": "cat:申论",
+      "type": "belongs_to"
+    },
+    {
+      "source": "cat:公基/政治",
+      "target": "cat:公基",
+      "type": "belongs_to"
+    },
+    {
+      "source": "cat:公基/法律",
+      "target": "cat:公基",
+      "type": "belongs_to"
+    },
+    {
+      "source": "cat:公基/经济",
+      "target": "cat:公基",
+      "type": "belongs_to"
+    },
+    {
+      "source": "cat:公基/管理",
+      "target": "cat:公基",
+      "type": "belongs_to"
+    },
+    {
+      "source": "cat:公基/历史",
+      "target": "cat:公基",
+      "type": "belongs_to"
+    },
+    {
+      "source": "cat:公基/地理",
+      "target": "cat:公基",
+      "type": "belongs_to"
+    },
+    {
+      "source": "cat:公基/科技",
+      "target": "cat:公基",
+      "type": "belongs_to"
+    },
+    {
+      "source": "cat:公基/文化",
+      "target": "cat:公基",
+      "type": "belongs_to"
+    },
+    {
+      "source": "cat:公基/公文",
+      "target": "cat:公基",
+      "type": "belongs_to"
+    },
+    {
+      "source": "cat:公基/行政管理",
+      "target": "cat:公基",
+      "type": "belongs_to"
+    },
+    {
+      "source": "cat:江苏特色/江苏省情",
+      "target": "cat:江苏特色",
+      "type": "belongs_to"
+    },
+    {
+      "source": "cat:江苏特色/江苏历史",
+      "target": "cat:江苏特色",
+      "type": "belongs_to"
+    },
+    {
+      "source": "cat:江苏特色/江苏文化",
+      "target": "cat:江苏特色",
+      "type": "belongs_to"
+    },
+    {
+      "source": "cat:江苏特色/江苏经济",
+      "target": "cat:江苏特色",
+      "type": "belongs_to"
+    },
+    {
+      "source": "cat:江苏特色/江苏政治",
+      "target": "cat:江苏特色",
+      "type": "belongs_to"
+    },
+    {
+      "source": "cat:江苏特色/江苏地理",
+      "target": "cat:江苏特色",
+      "type": "belongs_to"
+    },
+    {
+      "source": "cat:江苏特色/江苏产业",
+      "target": "cat:江苏特色",
+      "type": "belongs_to"
+    },
+    {
+      "source": "cat:江苏特色/江苏城市",
+      "target": "cat:江苏特色",
+      "type": "belongs_to"
+    },
+    {
+      "source": "cat:江苏特色/江苏发展战略",
+      "target": "cat:江苏特色",
+      "type": "belongs_to"
+    },
+    {
+      "source": "cat:江苏特色/江苏政策",
+      "target": "cat:江苏特色",
+      "type": "belongs_to"
+    },
+    {
+      "source": "cat:江苏特色/江苏时政",
+      "target": "cat:江苏特色",
+      "type": "belongs_to"
+    },
+    {
+      "source": "xingce-ziliaofenxi-zengzhang-jiqiliangshiziliaofenxidejichugainian",
+      "target": "cat:行测/资料分析/增长",
+      "type": "belongs_to"
+    },
+    {
+      "source": "xingce-ziliaofenxi-zengzhang-zengzhanglv",
+      "target": "cat:行测/资料分析/增长",
+      "type": "belongs_to"
+    },
+    {
+      "source": "xingce-ziliaofenxi-zengzhang-zengzhanglv",
+      "target": "xingce-ziliaofenxi-zengzhang-zengzhangliang",
+      "type": "related"
+    },
+    {
+      "source": "xingce-ziliaofenxi-zengzhang-zengzhangliang",
+      "target": "cat:行测/资料分析/增长",
+      "type": "belongs_to"
+    }
+  ]
+}

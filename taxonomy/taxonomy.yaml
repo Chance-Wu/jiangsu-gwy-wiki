@@ -1,0 +1,17 @@
+# 江苏省考知识分类体系 —— 注册表（PROJECT_PLAN.md 第 7 节）
+#
+# 一级分类固定为：行测 / 申论 / 公基 / 江苏特色
+# 稳定分类原则（第 3.5 节）：顶层分类不可由 AI 修改，扩展只能在既有节点下新增。
+subjects:
+  行测:
+    file: 行测.yaml
+    description: 行政职业能力测验
+  申论:
+    file: 申论.yaml
+    description: 申论
+  公基:
+    file: 公基.yaml
+    description: 公共基础知识
+  江苏特色:
+    file: 江苏特色.yaml
+    description: 江苏省情、江苏政策、江苏时政等地方知识
