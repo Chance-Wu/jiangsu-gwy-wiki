@@ -78,6 +78,37 @@ class EventStatus(str, Enum):
     FAILED = "failed"
 
 
+class QuestionType(str, Enum):
+    """题型（第 19 节）。"""
+
+    SINGLE = "single"  # 单选题
+    MULTIPLE = "multiple"  # 多选题
+    JUDGEMENT = "judgement"  # 判断题
+    FILL = "fill"  # 填空题
+    ESSAY = "essay"  # 主观题（申论）
+    COMPREHENSIVE = "comprehensive"  # 综合题
+
+
+class MistakeType(str, Enum):
+    """错误类型（第 20 节）。"""
+
+    CONCEPT_ERROR = "concept_error"
+    FORMULA_ERROR = "formula_error"
+    CALCULATION_ERROR = "calculation_error"
+    READING_ERROR = "reading_error"
+    LOGIC_ERROR = "logic_error"
+    CARELESS = "careless"
+    TIME_MANAGEMENT = "time_management"
+    UNKNOWN = "unknown"
+
+
+class ReviewResult(str, Enum):
+    """复习结果。"""
+
+    CORRECT = "correct"
+    WRONG = "wrong"
+
+
 class Permission(str, Enum):
     """AI 操作权限（第 64 节）。"""
 

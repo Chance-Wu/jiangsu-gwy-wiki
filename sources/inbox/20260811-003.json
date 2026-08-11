@@ -1,0 +1,14 @@
+{
+  "event_id": "20260811-003",
+  "source": "cli",
+  "event_type": "mistake_created",
+  "session_id": "",
+  "timestamp": "2026-08-11T21:44:33",
+  "content": "把现期量当成基期量直接乘了增长率",
+  "metadata": {
+    "mistake_id": "ms-20260811-003",
+    "question_id": "q2024-001",
+    "knowledge_id": "增长率"
+  },
+  "status": "processed"
+}

@@ -7,6 +7,7 @@ from typing import Any
 from pydantic import BaseModel, Field, field_validator
 
 from app.core.enums import KnowledgeStatus, KnowledgeType, RelationType
+from app.models.review import MasteryInfo
 
 # Markdown Frontmatter 中出现的字段（用于校验），见 PROJECT_PLAN.md 第 13 节
 KNOWLEDGE_FRONTMATTER_FIELDS = {
@@ -24,6 +25,7 @@ KNOWLEDGE_FRONTMATTER_FIELDS = {
     "updated_at",
     "related",
     "relations",
+    "mastery",
     "summary",
     "source",
     "generated_by",
@@ -59,6 +61,7 @@ class Knowledge(BaseModel):
     updated_at: str = ""
     related: list[str] = Field(default_factory=list)  # 关联知识（标题或 slug）
     relations: list[RelationRef] = Field(default_factory=list)  # 显式类型化关系
+    mastery: MasteryInfo | None = None  # 掌握度（第 21 节），复习/错题后动态更新
     file_path: str = ""  # 相对 knowledge/ 的路径，不入 frontmatter
 
     @field_validator("category", "tags", "related", mode="before")

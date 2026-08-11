@@ -12,6 +12,7 @@ from rich.table import Table
 from app import __version__
 from app.cli import graph as graph_cmd
 from app.cli import knowledge as knowledge_cmd
+from app.cli import mistake as mistake_cmd
 from app.cli import question as question_cmd
 from app.cli import review as review_cmd
 from app.cli import stats as stats_cmd
@@ -35,8 +36,9 @@ console = Console()
 
 app.add_typer(knowledge_cmd.app, name="knowledge", help="知识点管理")
 app.add_typer(graph_cmd.app, name="graph", help="知识图谱")
-app.add_typer(question_cmd.app, name="question", help="题库（V1）")
-app.add_typer(review_cmd.app, name="review", help="复习（V1）")
+app.add_typer(question_cmd.app, name="question", help="题库")
+app.add_typer(mistake_cmd.app, name="mistake", help="错题")
+app.add_typer(review_cmd.app, name="review", help="复习与掌握度")
 
 
 def _version_callback(value: bool) -> None:

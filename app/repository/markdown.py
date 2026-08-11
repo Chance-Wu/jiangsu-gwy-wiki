@@ -79,13 +79,15 @@ class MarkdownRepository:
         return None
 
     def _parse(self, md_path: Path) -> Knowledge | None:
-        post = frontmatter.load(md_path)
-        if not post.metadata:
+        # 用 frontmatter.parse 而非 load：Post 的 content 参数与 frontmatter 的
+        # content 字段冲突（python-frontmatter 限制）
+        metadata, content = frontmatter.parse(md_path.read_text(encoding="utf-8"))
+        if not metadata:
             return None  # 无 frontmatter 的文件不索引（validate 会报告）
-        metadata = dict(post.metadata)
+        metadata = dict(metadata)
         metadata.setdefault("id", slugify(metadata.get("title", md_path.stem)))
         knowledge = Knowledge.model_validate(metadata)
-        knowledge.content = post.content
+        knowledge.content = content
         knowledge.file_path = self.relative(md_path)
         return knowledge
 

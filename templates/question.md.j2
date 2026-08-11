@@ -1,3 +1,20 @@
-# 题目 {{ id }}
+# 题目 {{ q.id }}
 
-<!-- V1（PROJECT_PLAN.md Milestone 5）启用：题目以 Markdown 形式落盘，SQLite 仅做索引。 -->
+> {{ q.year }}年{{ q.province }} · {{ q.subject }} · {{ q.module or '—' }} · 难度 {{ q.difficulty }}/5
+
+## 题干
+
+{{ q.content }}
+
+## 答案
+
+<details>
+<summary>查看答案</summary>
+
+{{ q.answer }}
+
+</details>
+
+## 解析
+
+{{ q.analysis }}

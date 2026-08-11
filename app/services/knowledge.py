@@ -23,6 +23,8 @@ from app.llm.client import LLMClient
 from app.models.knowledge import Knowledge, KnowledgeCandidate, RelationRef
 from app.models.relation import KnowledgeRelation
 from app.repository.markdown import MarkdownRepository
+from app.repository.mistake import MistakeRepository
+from app.repository.question import QuestionRepository
 from app.repository.sqlite import SqliteRepository
 from app.services.graph import GraphService
 from app.services.taxonomy import TaxonomyStore
@@ -331,13 +333,19 @@ class KnowledgeService:
     def rebuild(self) -> None:
         """从 Markdown + Inbox 重建 SQLite 索引与图谱（第 56/68 节）。"""
         knowledges = self.markdown.get_all()
+        questions = QuestionRepository(self.settings).get_all()
+        mistakes = MistakeRepository(self.settings).get_all()
         events = [event for _, event in InboxStore(self.settings).list()]
-        self.sqlite.rebuild_index(self.taxonomy.categories, knowledges, events)
+        self.sqlite.rebuild_index(
+            self.taxonomy.categories, knowledges, questions, mistakes, events
+        )
         graph_service = GraphService(self.sqlite, self.taxonomy, self.settings)
         graph = graph_service.build()
         logger.info(
-            "rebuild done: %d knowledge, graph %d nodes / %d edges",
+            "rebuild done: %d knowledge, %d questions, %d mistakes, graph %d nodes / %d edges",
             len(knowledges),
+            len(questions),
+            len(mistakes),
             graph.number_of_nodes(),
             graph.number_of_edges(),
         )

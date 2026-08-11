@@ -23,11 +23,17 @@ from app.models.db import (
     EventORM,
     KnowledgeORM,
     KnowledgeRelationORM,
+    MistakeORM,
+    QuestionORM,
+    ReviewRecordORM,
     TagORM,
 )
 from app.models.event import KnowledgeEvent
 from app.models.knowledge import Knowledge
+from app.models.mistake import Mistake
+from app.models.question import Question
 from app.models.relation import KnowledgeRelation
+from app.models.review import ReviewRecord
 
 logger = logging.getLogger("gwyiki.sqlite")
 
@@ -80,9 +86,14 @@ class SqliteRepository:
         self,
         categories: list[Category],
         knowledges: list[Knowledge],
-        events: list[KnowledgeEvent],
+        questions: list[Question] | None = None,
+        mistakes: list[Mistake] | None = None,
+        events: list[KnowledgeEvent] | None = None,
     ) -> None:
         """从 Markdown（+Inbox）全量重建索引。幂等，可随时重复执行。"""
+        questions = questions or []
+        mistakes = mistakes or []
+        events = events or []
         # 释放连接池：外部可能已删除/替换数据库文件（第 68 节恢复流程）
         self.engine.dispose()
         with self.engine.begin() as conn:
@@ -188,6 +199,50 @@ class SqliteRepository:
                     )
                 )
 
+            # 题目索引（第 52 节）
+            import json as _json
+
+            for q in questions:
+                session.add(
+                    QuestionORM(
+                        qid=q.id,
+                        year=q.year,
+                        province=q.province,
+                        subject=q.subject,
+                        module=q.module,
+                        category_id=path_to_id.get(q.category_path),
+                        question_type=q.question_type.value,
+                        difficulty=q.difficulty,
+                        content=q.content,
+                        answer=q.answer,
+                        analysis=q.analysis,
+                        source=q.source,
+                        knowledge=_json.dumps(q.knowledge, ensure_ascii=False),
+                        file_path=q.file_path,
+                        created_at=q.created_at,
+                        updated_at=q.updated_at,
+                    )
+                )
+
+            # 错题索引（第 53 节）
+            for m in mistakes:
+                session.add(
+                    MistakeORM(
+                        mid=m.id,
+                        question_id=m.question_id,
+                        knowledge_id=m.knowledge_id,
+                        mistake_type=m.mistake_type.value,
+                        reason=m.reason,
+                        correction=m.correction,
+                        review_count=m.review_count,
+                        resolved=m.resolved,
+                        subject=m.subject,
+                        file_path=m.file_path,
+                        created_at=m.created_at,
+                        updated_at=m.updated_at,
+                    )
+                )
+
         if self._fts_available and fts_rows:
             with self.engine.begin() as conn:
                 conn.execute(
@@ -210,10 +265,12 @@ class SqliteRepository:
                     ],
                 )
         logger.info(
-            "rebuilt index: %d knowledge, %d categories, %d relations, %d events",
+            "rebuilt index: %d knowledge, %d categories, %d relations, %d questions, %d mistakes, %d events",
             len(knowledges),
             len(categories),
             len(seen),
+            len(questions),
+            len(mistakes),
             len(events),
         )
 
@@ -405,6 +462,104 @@ class SqliteRepository:
                 for e in query.all()
             ]
 
+    # ---------- 题目 / 错题查询 ----------
+
+    def list_questions(self, subject: str | None = None, year: int | None = None) -> list[Question]:
+        import json as _json
+
+        with Session(self.engine) as session:
+            query = session.query(QuestionORM).order_by(QuestionORM.qid)
+            if subject:
+                query = query.filter(QuestionORM.subject == subject)
+            if year:
+                query = query.filter(QuestionORM.year == year)
+            result: list[Question] = []
+            for q in query.all():
+                try:
+                    knowledge = _json.loads(q.knowledge or "[]")
+                except ValueError:  # pragma: no cover
+                    knowledge = []
+                result.append(
+                    Question(
+                        id=q.qid,
+                        year=q.year,
+                        province=q.province,
+                        subject=q.subject,
+                        module=q.module,
+                        category=q.category.path.split("/") if q.category else [],
+                        question_type=q.question_type,
+                        difficulty=q.difficulty,
+                        content=q.content,
+                        answer=q.answer,
+                        analysis=q.analysis,
+                        source=q.source,
+                        knowledge=knowledge,
+                        created_at=q.created_at,
+                        updated_at=q.updated_at,
+                        file_path=q.file_path,
+                    )
+                )
+            return result
+
+    def list_mistakes(self, resolved: bool | None = None) -> list[Mistake]:
+        with Session(self.engine) as session:
+            query = session.query(MistakeORM).order_by(MistakeORM.id.desc())
+            if resolved is not None:
+                query = query.filter(MistakeORM.resolved == resolved)
+            return [
+                Mistake(
+                    id=m.mid,
+                    question_id=m.question_id,
+                    knowledge_id=m.knowledge_id,
+                    mistake_type=m.mistake_type,
+                    reason=m.reason,
+                    correction=m.correction,
+                    review_count=m.review_count,
+                    resolved=m.resolved,
+                    subject=m.subject,
+                    created_at=m.created_at,
+                    updated_at=m.updated_at,
+                    file_path=m.file_path,
+                )
+                for m in query.all()
+            ]
+
+    # ---------- 复习记录（第 54 节，历史统计） ----------
+
+    def insert_review_record(self, record: ReviewRecord) -> None:
+        with Session(self.engine) as session, session.begin():
+            session.add(
+                ReviewRecordORM(
+                    knowledge_id=record.knowledge_id,
+                    review_date=record.review_date,
+                    result=record.result.value,
+                    confidence=record.confidence,
+                    duration=record.duration,
+                    created_at=record.created_at,
+                )
+            )
+
+    def list_review_records(
+        self, knowledge_id: str | None = None, limit: int = 200
+    ) -> list[ReviewRecord]:
+        with Session(self.engine) as session:
+            query = session.query(ReviewRecordORM).order_by(ReviewRecordORM.id.desc())
+            if knowledge_id:
+                query = query.filter(ReviewRecordORM.knowledge_id == knowledge_id)
+            query = query.limit(limit)
+            return [
+                ReviewRecord(
+                    id=r.id,
+                    knowledge_id=r.knowledge_id,
+                    review_date=r.review_date,
+                    result=r.result,
+                    confidence=r.confidence,
+                    duration=r.duration,
+                    created_at=r.created_at,
+                )
+                for r in query.all()
+            ]
+
     # ---------- 统计 ----------
 
     def stats(self) -> dict:
@@ -414,6 +569,10 @@ class SqliteRepository:
             categories = session.query(CategoryORM).count()
             tags = session.query(TagORM).count()
             pending = session.query(EventORM).filter_by(status="pending").count()
+            questions = session.query(QuestionORM).count()
+            mistakes = session.query(MistakeORM).count()
+            unresolved_mistakes = session.query(MistakeORM).filter_by(resolved=False).count()
+            review_records = session.query(ReviewRecordORM).count()
             by_status: dict[str, int] = {}
             for (status,) in session.query(KnowledgeORM.status).distinct().all():
                 by_status[status] = session.query(KnowledgeORM).filter_by(status=status).count()
@@ -428,6 +587,10 @@ class SqliteRepository:
             "relations": relations,
             "categories": categories,
             "tags": tags,
+            "questions": questions,
+            "mistakes": mistakes,
+            "unresolved_mistakes": unresolved_mistakes,
+            "review_records": review_records,
             "events_pending": pending,
             "fts_available": self._fts_available,
         }

@@ -1,3 +1,12 @@
-# 错题 {{ id }}
+# 错题 {{ m.id }}
 
-<!-- V1（PROJECT_PLAN.md Milestone 5）启用：错题以 Markdown 形式落盘，SQLite 仅做索引。 -->
+{% if m.question_id %}题目：`{{ m.question_id }}`{% endif %}
+{% if m.knowledge_id %}知识点：`{{ m.knowledge_id }}`{% endif %}
+
+## 错在哪里
+
+{{ m.reason }}
+
+## 如何避免
+
+{{ m.correction }}

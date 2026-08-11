@@ -123,3 +123,67 @@ class SourceORM(Base):
     id: Mapped[int] = mapped_column(primary_key=True)
     name: Mapped[str] = mapped_column(String(128), unique=True)
     kind: Mapped[str] = mapped_column(String(32), default="unknown")
+
+
+class QuestionORM(Base):
+    """题目索引（第 52 节）。"""
+
+    __tablename__ = "question"
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    qid: Mapped[str] = mapped_column(String(64), unique=True, index=True)  # q2025-001
+    year: Mapped[int] = mapped_column(Integer, default=0, index=True)
+    province: Mapped[str] = mapped_column(String(32), default="江苏")
+    subject: Mapped[str] = mapped_column(String(32), default="", index=True)
+    module: Mapped[str] = mapped_column(String(64), default="")
+    category_id: Mapped[int | None] = mapped_column(ForeignKey("category.id"))
+    question_type: Mapped[str] = mapped_column(String(32), default="single")
+    difficulty: Mapped[int] = mapped_column(Integer, default=3)
+    content: Mapped[str] = mapped_column(Text, default="")
+    answer: Mapped[str] = mapped_column(Text, default="")
+    analysis: Mapped[str] = mapped_column(Text, default="")
+    source: Mapped[str] = mapped_column(String(255), default="")
+    knowledge: Mapped[str] = mapped_column(Text, default="")  # JSON 数组：关联知识点标题/slug
+    file_path: Mapped[str] = mapped_column(String(400), unique=True)
+    created_at: Mapped[str] = mapped_column(String(10), default="")
+    updated_at: Mapped[str] = mapped_column(String(10), default="")
+
+    category: Mapped[CategoryORM | None] = relationship()
+
+
+class MistakeORM(Base):
+    """错题索引（第 53 节）。"""
+
+    __tablename__ = "mistake"
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    mid: Mapped[str] = mapped_column(String(64), unique=True, index=True)  # ms-20260811-001
+    question_id: Mapped[str] = mapped_column(String(64), default="", index=True)
+    knowledge_id: Mapped[str] = mapped_column(String(160), default="", index=True)
+    mistake_type: Mapped[str] = mapped_column(String(32), default="unknown")
+    reason: Mapped[str] = mapped_column(Text, default="")
+    correction: Mapped[str] = mapped_column(Text, default="")
+    review_count: Mapped[int] = mapped_column(Integer, default=0)
+    resolved: Mapped[bool] = mapped_column(Boolean, default=False, index=True)
+    subject: Mapped[str] = mapped_column(String(32), default="未分类")
+    file_path: Mapped[str] = mapped_column(String(400), unique=True)
+    created_at: Mapped[str] = mapped_column(String(10), default="")
+    updated_at: Mapped[str] = mapped_column(String(10), default="")
+
+
+class ReviewRecordORM(Base):
+    """复习记录（第 54 节）。
+
+    注意：本表是历史统计（可丢失），掌握度以知识 frontmatter 的 mastery 块为准，
+    重建索引后 master 数据不丢失（PROJECT_PLAN.md 第 56/68 节）。
+    """
+
+    __tablename__ = "review_record"
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    knowledge_id: Mapped[str] = mapped_column(String(160), index=True)  # 知识 slug
+    review_date: Mapped[str] = mapped_column(String(10), index=True)  # YYYY-MM-DD
+    result: Mapped[str] = mapped_column(String(16), default="correct")
+    confidence: Mapped[float] = mapped_column(Float, default=0.5)
+    duration: Mapped[int] = mapped_column(Integer, default=0)
+    created_at: Mapped[str] = mapped_column(String(19), default="")

@@ -36,7 +36,14 @@ uv run gwyiki graph build
 # 7. 处理 Inbox（Hook 采集的对话 → AI 提取 → Markdown）
 uv run gwyiki inbox process
 
-# 8. 校验 / 重建
+# 8. 题库 / 错题 / 掌握度 / 复习（M5）
+uv run gwyiki question add "2024年江苏粮食总产量同比增速为？" --category 行测 资料分析 --year 2024 --answer B --knowledge 增长率
+uv run gwyiki mistake add --question q2024-001 --knowledge 增长率 --type concept_error --reason "混淆增长率与增长量"
+uv run gwyiki review today
+uv run gwyiki review record 增长率 --result correct --confidence 0.8
+uv run gwyiki review mastery
+
+# 9. 校验 / 重建
 uv run gwyiki validate
 uv run gwyiki rebuild
 ```
@@ -46,9 +53,11 @@ uv run gwyiki rebuild
 ## 目录结构
 
 ```text
-app/          核心代码（cli / core / models / collector / extractor / repository / graph / llm / services）
+app/          核心代码（cli / core / models / collector / extractor / repository / graph / llm / learning / services）
 taxonomy/     分类体系（taxonomy.yaml + 行测/申论/公基/江苏特色）
 knowledge/    Markdown 知识资产（Source of Truth）
+questions/    题库（questions/行测/资料分析/2025/001.md）
+mistakes/     错题（mistakes/行测/ms-20260811-001.md）
 sources/inbox/  Hook 采集的事件（JSON）
 graph/        图谱导出（knowledge.json / knowledge.graphml）
 data/         SQLite 索引（可删除，gwyiki rebuild 重建）

@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "e564cf843de90e65",
+        "id": "c36b1999ad7d051a",
         "type": "tabs",
         "children": [
           {
-            "id": "f2af90f27566e01f",
+            "id": "c9f65304c83d74c5",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "AGENTS.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "AGENTS"
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "关系图谱"
             }
           }
         ]
@@ -99,7 +95,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "AGENTS.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -118,7 +113,6 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "AGENTS.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -161,7 +155,6 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "AGENTS.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -188,26 +181,31 @@
       "bases:新建数据库": false
     }
   },
-  "active": "f2af90f27566e01f",
+  "active": "c9f65304c83d74c5",
   "lastOpenFiles": [
-    "app/cli/main.py.tmp.4116.a8b5bcc32609",
-    "knowledge/行测/资料分析/增长/增长率.md",
     "data/knowledge.db-journal",
     "data/knowledge.db",
-    "knowledge/行测/资料分析/增长/基期量是资料分析的基础概念.md",
-    "sources/inbox/20260811-001.json",
-    "knowledge/行测/资料分析/增长/增长量.md",
-    "app/extractor/knowledge.py.tmp.4116.dad81235f90b",
-    "knowledge/行测/资料分析/增长/基期量是资料分析的基础概念，指比较基准期的数值.md",
-    "app/extractor/knowledge.py.tmp.4116.ec6ca348aa5f",
-    "AGENTS.md",
-    "logs/hook.log",
-    "knowledge/行测/资料分析/增长",
-    "knowledge/行测/资料分析",
-    "app/repository/sqlite.py.tmp.4116.fcd2760165e9",
+    "knowledge/行测/资料分析/增长/把现期量当成基期量直接乘了增长率.md",
+    "sources/inbox/20260811-003.json",
+    "mistakes/行测/ms-20260811-003.md",
+    "knowledge/行测/资料分析/增长/基期量.md",
+    "knowledge/行测/资料分析/增长/现期量.md",
+    "sources/inbox/20260811-002.json",
+    "questions/行测/资料分析/2024/001.md",
+    "questions/行测/资料分析/2024",
+    "questions/行测/资料分析",
+    "app/cli/__pycache__/mistake.cpython-314.pyc",
+    "tests/unit/test_mastery.py.tmp.4116.00e94c345521",
+    "app/repository/sqlite.py.tmp.4116.18a8302f9983",
+    "app/repository/markdown.py.tmp.4116.f0e3f20f81c8",
+    "app/repository/mistake.py.tmp.4116.38403f3f5474",
     "PROJECT_PLAN.md",
+    "AGENTS.md",
+    "knowledge/行测/资料分析/增长/增长率.md",
+    "knowledge/行测/资料分析/增长/基期量是资料分析的基础概念.md",
+    "knowledge/行测/资料分析/增长/增长量.md",
+    "knowledge/行测/资料分析/增长/基期量是资料分析的基础概念，指比较基准期的数值.md",
     "README.md",
-    "app/repository/sqlite.py.tmp.4116.09a06d095fed",
     "tests/fixtures/sample_knowledge.md",
     "增长量.md",
     "基期量.md"

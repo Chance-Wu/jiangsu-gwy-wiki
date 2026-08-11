@@ -19,12 +19,14 @@ AI 辅助 > AI 接管    自动采集 > 手工整理        关系 > 文件夹
 | --- | --- |
 | `knowledge/` | **唯一知识资产**（Source of Truth），一个文件一个知识点 |
 | `taxonomy/` | 分类体系 YAML，稳定，顶层固定 |
+| `questions/` | 题库（Markdown），`questions/<科目>/<模块>/<年份>/NNN.md` |
+| `mistakes/` | 错题（Markdown），`mistakes/<科目>/<id>.md` |
 | `sources/inbox/` | Hook 采集的事件（JSON），处理后标记状态 |
 | `graph/` | 图谱导出（knowledge.json / knowledge.graphml，可重建） |
 | `data/` | SQLite 索引（可删除重建，禁止当作核心资产） |
 | `templates/` | Markdown 模板 |
 | `logs/` | 日志（不提交 Git） |
-| `app/` | 核心代码：cli / core / models / collector / extractor / repository / graph / llm / services |
+| `app/` | 核心代码：cli / core / models / collector / extractor / repository / graph / llm / learning / services |
 
 ## 3. Markdown 规范
 
@@ -68,13 +70,20 @@ AI 默认不得执行：
 - 发现重复知识：建议合并（`gwyiki knowledge merge A B`），不要自动删除
 - 审核通过后：`gwyiki knowledge update <ref> --status verified`
 
-## 9. 测试规则
+## 9. 题目 / 错题 / 掌握度规范（M5）
+
+- 题目：`gwyiki question add`，frontmatter 关联知识点（`knowledge:` 列表），图谱自动建立 `tested_by` 关系
+- 错题：`gwyiki mistake add`，错误类型限第 20 节枚举；错题自动反馈知识点掌握度（错误次数 +1）
+- 掌握度（第 21 节）持久化在知识 frontmatter 的 `mastery:` 块中，随复习/错题动态变化；`review_record` 只是历史统计，重建索引后丢失不影响掌握度
+- 复习：每天 `gwyiki review today`，完成后必须 `gwyiki review record <ref> --result correct|wrong`，掌握度才会更新
+
+## 10. 测试规则
 
 - 修改 `app/` 代码后必须运行：`uv run pytest`
 - 新增功能需配套单元测试（分类器/去重/Markdown/数据库等）
 - 验收标准见 PROJECT_PLAN.md 第 76 节（A-I）
 
-## 10. Git 规范
+## 11. Git 规范
 
 - `main` 分支为稳定知识库
 - Commit 前缀（第 58 节）：
@@ -88,7 +97,7 @@ graph: rebuild relations
 
 - 禁止提交：`.env`、`data/*.db`、`logs/*.log`（见 .gitignore）
 
-## 11. 自动化闭环（第 72 节）
+## 12. 自动化闭环（第 72 节）
 
 ```text
 Codex/ZCode 对话 → Hook 采集 → sources/inbox/*.json

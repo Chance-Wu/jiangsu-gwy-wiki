@@ -5,6 +5,8 @@ from __future__ import annotations
 from app.core.enums import KnowledgeStatus, RelationType
 from app.models.category import Category
 from app.models.knowledge import Knowledge
+from app.models.mistake import Mistake
+from app.models.question import Question
 
 
 def build_graph(nodes: list[dict], edges: list[dict]):
@@ -46,4 +48,29 @@ def category_node(category: Category) -> dict:
         "category": category.path_str,
         "subject": category.subject,
         "level": category.level,
+    }
+
+
+def question_node(question: Question) -> dict:
+    """题目节点属性（第 18 节节点类型 Question）。"""
+    return {
+        "id": f"q:{question.id}",
+        "label": f"{question.id}",
+        "kind": "question",
+        "subject": question.subject,
+        "module": question.module,
+        "year": question.year,
+        "difficulty": question.difficulty,
+    }
+
+
+def mistake_node(mistake: Mistake) -> dict:
+    """错题节点属性（第 18 节节点类型 Mistake）。"""
+    return {
+        "id": f"m:{mistake.id}",
+        "label": mistake.id,
+        "kind": "mistake",
+        "mistake_type": mistake.mistake_type.value,
+        "resolved": mistake.resolved,
+        "subject": mistake.subject,
     }

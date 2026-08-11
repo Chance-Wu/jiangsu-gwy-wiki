@@ -1,7 +1,7 @@
 {
   "meta": {
-    "nodes": 83,
-    "edges": 80
+    "nodes": 88,
+    "edges": 86
   },
   "nodes": [
     {
@@ -645,12 +645,23 @@
       "level": 2
     },
     {
+      "id": "xingce-ziliaofenxi-zengzhang-jiqiliang",
+      "label": "基期量",
+      "kind": "knowledge",
+      "category": "行测/资料分析/增长",
+      "type": "concept",
+      "status": "published",
+      "importance": 3,
+      "difficulty": 2,
+      "verified": false
+    },
+    {
       "id": "xingce-ziliaofenxi-zengzhang-jiqiliangshiziliaofenxidejichugainian",
       "label": "基期量是资料分析的基础概念",
       "kind": "knowledge",
       "category": "行测/资料分析/增长",
       "type": "concept",
-      "status": "candidate",
+      "status": "deprecated",
       "importance": 3,
       "difficulty": 2,
       "verified": false
@@ -676,6 +687,45 @@
       "importance": 3,
       "difficulty": 2,
       "verified": false
+    },
+    {
+      "id": "xingce-ziliaofenxi-zengzhang-baxianqiliangdangchengjiqiliangzhijiechenglezengzhanglv",
+      "label": "把现期量当成基期量直接乘了增长率",
+      "kind": "knowledge",
+      "category": "行测/资料分析/增长",
+      "type": "concept",
+      "status": "candidate",
+      "importance": 3,
+      "difficulty": 2,
+      "verified": false
+    },
+    {
+      "id": "xingce-ziliaofenxi-zengzhang-xianqiliang",
+      "label": "现期量",
+      "kind": "knowledge",
+      "category": "行测/资料分析/增长",
+      "type": "concept",
+      "status": "published",
+      "importance": 3,
+      "difficulty": 2,
+      "verified": false
+    },
+    {
+      "id": "q:q2024-001",
+      "label": "q2024-001",
+      "kind": "question",
+      "subject": "行测",
+      "module": "资料分析",
+      "year": 2024,
+      "difficulty": 3
+    },
+    {
+      "id": "m:ms-20260811-003",
+      "label": "ms-20260811-003",
+      "kind": "mistake",
+      "mistake_type": "concept_error",
+      "resolved": true,
+      "subject": "行测"
     }
   ],
   "edges": [
@@ -1060,6 +1110,11 @@
       "type": "belongs_to"
     },
     {
+      "source": "xingce-ziliaofenxi-zengzhang-jiqiliang",
+      "target": "cat:行测/资料分析/增长",
+      "type": "belongs_to"
+    },
+    {
       "source": "xingce-ziliaofenxi-zengzhang-jiqiliangshiziliaofenxidejichugainian",
       "target": "cat:行测/资料分析/增长",
       "type": "belongs_to"
@@ -1075,9 +1130,34 @@
       "type": "related"
     },
     {
+      "source": "xingce-ziliaofenxi-zengzhang-zengzhanglv",
+      "target": "q:q2024-001",
+      "type": "tested_by"
+    },
+    {
       "source": "xingce-ziliaofenxi-zengzhang-zengzhangliang",
       "target": "cat:行测/资料分析/增长",
       "type": "belongs_to"
+    },
+    {
+      "source": "xingce-ziliaofenxi-zengzhang-baxianqiliangdangchengjiqiliangzhijiechenglezengzhanglv",
+      "target": "cat:行测/资料分析/增长",
+      "type": "belongs_to"
+    },
+    {
+      "source": "xingce-ziliaofenxi-zengzhang-xianqiliang",
+      "target": "cat:行测/资料分析/增长",
+      "type": "belongs_to"
+    },
+    {
+      "source": "xingce-ziliaofenxi-zengzhang-xianqiliang",
+      "target": "q:q2024-001",
+      "type": "tested_by"
+    },
+    {
+      "source": "m:ms-20260811-003",
+      "target": "xingce-ziliaofenxi-zengzhang-zengzhanglv",
+      "type": "related"
     }
   ]
 }
