@@ -81,13 +81,21 @@ def normalize_title(title: str) -> str:
 
 
 def title_similarity(a: str, b: str) -> float:
-    """标题相似度 0~1（归一化后计算字符级相似）。"""
+    """标题相似度 0~1（归一化后计算字符级相似）。
+
+    归一化后互为子串且长度差 >= 2 的（如「增长率」⊂「混合增长率」）
+    视为不同知识点并降权，避免把包含关系误判为重复（第 29 节）。
+    """
     na, nb = normalize_title(a), normalize_title(b)
     if not na or not nb:
         return 0.0
     if na == nb:
         return 1.0
-    return SequenceMatcher(None, na, nb).ratio()
+    ratio = SequenceMatcher(None, na, nb).ratio()
+    shorter, longer = sorted((na, nb), key=len)
+    if shorter in longer and len(longer) - len(shorter) >= 2:
+        ratio = min(ratio, 0.6)
+    return ratio
 
 
 def text_similarity(a: str, b: str) -> float:

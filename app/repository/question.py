@@ -83,12 +83,15 @@ class QuestionRepository:
     # ---------- 写入 ----------
 
     def next_id(self, year: int | None = None) -> str:
-        """生成题目 id：q<年份>-<NNN>（该年份目录内序号递增）。"""
+        """生成题目 id：q<年份>-<NNN>（该年份目录内序号递增）。
+
+        题目分布在 questions/<科目>/<模块>/<年份>/ 下，需递归扫描
+        父目录名为年份的所有文件。
+        """
         year = year or date.today().year
         seq = 0
-        year_dir = self.root / str(year)
-        if year_dir.exists():
-            for md in year_dir.rglob("*.md"):
+        for md in self.root.rglob("*.md"):
+            if md.parent.name == str(year):
                 try:
                     seq = max(seq, int(md.stem))
                 except ValueError:

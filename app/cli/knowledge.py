@@ -136,7 +136,10 @@ def update(
     summary: str = typer.Option(None, "--summary", help="新摘要"),
     category: list[str] = typer.Option(None, "--category", help="新分类路径"),
     importance: int = typer.Option(None, "--importance", min=1, max=5, help="重要度 1-5"),
+    ktype: KnowledgeType = typer.Option(None, "--type", help="知识类型"),
     verified: bool = typer.Option(None, "--verified/--no-verified", help="是否已核实"),
+    content_file: str = typer.Option(None, "--content-file", help="从文件写入正文"),
+    tag: list[str] = typer.Option(None, "--tag", help="标签（可重复，覆盖原标签）"),
 ):
     """更新知识点字段"""
     fields = {
@@ -147,10 +150,16 @@ def update(
             "summary": summary,
             "category": category,
             "importance": importance,
+            "type": ktype,
             "verified": verified,
+            "tags": tag,
         }.items()
         if v is not None
     }
+    if content_file:
+        from pathlib import Path
+
+        fields["content"] = Path(content_file).read_text(encoding="utf-8")
     try:
         knowledge = _service().update(ref, **fields)
     except GwyikiError as exc:

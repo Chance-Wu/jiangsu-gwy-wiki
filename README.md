@@ -4,6 +4,16 @@
 
 详细规划见 [PROJECT_PLAN.md](PROJECT_PLAN.md)。
 
+## 📖 文档
+
+| 文档 | 内容 |
+| --- | --- |
+| [使用指南](docs/使用指南.md) | 安装、快速开始、日常学习流程 |
+| [CLI 命令参考](docs/CLI命令参考.md) | 全部命令与参数 |
+| [Web 界面指南](docs/Web界面指南.md) | Dashboard / 知识 / 图谱 / 复习等页面 |
+| [配置与 AI 集成](docs/配置与AI集成.md) | LLM / Codex / ZCode Hook / Obsidian / 备份 |
+| [FAQ 与排错](docs/FAQ与排错.md) | 常见问题 |
+
 ## 核心设计
 
 - **Markdown First**：`knowledge/` 下的 Markdown 是唯一知识资产，数据库/图谱只是可重建的索引
@@ -87,6 +97,7 @@ graph/        图谱导出（knowledge.json / knowledge.graphml）
 data/         SQLite 索引（可删除，gwyiki rebuild 重建）
 templates/    Markdown 模板
 scripts/      运维脚本
+docs/         使用文档
 tests/        测试
 .codex/       Codex Hook（对话 → Inbox）
 .zcode/       ZCode Hook / Skills / Commands

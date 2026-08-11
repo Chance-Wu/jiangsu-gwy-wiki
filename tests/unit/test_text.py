@@ -27,5 +27,11 @@ def test_title_similarity_and_normalize():
     assert normalize_title("增长率公式") == "增长率"
 
 
+def test_containment_not_duplicate():
+    """包含关系降权：混合增长率 ⊃ 增长率，但不是同义（第 29 节）。"""
+    assert title_similarity("混合增长率", "增长率") < 0.75
+    assert title_similarity("混合增长率", "增长率") >= 0.5
+
+
 def test_title_similarity_different():
     assert title_similarity("增长率", "申论大作文") < 0.4

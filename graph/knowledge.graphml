@@ -576,8 +576,8 @@
       <data key="d3">江苏特色</data>
       <data key="d4">2</data>
     </node>
-    <node id="xingce-ziliaofenxi-zengzhang-jiqiliang">
-      <data key="d0">基期量</data>
+    <node id="xingce-ziliaofenxi-zengzhang-tongbiyuhuanbi">
+      <data key="d0">同比与环比</data>
       <data key="d1">knowledge</data>
       <data key="d2">行测/资料分析/增长</data>
       <data key="d5">concept</data>
@@ -586,15 +586,15 @@
       <data key="d8">2</data>
       <data key="d9">False</data>
     </node>
-    <node id="xingce-ziliaofenxi-zengzhang-jiqiliangshiziliaofenxidejichugainian">
-      <data key="d0">基期量是资料分析的基础概念</data>
+    <node id="xingce-ziliaofenxi-zengzhang-jiqiliang">
+      <data key="d0">基期量</data>
       <data key="d1">knowledge</data>
       <data key="d2">行测/资料分析/增长</data>
       <data key="d5">concept</data>
-      <data key="d6">deprecated</data>
+      <data key="d6">published</data>
       <data key="d7">3</data>
       <data key="d8">2</data>
-      <data key="d9">False</data>
+      <data key="d9">True</data>
     </node>
     <node id="xingce-ziliaofenxi-zengzhang-zengzhanglv">
       <data key="d0">增长率</data>
@@ -604,7 +604,7 @@
       <data key="d6">published</data>
       <data key="d7">5</data>
       <data key="d8">2</data>
-      <data key="d9">False</data>
+      <data key="d9">True</data>
     </node>
     <node id="xingce-ziliaofenxi-zengzhang-zengzhangliang">
       <data key="d0">增长量</data>
@@ -614,20 +614,40 @@
       <data key="d6">published</data>
       <data key="d7">3</data>
       <data key="d8">2</data>
+      <data key="d9">True</data>
+    </node>
+    <node id="xingce-ziliaofenxi-zengzhang-jieweizhichufa">
+      <data key="d0">截位直除法</data>
+      <data key="d1">knowledge</data>
+      <data key="d2">行测/资料分析/增长</data>
+      <data key="d5">method</data>
+      <data key="d6">published</data>
+      <data key="d7">3</data>
+      <data key="d8">2</data>
       <data key="d9">False</data>
     </node>
-    <node id="xingce-ziliaofenxi-zengzhang-baxianqiliangdangchengjiqiliangzhijiechenglezengzhanglv">
-      <data key="d0">把现期量当成基期量直接乘了增长率</data>
+    <node id="xingce-ziliaofenxi-zengzhang-hunhezengzhanglv">
+      <data key="d0">混合增长率</data>
       <data key="d1">knowledge</data>
       <data key="d2">行测/资料分析/增长</data>
       <data key="d5">concept</data>
-      <data key="d6">candidate</data>
+      <data key="d6">published</data>
       <data key="d7">3</data>
       <data key="d8">2</data>
       <data key="d9">False</data>
     </node>
     <node id="xingce-ziliaofenxi-zengzhang-xianqiliang">
       <data key="d0">现期量</data>
+      <data key="d1">knowledge</data>
+      <data key="d2">行测/资料分析/增长</data>
+      <data key="d5">concept</data>
+      <data key="d6">published</data>
+      <data key="d7">3</data>
+      <data key="d8">2</data>
+      <data key="d9">True</data>
+    </node>
+    <node id="xingce-ziliaofenxi-zengzhang-baifendian">
+      <data key="d0">百分点</data>
       <data key="d1">knowledge</data>
       <data key="d2">行测/资料分析/增长</data>
       <data key="d5">concept</data>
@@ -644,6 +664,21 @@
       <data key="d11">2024</data>
       <data key="d8">3</data>
     </node>
+    <node id="q:q2024-002">
+      <data key="d0">q2024-002</data>
+      <data key="d1">question</data>
+      <data key="d3">行测</data>
+      <data key="d10">资料分析</data>
+      <data key="d11">2024</data>
+      <data key="d8">4</data>
+    </node>
+    <node id="m:ms-20260811-006">
+      <data key="d0">ms-20260811-006</data>
+      <data key="d1">mistake</data>
+      <data key="d12">reading_error</data>
+      <data key="d13">False</data>
+      <data key="d3">行测</data>
+    </node>
     <node id="m:ms-20260811-003">
       <data key="d0">ms-20260811-003</data>
       <data key="d1">mistake</data>
@@ -651,262 +686,310 @@
       <data key="d13">True</data>
       <data key="d3">行测</data>
     </node>
-    <edge source="cat:行测/言语理解与表达" target="cat:行测">
+    <edge source="cat:行测/言语理解与表达" target="cat:行测" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="cat:行测/言语理解与表达/逻辑填空" target="cat:行测/言语理解与表达">
+    <edge source="cat:行测/言语理解与表达/逻辑填空" target="cat:行测/言语理解与表达" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="cat:行测/言语理解与表达/片段阅读" target="cat:行测/言语理解与表达">
+    <edge source="cat:行测/言语理解与表达/片段阅读" target="cat:行测/言语理解与表达" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="cat:行测/言语理解与表达/语句表达" target="cat:行测/言语理解与表达">
+    <edge source="cat:行测/言语理解与表达/语句表达" target="cat:行测/言语理解与表达" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="cat:行测/言语理解与表达/语篇阅读" target="cat:行测/言语理解与表达">
+    <edge source="cat:行测/言语理解与表达/语篇阅读" target="cat:行测/言语理解与表达" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="cat:行测/判断推理" target="cat:行测">
+    <edge source="cat:行测/判断推理" target="cat:行测" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="cat:行测/判断推理/图形推理" target="cat:行测/判断推理">
+    <edge source="cat:行测/判断推理/图形推理" target="cat:行测/判断推理" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="cat:行测/判断推理/定义判断" target="cat:行测/判断推理">
+    <edge source="cat:行测/判断推理/定义判断" target="cat:行测/判断推理" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="cat:行测/判断推理/类比推理" target="cat:行测/判断推理">
+    <edge source="cat:行测/判断推理/类比推理" target="cat:行测/判断推理" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="cat:行测/判断推理/逻辑判断" target="cat:行测/判断推理">
+    <edge source="cat:行测/判断推理/逻辑判断" target="cat:行测/判断推理" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="cat:行测/数量关系" target="cat:行测">
+    <edge source="cat:行测/数量关系" target="cat:行测" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="cat:行测/数量关系/基础数学" target="cat:行测/数量关系">
+    <edge source="cat:行测/数量关系/基础数学" target="cat:行测/数量关系" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="cat:行测/数量关系/数列" target="cat:行测/数量关系">
+    <edge source="cat:行测/数量关系/数列" target="cat:行测/数量关系" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="cat:行测/数量关系/工程问题" target="cat:行测/数量关系">
+    <edge source="cat:行测/数量关系/工程问题" target="cat:行测/数量关系" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="cat:行测/数量关系/行程问题" target="cat:行测/数量关系">
+    <edge source="cat:行测/数量关系/行程问题" target="cat:行测/数量关系" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="cat:行测/数量关系/排列组合" target="cat:行测/数量关系">
+    <edge source="cat:行测/数量关系/排列组合" target="cat:行测/数量关系" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="cat:行测/数量关系/概率" target="cat:行测/数量关系">
+    <edge source="cat:行测/数量关系/概率" target="cat:行测/数量关系" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="cat:行测/数量关系/容斥" target="cat:行测/数量关系">
+    <edge source="cat:行测/数量关系/容斥" target="cat:行测/数量关系" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="cat:行测/数量关系/几何" target="cat:行测/数量关系">
+    <edge source="cat:行测/数量关系/几何" target="cat:行测/数量关系" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="cat:行测/数量关系/经济利润" target="cat:行测/数量关系">
+    <edge source="cat:行测/数量关系/经济利润" target="cat:行测/数量关系" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="cat:行测/数量关系/年龄问题" target="cat:行测/数量关系">
+    <edge source="cat:行测/数量关系/年龄问题" target="cat:行测/数量关系" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="cat:行测/数量关系/鸡兔同笼" target="cat:行测/数量关系">
+    <edge source="cat:行测/数量关系/鸡兔同笼" target="cat:行测/数量关系" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="cat:行测/数量关系/最值问题" target="cat:行测/数量关系">
+    <edge source="cat:行测/数量关系/最值问题" target="cat:行测/数量关系" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="cat:行测/资料分析" target="cat:行测">
+    <edge source="cat:行测/资料分析" target="cat:行测" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="cat:行测/资料分析/增长" target="cat:行测/资料分析">
+    <edge source="cat:行测/资料分析/增长" target="cat:行测/资料分析" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="cat:行测/资料分析/增长/基期量" target="cat:行测/资料分析/增长">
+    <edge source="cat:行测/资料分析/增长/基期量" target="cat:行测/资料分析/增长" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="cat:行测/资料分析/增长/现期量" target="cat:行测/资料分析/增长">
+    <edge source="cat:行测/资料分析/增长/现期量" target="cat:行测/资料分析/增长" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="cat:行测/资料分析/增长/增长量" target="cat:行测/资料分析/增长">
+    <edge source="cat:行测/资料分析/增长/增长量" target="cat:行测/资料分析/增长" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="cat:行测/资料分析/增长/增长率" target="cat:行测/资料分析/增长">
+    <edge source="cat:行测/资料分析/增长/增长率" target="cat:行测/资料分析/增长" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="cat:行测/资料分析/比重" target="cat:行测/资料分析">
+    <edge source="cat:行测/资料分析/比重" target="cat:行测/资料分析" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="cat:行测/资料分析/平均数" target="cat:行测/资料分析">
+    <edge source="cat:行测/资料分析/平均数" target="cat:行测/资料分析" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="cat:行测/资料分析/倍数" target="cat:行测/资料分析">
+    <edge source="cat:行测/资料分析/倍数" target="cat:行测/资料分析" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="cat:行测/资料分析/百分点" target="cat:行测/资料分析">
+    <edge source="cat:行测/资料分析/百分点" target="cat:行测/资料分析" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="cat:行测/资料分析/隔年增长" target="cat:行测/资料分析">
+    <edge source="cat:行测/资料分析/隔年增长" target="cat:行测/资料分析" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="cat:行测/资料分析/混合增长率" target="cat:行测/资料分析">
+    <edge source="cat:行测/资料分析/混合增长率" target="cat:行测/资料分析" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="cat:行测/资料分析/综合分析" target="cat:行测/资料分析">
+    <edge source="cat:行测/资料分析/综合分析" target="cat:行测/资料分析" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="cat:行测/常识判断" target="cat:行测">
+    <edge source="cat:行测/常识判断" target="cat:行测" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="cat:行测/常识判断/政治" target="cat:行测/常识判断">
+    <edge source="cat:行测/常识判断/政治" target="cat:行测/常识判断" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="cat:行测/常识判断/法律" target="cat:行测/常识判断">
+    <edge source="cat:行测/常识判断/法律" target="cat:行测/常识判断" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="cat:行测/常识判断/经济" target="cat:行测/常识判断">
+    <edge source="cat:行测/常识判断/经济" target="cat:行测/常识判断" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="cat:行测/常识判断/历史" target="cat:行测/常识判断">
+    <edge source="cat:行测/常识判断/历史" target="cat:行测/常识判断" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="cat:行测/常识判断/地理" target="cat:行测/常识判断">
+    <edge source="cat:行测/常识判断/地理" target="cat:行测/常识判断" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="cat:行测/常识判断/科技" target="cat:行测/常识判断">
+    <edge source="cat:行测/常识判断/科技" target="cat:行测/常识判断" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="cat:行测/常识判断/文化" target="cat:行测/常识判断">
+    <edge source="cat:行测/常识判断/文化" target="cat:行测/常识判断" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="cat:行测/常识判断/江苏省情" target="cat:行测/常识判断">
+    <edge source="cat:行测/常识判断/江苏省情" target="cat:行测/常识判断" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="cat:申论/归纳概括" target="cat:申论">
+    <edge source="cat:申论/归纳概括" target="cat:申论" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="cat:申论/综合分析" target="cat:申论">
+    <edge source="cat:申论/综合分析" target="cat:申论" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="cat:申论/提出对策" target="cat:申论">
+    <edge source="cat:申论/提出对策" target="cat:申论" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="cat:申论/应用文" target="cat:申论">
+    <edge source="cat:申论/应用文" target="cat:申论" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="cat:申论/大作文" target="cat:申论">
+    <edge source="cat:申论/大作文" target="cat:申论" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="cat:申论/公文写作" target="cat:申论">
+    <edge source="cat:申论/公文写作" target="cat:申论" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="cat:申论/材料阅读" target="cat:申论">
+    <edge source="cat:申论/材料阅读" target="cat:申论" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="cat:申论/答题结构" target="cat:申论">
+    <edge source="cat:申论/答题结构" target="cat:申论" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="cat:申论/答题语言" target="cat:申论">
+    <edge source="cat:申论/答题语言" target="cat:申论" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="cat:申论/热点分析" target="cat:申论">
+    <edge source="cat:申论/热点分析" target="cat:申论" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="cat:公基/政治" target="cat:公基">
+    <edge source="cat:公基/政治" target="cat:公基" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="cat:公基/法律" target="cat:公基">
+    <edge source="cat:公基/法律" target="cat:公基" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="cat:公基/经济" target="cat:公基">
+    <edge source="cat:公基/经济" target="cat:公基" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="cat:公基/管理" target="cat:公基">
+    <edge source="cat:公基/管理" target="cat:公基" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="cat:公基/历史" target="cat:公基">
+    <edge source="cat:公基/历史" target="cat:公基" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="cat:公基/地理" target="cat:公基">
+    <edge source="cat:公基/地理" target="cat:公基" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="cat:公基/科技" target="cat:公基">
+    <edge source="cat:公基/科技" target="cat:公基" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="cat:公基/文化" target="cat:公基">
+    <edge source="cat:公基/文化" target="cat:公基" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="cat:公基/公文" target="cat:公基">
+    <edge source="cat:公基/公文" target="cat:公基" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="cat:公基/行政管理" target="cat:公基">
+    <edge source="cat:公基/行政管理" target="cat:公基" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="cat:江苏特色/江苏省情" target="cat:江苏特色">
+    <edge source="cat:江苏特色/江苏省情" target="cat:江苏特色" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="cat:江苏特色/江苏历史" target="cat:江苏特色">
+    <edge source="cat:江苏特色/江苏历史" target="cat:江苏特色" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="cat:江苏特色/江苏文化" target="cat:江苏特色">
+    <edge source="cat:江苏特色/江苏文化" target="cat:江苏特色" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="cat:江苏特色/江苏经济" target="cat:江苏特色">
+    <edge source="cat:江苏特色/江苏经济" target="cat:江苏特色" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="cat:江苏特色/江苏政治" target="cat:江苏特色">
+    <edge source="cat:江苏特色/江苏政治" target="cat:江苏特色" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="cat:江苏特色/江苏地理" target="cat:江苏特色">
+    <edge source="cat:江苏特色/江苏地理" target="cat:江苏特色" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="cat:江苏特色/江苏产业" target="cat:江苏特色">
+    <edge source="cat:江苏特色/江苏产业" target="cat:江苏特色" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="cat:江苏特色/江苏城市" target="cat:江苏特色">
+    <edge source="cat:江苏特色/江苏城市" target="cat:江苏特色" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="cat:江苏特色/江苏发展战略" target="cat:江苏特色">
+    <edge source="cat:江苏特色/江苏发展战略" target="cat:江苏特色" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="cat:江苏特色/江苏政策" target="cat:江苏特色">
+    <edge source="cat:江苏特色/江苏政策" target="cat:江苏特色" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="cat:江苏特色/江苏时政" target="cat:江苏特色">
+    <edge source="cat:江苏特色/江苏时政" target="cat:江苏特色" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="xingce-ziliaofenxi-zengzhang-jiqiliang" target="cat:行测/资料分析/增长">
+    <edge source="xingce-ziliaofenxi-zengzhang-tongbiyuhuanbi" target="cat:行测/资料分析/增长" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="xingce-ziliaofenxi-zengzhang-jiqiliangshiziliaofenxidejichugainian" target="cat:行测/资料分析/增长">
+    <edge source="xingce-ziliaofenxi-zengzhang-jiqiliang" target="cat:行测/资料分析/增长" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="xingce-ziliaofenxi-zengzhang-zengzhanglv" target="cat:行测/资料分析/增长">
-      <data key="d14">belongs_to</data>
-    </edge>
-    <edge source="xingce-ziliaofenxi-zengzhang-zengzhanglv" target="xingce-ziliaofenxi-zengzhang-zengzhangliang">
+    <edge source="xingce-ziliaofenxi-zengzhang-jiqiliang" target="xingce-ziliaofenxi-zengzhang-xianqiliang" id="0">
       <data key="d14">related</data>
     </edge>
-    <edge source="xingce-ziliaofenxi-zengzhang-zengzhanglv" target="q:q2024-001">
+    <edge source="xingce-ziliaofenxi-zengzhang-jiqiliang" target="xingce-ziliaofenxi-zengzhang-jieweizhichufa" id="0">
+      <data key="d14">related</data>
+    </edge>
+    <edge source="xingce-ziliaofenxi-zengzhang-jiqiliang" target="q:q2024-001" id="0">
       <data key="d14">tested_by</data>
     </edge>
-    <edge source="xingce-ziliaofenxi-zengzhang-zengzhangliang" target="cat:行测/资料分析/增长">
+    <edge source="xingce-ziliaofenxi-zengzhang-zengzhanglv" target="cat:行测/资料分析/增长" id="0">
       <data key="d14">belongs_to</data>
     </edge>
-    <edge source="xingce-ziliaofenxi-zengzhang-baxianqiliangdangchengjiqiliangzhijiechenglezengzhanglv" target="cat:行测/资料分析/增长">
-      <data key="d14">belongs_to</data>
+    <edge source="xingce-ziliaofenxi-zengzhang-zengzhanglv" target="xingce-ziliaofenxi-zengzhang-zengzhangliang" id="0">
+      <data key="d14">related</data>
     </edge>
-    <edge source="xingce-ziliaofenxi-zengzhang-xianqiliang" target="cat:行测/资料分析/增长">
-      <data key="d14">belongs_to</data>
+    <edge source="xingce-ziliaofenxi-zengzhang-zengzhanglv" target="xingce-ziliaofenxi-zengzhang-jiqiliang" id="0">
+      <data key="d14">prerequisite</data>
     </edge>
-    <edge source="xingce-ziliaofenxi-zengzhang-xianqiliang" target="q:q2024-001">
+    <edge source="xingce-ziliaofenxi-zengzhang-zengzhanglv" target="xingce-ziliaofenxi-zengzhang-xianqiliang" id="0">
+      <data key="d14">prerequisite</data>
+    </edge>
+    <edge source="xingce-ziliaofenxi-zengzhang-zengzhanglv" target="xingce-ziliaofenxi-zengzhang-baifendian" id="0">
+      <data key="d14">contrast</data>
+    </edge>
+    <edge source="xingce-ziliaofenxi-zengzhang-zengzhanglv" target="xingce-ziliaofenxi-zengzhang-tongbiyuhuanbi" id="0">
+      <data key="d14">related</data>
+    </edge>
+    <edge source="xingce-ziliaofenxi-zengzhang-zengzhanglv" target="q:q2024-002" id="0">
       <data key="d14">tested_by</data>
     </edge>
-    <edge source="m:ms-20260811-003" target="xingce-ziliaofenxi-zengzhang-zengzhanglv">
+    <edge source="xingce-ziliaofenxi-zengzhang-zengzhangliang" target="cat:行测/资料分析/增长" id="0">
+      <data key="d14">belongs_to</data>
+    </edge>
+    <edge source="xingce-ziliaofenxi-zengzhang-zengzhangliang" target="xingce-ziliaofenxi-zengzhang-jiqiliang" id="0">
+      <data key="d14">prerequisite</data>
+    </edge>
+    <edge source="xingce-ziliaofenxi-zengzhang-zengzhangliang" target="xingce-ziliaofenxi-zengzhang-xianqiliang" id="0">
+      <data key="d14">prerequisite</data>
+    </edge>
+    <edge source="xingce-ziliaofenxi-zengzhang-jieweizhichufa" target="cat:行测/资料分析/增长" id="0">
+      <data key="d14">belongs_to</data>
+    </edge>
+    <edge source="xingce-ziliaofenxi-zengzhang-jieweizhichufa" target="q:q2024-001" id="0">
+      <data key="d14">tested_by</data>
+    </edge>
+    <edge source="xingce-ziliaofenxi-zengzhang-hunhezengzhanglv" target="cat:行测/资料分析/增长" id="0">
+      <data key="d14">belongs_to</data>
+    </edge>
+    <edge source="xingce-ziliaofenxi-zengzhang-hunhezengzhanglv" target="xingce-ziliaofenxi-zengzhang-zengzhanglv" id="0">
+      <data key="d14">derived_from</data>
+    </edge>
+    <edge source="xingce-ziliaofenxi-zengzhang-hunhezengzhanglv" target="xingce-ziliaofenxi-zengzhang-zengzhanglv" id="1">
+      <data key="d14">prerequisite</data>
+    </edge>
+    <edge source="xingce-ziliaofenxi-zengzhang-hunhezengzhanglv" target="q:q2024-002" id="0">
+      <data key="d14">tested_by</data>
+    </edge>
+    <edge source="xingce-ziliaofenxi-zengzhang-xianqiliang" target="cat:行测/资料分析/增长" id="0">
+      <data key="d14">belongs_to</data>
+    </edge>
+    <edge source="xingce-ziliaofenxi-zengzhang-baifendian" target="cat:行测/资料分析/增长" id="0">
+      <data key="d14">belongs_to</data>
+    </edge>
+    <edge source="xingce-ziliaofenxi-zengzhang-baifendian" target="xingce-ziliaofenxi-zengzhang-zengzhanglv" id="0">
+      <data key="d14">contrast</data>
+    </edge>
+    <edge source="m:ms-20260811-006" target="xingce-ziliaofenxi-zengzhang-jiqiliang" id="0">
+      <data key="d14">related</data>
+    </edge>
+    <edge source="m:ms-20260811-003" target="xingce-ziliaofenxi-zengzhang-zengzhanglv" id="0">
       <data key="d14">related</data>
     </edge>
   </graph>

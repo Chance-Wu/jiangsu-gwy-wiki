@@ -10,10 +10,14 @@ from app.models.question import Question
 
 
 def build_graph(nodes: list[dict], edges: list[dict]):
-    """根据节点/边数据构建 NetworkX 有向图。"""
+    """根据节点/边数据构建 NetworkX 有向图。
+
+    使用 MultiDiGraph：同一对节点之间允许存在多条不同类型的关系
+    （如 混合增长率 -derived_from-> 增长率 与 -prerequisite-> 增长率 并存）。
+    """
     import networkx as nx
 
-    graph = nx.DiGraph()
+    graph = nx.MultiDiGraph()
     for node in nodes:
         attrs = dict(node)
         node_id = attrs.pop("id")

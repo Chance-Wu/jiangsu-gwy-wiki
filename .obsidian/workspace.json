@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "5d292fe2dd9a7ffe",
+        "id": "96b89b77e9054244",
         "type": "tabs",
         "children": [
           {
-            "id": "5e24826349a6d446",
+            "id": "608001191d5044ae",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "README.md",
+                "file": "docs/使用指南.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "README"
+              "title": "使用指南"
             }
           }
         ]
@@ -99,7 +99,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "README.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -118,7 +117,6 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "README.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -161,7 +159,6 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "README.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -188,24 +185,29 @@
       "bases:新建数据库": false
     }
   },
-  "active": "5e24826349a6d446",
+  "active": "aad4e954b37da58e",
   "lastOpenFiles": [
+    "data/knowledge.db-journal",
+    "app/cli/knowledge.py.tmp.4116.594334e58666",
+    "README.md.tmp.4116.491e11af54e8",
+    "README.md.tmp.4116.274697221faa",
+    "docs/FAQ与排错.md",
+    "docs/配置与AI集成.md",
+    "README.md",
+    "docs/Web界面指南.md",
+    "docs/Web界面指南.md.tmp.4116.d2e46d4f9589",
+    "docs/CLI命令参考.md",
+    "docs/使用指南.md",
+    "docs/使用指南.md.tmp.4116.34f9b97176e9",
+    "docs",
+    "AGENTS.md",
+    "app/graph/builder.py.tmp.4116.77c0450e1ecb",
     "README.md.tmp.4116.7979a0649eaf",
     "PROJECT_PLAN.md",
-    "README.md",
     "logs/web.log",
     "app/web/templates/knowledge_detail.html.tmp.4116.1000a250e054",
-    "app/web/server.py.tmp.4116.a3a142453ab7",
-    "app/web/__pycache__/server.cpython-314.pyc",
-    "app/web/__pycache__/__init__.cpython-314.pyc",
-    "app/web/__pycache__",
-    "tests/integration/__pycache__/test_web.cpython-314-pytest-9.1.1.pyc",
-    "tests/integration/test_web.py",
-    "app/cli/main.py.tmp.4116.36f8d6c44b7e",
-    "app/web/static/filter.js",
     "关联知识点.md",
     "knowledge/行测/资料分析/增长/把现期量当成基期量直接乘了增长率.md",
-    "AGENTS.md",
     "基期量.md",
     "mistakes/行测/ms-20260811-003.md",
     "knowledge/行测/资料分析/增长/基期量.md",

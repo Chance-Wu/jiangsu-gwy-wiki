@@ -1,7 +1,7 @@
 {
   "meta": {
-    "nodes": 88,
-    "edges": 86
+    "nodes": 92,
+    "edges": 102
   },
   "nodes": [
     {
@@ -645,8 +645,8 @@
       "level": 2
     },
     {
-      "id": "xingce-ziliaofenxi-zengzhang-jiqiliang",
-      "label": "基期量",
+      "id": "xingce-ziliaofenxi-zengzhang-tongbiyuhuanbi",
+      "label": "同比与环比",
       "kind": "knowledge",
       "category": "行测/资料分析/增长",
       "type": "concept",
@@ -656,15 +656,15 @@
       "verified": false
     },
     {
-      "id": "xingce-ziliaofenxi-zengzhang-jiqiliangshiziliaofenxidejichugainian",
-      "label": "基期量是资料分析的基础概念",
+      "id": "xingce-ziliaofenxi-zengzhang-jiqiliang",
+      "label": "基期量",
       "kind": "knowledge",
       "category": "行测/资料分析/增长",
       "type": "concept",
-      "status": "deprecated",
+      "status": "published",
       "importance": 3,
       "difficulty": 2,
-      "verified": false
+      "verified": true
     },
     {
       "id": "xingce-ziliaofenxi-zengzhang-zengzhanglv",
@@ -675,7 +675,7 @@
       "status": "published",
       "importance": 5,
       "difficulty": 2,
-      "verified": false
+      "verified": true
     },
     {
       "id": "xingce-ziliaofenxi-zengzhang-zengzhangliang",
@@ -686,15 +686,26 @@
       "status": "published",
       "importance": 3,
       "difficulty": 2,
+      "verified": true
+    },
+    {
+      "id": "xingce-ziliaofenxi-zengzhang-jieweizhichufa",
+      "label": "截位直除法",
+      "kind": "knowledge",
+      "category": "行测/资料分析/增长",
+      "type": "method",
+      "status": "published",
+      "importance": 3,
+      "difficulty": 2,
       "verified": false
     },
     {
-      "id": "xingce-ziliaofenxi-zengzhang-baxianqiliangdangchengjiqiliangzhijiechenglezengzhanglv",
-      "label": "把现期量当成基期量直接乘了增长率",
+      "id": "xingce-ziliaofenxi-zengzhang-hunhezengzhanglv",
+      "label": "混合增长率",
       "kind": "knowledge",
       "category": "行测/资料分析/增长",
       "type": "concept",
-      "status": "candidate",
+      "status": "published",
       "importance": 3,
       "difficulty": 2,
       "verified": false
@@ -702,6 +713,17 @@
     {
       "id": "xingce-ziliaofenxi-zengzhang-xianqiliang",
       "label": "现期量",
+      "kind": "knowledge",
+      "category": "行测/资料分析/增长",
+      "type": "concept",
+      "status": "published",
+      "importance": 3,
+      "difficulty": 2,
+      "verified": true
+    },
+    {
+      "id": "xingce-ziliaofenxi-zengzhang-baifendian",
+      "label": "百分点",
       "kind": "knowledge",
       "category": "行测/资料分析/增长",
       "type": "concept",
@@ -718,6 +740,23 @@
       "module": "资料分析",
       "year": 2024,
       "difficulty": 3
+    },
+    {
+      "id": "q:q2024-002",
+      "label": "q2024-002",
+      "kind": "question",
+      "subject": "行测",
+      "module": "资料分析",
+      "year": 2024,
+      "difficulty": 4
+    },
+    {
+      "id": "m:ms-20260811-006",
+      "label": "ms-20260811-006",
+      "kind": "mistake",
+      "mistake_type": "reading_error",
+      "resolved": false,
+      "subject": "行测"
     },
     {
       "id": "m:ms-20260811-003",
@@ -1110,14 +1149,29 @@
       "type": "belongs_to"
     },
     {
+      "source": "xingce-ziliaofenxi-zengzhang-tongbiyuhuanbi",
+      "target": "cat:行测/资料分析/增长",
+      "type": "belongs_to"
+    },
+    {
       "source": "xingce-ziliaofenxi-zengzhang-jiqiliang",
       "target": "cat:行测/资料分析/增长",
       "type": "belongs_to"
     },
     {
-      "source": "xingce-ziliaofenxi-zengzhang-jiqiliangshiziliaofenxidejichugainian",
-      "target": "cat:行测/资料分析/增长",
-      "type": "belongs_to"
+      "source": "xingce-ziliaofenxi-zengzhang-jiqiliang",
+      "target": "xingce-ziliaofenxi-zengzhang-xianqiliang",
+      "type": "related"
+    },
+    {
+      "source": "xingce-ziliaofenxi-zengzhang-jiqiliang",
+      "target": "xingce-ziliaofenxi-zengzhang-jieweizhichufa",
+      "type": "related"
+    },
+    {
+      "source": "xingce-ziliaofenxi-zengzhang-jiqiliang",
+      "target": "q:q2024-001",
+      "type": "tested_by"
     },
     {
       "source": "xingce-ziliaofenxi-zengzhang-zengzhanglv",
@@ -1131,7 +1185,27 @@
     },
     {
       "source": "xingce-ziliaofenxi-zengzhang-zengzhanglv",
-      "target": "q:q2024-001",
+      "target": "xingce-ziliaofenxi-zengzhang-jiqiliang",
+      "type": "prerequisite"
+    },
+    {
+      "source": "xingce-ziliaofenxi-zengzhang-zengzhanglv",
+      "target": "xingce-ziliaofenxi-zengzhang-xianqiliang",
+      "type": "prerequisite"
+    },
+    {
+      "source": "xingce-ziliaofenxi-zengzhang-zengzhanglv",
+      "target": "xingce-ziliaofenxi-zengzhang-baifendian",
+      "type": "contrast"
+    },
+    {
+      "source": "xingce-ziliaofenxi-zengzhang-zengzhanglv",
+      "target": "xingce-ziliaofenxi-zengzhang-tongbiyuhuanbi",
+      "type": "related"
+    },
+    {
+      "source": "xingce-ziliaofenxi-zengzhang-zengzhanglv",
+      "target": "q:q2024-002",
       "type": "tested_by"
     },
     {
@@ -1140,19 +1214,64 @@
       "type": "belongs_to"
     },
     {
-      "source": "xingce-ziliaofenxi-zengzhang-baxianqiliangdangchengjiqiliangzhijiechenglezengzhanglv",
+      "source": "xingce-ziliaofenxi-zengzhang-zengzhangliang",
+      "target": "xingce-ziliaofenxi-zengzhang-jiqiliang",
+      "type": "prerequisite"
+    },
+    {
+      "source": "xingce-ziliaofenxi-zengzhang-zengzhangliang",
+      "target": "xingce-ziliaofenxi-zengzhang-xianqiliang",
+      "type": "prerequisite"
+    },
+    {
+      "source": "xingce-ziliaofenxi-zengzhang-jieweizhichufa",
       "target": "cat:行测/资料分析/增长",
       "type": "belongs_to"
     },
     {
-      "source": "xingce-ziliaofenxi-zengzhang-xianqiliang",
-      "target": "cat:行测/资料分析/增长",
-      "type": "belongs_to"
-    },
-    {
-      "source": "xingce-ziliaofenxi-zengzhang-xianqiliang",
+      "source": "xingce-ziliaofenxi-zengzhang-jieweizhichufa",
       "target": "q:q2024-001",
       "type": "tested_by"
+    },
+    {
+      "source": "xingce-ziliaofenxi-zengzhang-hunhezengzhanglv",
+      "target": "cat:行测/资料分析/增长",
+      "type": "belongs_to"
+    },
+    {
+      "source": "xingce-ziliaofenxi-zengzhang-hunhezengzhanglv",
+      "target": "xingce-ziliaofenxi-zengzhang-zengzhanglv",
+      "type": "derived_from"
+    },
+    {
+      "source": "xingce-ziliaofenxi-zengzhang-hunhezengzhanglv",
+      "target": "xingce-ziliaofenxi-zengzhang-zengzhanglv",
+      "type": "prerequisite"
+    },
+    {
+      "source": "xingce-ziliaofenxi-zengzhang-hunhezengzhanglv",
+      "target": "q:q2024-002",
+      "type": "tested_by"
+    },
+    {
+      "source": "xingce-ziliaofenxi-zengzhang-xianqiliang",
+      "target": "cat:行测/资料分析/增长",
+      "type": "belongs_to"
+    },
+    {
+      "source": "xingce-ziliaofenxi-zengzhang-baifendian",
+      "target": "cat:行测/资料分析/增长",
+      "type": "belongs_to"
+    },
+    {
+      "source": "xingce-ziliaofenxi-zengzhang-baifendian",
+      "target": "xingce-ziliaofenxi-zengzhang-zengzhanglv",
+      "type": "contrast"
+    },
+    {
+      "source": "m:ms-20260811-006",
+      "target": "xingce-ziliaofenxi-zengzhang-jiqiliang",
+      "type": "related"
     },
     {
       "source": "m:ms-20260811-003",

@@ -155,6 +155,20 @@ def test_rebuild_keeps_questions_mistakes_mastery(settings, service):
     assert stats_after["review_records"] == 0
 
 
+def test_question_sequence_ids(settings):
+    """同一年份多道题按 001/002 递增（修复 next_id 目录扫描 bug）。"""
+    service = QuestionService(settings)
+    q1 = service.add("第一道题", year=2024, category=["行测", "资料分析"])
+    q2 = service.add("第二道题", year=2024, category=["行测", "资料分析"])
+    q3 = service.add("不同年份题", year=2025, category=["行测", "资料分析"])
+    assert q1.id == "q2024-001"
+    assert q2.id == "q2024-002"
+    assert q3.id == "q2025-001"
+    assert (settings.abs_path(settings.questions_dir) / "行测" / "资料分析" / "2024" / "001.md").exists()
+    assert (settings.abs_path(settings.questions_dir) / "行测" / "资料分析" / "2024" / "002.md").exists()
+    assert (settings.abs_path(settings.questions_dir) / "行测" / "资料分析" / "2025" / "001.md").exists()
+
+
 def test_learning_statistics_weak_points(settings, service):
     from app.learning.statistics import LearningStatistics
 

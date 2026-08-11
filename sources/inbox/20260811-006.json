@@ -1,0 +1,14 @@
+{
+  "event_id": "20260811-006",
+  "source": "cli",
+  "event_type": "mistake_created",
+  "session_id": "",
+  "timestamp": "2026-08-11T21:58:34",
+  "content": "误把 3612 当作基期量直接乘了增长率，实际 3612 是现期量",
+  "metadata": {
+    "mistake_id": "ms-20260811-006",
+    "question_id": "q2024-002",
+    "knowledge_id": "基期量"
+  },
+  "status": "pending"
+}
