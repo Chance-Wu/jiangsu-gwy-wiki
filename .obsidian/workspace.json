@@ -4,17 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "65164be910c129d9",
+        "id": "8466423a840fb8a9",
         "type": "tabs",
         "children": [
           {
-            "id": "1006a1109f85e4fa",
+            "id": "8e979419e2f040ce",
             "type": "leaf",
             "state": {
-              "type": "empty",
+              "type": "graph",
               "state": {},
-              "icon": "lucide-file",
-              "title": "新标签页"
+              "icon": "lucide-git-fork",
+              "title": "关系图谱"
             }
           }
         ]
@@ -181,26 +181,27 @@
       "bases:新建数据库": false
     }
   },
-  "active": "aad4e954b37da58e",
+  "active": "8e979419e2f040ce",
   "lastOpenFiles": [
+    "knowledge/行测/常识判断/政治/八个明确.md",
+    "app/extractor/category.py.tmp.29080.62bdf7b9963b",
+    "data/knowledge.db-journal",
+    "knowledge/行测/常识判断/政治",
+    "knowledge/行测/常识判断",
+    "app/extractor/category.py.tmp.29080.364a75dabdc7",
+    "tests/unit/test_classifier.py.tmp.29080.0a5eea385c55",
+    "app/extractor/category.py.tmp.29080.9ec16d6b811c",
+    "app/extractor/category.py.tmp.29080.1fb1533b8ddf",
+    "knowledge/行测/资料分析/增长/八个明确.md",
     "docs/配置与AI集成.md.tmp.29080.f20ac09336ec",
     "sources/inbox/20260811-012.json",
-    "sources/inbox/20260811-011.json",
-    "sources/inbox/20260811-010.json",
-    "sources/inbox/20260811-009.json",
     "knowledge/行测/资料分析/增长/混合增长率.md",
     "docs/CLI命令参考.md",
     "docs/配置与AI集成.md",
     "docs/使用指南.md",
-    "data/knowledge.db-journal",
-    "app/cli/knowledge.py.tmp.4116.594334e58666",
-    "README.md.tmp.4116.491e11af54e8",
-    "README.md.tmp.4116.274697221faa",
     "docs/FAQ与排错.md",
     "README.md",
     "docs/Web界面指南.md",
-    "docs/Web界面指南.md.tmp.4116.d2e46d4f9589",
-    "docs/使用指南.md.tmp.4116.34f9b97176e9",
     "AGENTS.md",
     "PROJECT_PLAN.md",
     "关联知识点.md",

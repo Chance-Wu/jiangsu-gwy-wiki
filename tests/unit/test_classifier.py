@@ -45,3 +45,16 @@ def test_default_subject(settings):
 def test_content_keywords(settings):
     """标题无节点名时，从内容关键词分类。"""
     assert classify(settings, "资料分析", "比重与平均数计算方法") == ["行测", "资料分析"]
+
+
+def test_political_content_to_changshi(settings):
+    """政治时政内容 → 行测/常识判断/政治（不被正文中的"增长"等通用词带偏）。"""
+    content = "习近平新时代中国特色社会主义思想明确了社会主要矛盾是人民日益增长的美好生活需要和不平衡不充分的发展之间的矛盾"
+    assert classify(settings, "八个明确", content) == ["行测", "常识判断", "政治"]
+    assert classify(settings, "四个全面", "全面从严治党、全面深化改革") == ["行测", "常识判断", "政治"]
+
+
+def test_short_generic_word_not_matched_in_content(settings):
+    """正文中的 2 字通用词（增长/比重）不应触发资料分析节点/模块匹配。"""
+    content = "人民生活水平不断增长，比重持续提高，全面深化改革持续推进"
+    assert classify(settings, "八个明确", content) == ["行测", "常识判断", "政治"]

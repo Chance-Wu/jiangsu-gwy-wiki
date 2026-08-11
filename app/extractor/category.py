@@ -62,6 +62,28 @@ _MODULE_KEYWORDS: list[tuple[str, tuple[str, ...]]] = [
     ("常识判断", ("常识", "法律常识", "历史常识", "地理常识", "科技常识", "文化常识")),
 ]
 
+# 政治时政关键词：标题/内容命中时归入 行测/常识判断/政治（此类内容高频出现
+# "增长/发展"等通用词，不能走资料分析的节点匹配）
+_POLITICAL_KEYWORDS = (
+    "习近平新时代中国特色社会主义思想",
+    "习近平",
+    "党代会",
+    "中全会",
+    "政府工作报告",
+    "全国两会",
+    "时政",
+    "两个一百年",
+    "五位一体",
+    "四个全面",
+    "全面深化改革",
+    "全面依法治国",
+    "全面从严治党",
+    "中央八项规定",
+    "脱贫攻坚",
+    "乡村振兴",
+    "新发展理念",
+)
+
 
 class CategoryClassifier:
     """按第 28 节优先级给知识分到合法分类路径。"""
@@ -87,22 +109,30 @@ class CategoryClassifier:
         if subject is None:
             return []
 
-        # 2. 关键词：分类节点名匹配（最长名称优先，叶子节点归到父级）
-        matched = self._match_deepest_node(subject, text)
+        # 2. 关键词：分类节点名匹配（标题优先，正文匹配要求名称 >= 3 字，
+        #    避免"增长"等通用词在正文中误触发资料分析）
+        matched = self._match_deepest_node(subject, title, content)
         if matched is not None:
             return list(matched)
 
-        # 3. 关键词：模块级兜底（行测）
-        module_path = self._match_module(subject, text)
+        # 3. 规则：政治时政内容 → 行测/常识判断/政治
+        #    （强信号，优先于通用模块关键词，避免正文中的"比重/增长"带偏分类）
+        if subject == "行测" and any(kw in text for kw in _POLITICAL_KEYWORDS):
+            political = self.taxonomy.get(("行测", "常识判断", "政治"))
+            if political is not None:
+                return list(political.path)
+
+        # 4. 关键词：模块级兜底（行测）
+        module_path = self._match_module(subject, title, content)
         if module_path:
             return module_path
 
-        # 4. 已有知识相似度：与已有知识标题归一化相同 → 沿用其分类
+        # 5. 已有知识相似度：与已有知识标题归一化相同 → 沿用其分类
         similar_path = self._match_existing(title)
         if similar_path:
             return similar_path
 
-        # 5. LLM（可选）
+        # 6. LLM（可选）
         if allow_llm and self.llm and self.llm.is_available():
             path = self._classify_by_llm(title, content)
             if path:
@@ -118,18 +148,27 @@ class CategoryClassifier:
                 return subject
         return "行测"
 
-    def _match_deepest_node(self, subject: str, text: str) -> list[str] | None:
-        """在科目子树内找名称出现在文本中的最深分类节点。
+    def _match_deepest_node(self, subject: str, title: str, content: str) -> list[str] | None:
+        """在科目子树内找名称出现在标题/正文中的最深分类节点。
 
+        - 标题匹配：名称长度不限（「数列」这类 2 字节点名可信）
+        - 正文匹配：名称须 >= 3 字，避免「增长」「比重」等通用词误触发
         叶子节点（无子分类）取父路径 —— 例如「增长率」归到 行测/资料分析/增长，
         避免出现 增长/增长率/增长率.md 这种冗余目录（第 71 节验收标准）。
         """
-        candidates: list[Category] = []
-        for cat in self.taxonomy.categories:
-            if cat.subject != subject or cat.level < 2:
-                continue
-            if cat.name and cat.name in text:
-                candidates.append(cat)
+
+        def collect(source: str, min_len: int) -> list[Category]:
+            result: list[Category] = []
+            for cat in self.taxonomy.categories:
+                if cat.subject != subject or cat.level < 2:
+                    continue
+                if cat.name and len(cat.name) >= min_len and cat.name in source:
+                    result.append(cat)
+            return result
+
+        candidates = collect(title, min_len=1)
+        if not candidates:
+            candidates = collect(content, min_len=3)
         if not candidates:
             return None
         # 最深节点优先（增长率 > 资料分析），同层级取名称更长者
@@ -143,14 +182,17 @@ class CategoryClassifier:
             return list(parent)
         return list(best.path)
 
-    def _match_module(self, subject: str, text: str) -> list[str] | None:
+    def _match_module(self, subject: str, title: str, content: str) -> list[str] | None:
         if subject != "行测":
             return None
-        for module, keywords in _MODULE_KEYWORDS:
-            if any(kw in text for kw in keywords):
-                cat = self.taxonomy.get((subject, module))
-                if cat is not None:
-                    return list(cat.path)
+        # 标题优先（任意长度）；正文兜底要求关键词 >= 3 字，避免"比重/概率"等通用词误触发
+        sources: list[tuple[str, int]] = [(title, 1), (content, 3)]
+        for source, min_len in sources:
+            for module, keywords in _MODULE_KEYWORDS:
+                if any(len(kw) >= min_len and kw in source for kw in keywords):
+                    cat = self.taxonomy.get((subject, module))
+                    if cat is not None:
+                        return list(cat.path)
         return None
 
     def _match_existing(self, title: str) -> list[str] | None:
