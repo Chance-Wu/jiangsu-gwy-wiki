@@ -626,6 +626,16 @@
       <data key="d8">2</data>
       <data key="d9">False</data>
     </node>
+    <node id="xingce-changshipanduan-jingji-chucifenpei-zaifenpei-sancifenpei">
+      <data key="d0">初次分配、再分配、三次分配</data>
+      <data key="d1">knowledge</data>
+      <data key="d2">行测/常识判断/经济</data>
+      <data key="d5">concept</data>
+      <data key="d6">candidate</data>
+      <data key="d7">4</data>
+      <data key="d8">2</data>
+      <data key="d9">False</data>
+    </node>
     <node id="xingce-ziliaofenxi-zengzhang-tongbiyuhuanbi">
       <data key="d0">同比与环比</data>
       <data key="d1">knowledge</data>
@@ -753,6 +763,14 @@
       <data key="d10">常识判断</data>
       <data key="d11">2024</data>
       <data key="d8">3</data>
+    </node>
+    <node id="q:q2024-007">
+      <data key="d0">q2024-007</data>
+      <data key="d1">question</data>
+      <data key="d3">行测</data>
+      <data key="d10">常识判断</data>
+      <data key="d11">2024</data>
+      <data key="d8">2</data>
     </node>
     <node id="m:ms-20260811-006">
       <data key="d0">ms-20260811-006</data>
@@ -1033,6 +1051,12 @@
       <data key="d14">tested_by</data>
     </edge>
     <edge source="xingce-changshipanduan-falv-zhongdaxingzhengjuecechengxuyujuecehoupinggu" target="q:q2024-005" id="0">
+      <data key="d14">tested_by</data>
+    </edge>
+    <edge source="xingce-changshipanduan-jingji-chucifenpei-zaifenpei-sancifenpei" target="cat:行测/常识判断/经济" id="0">
+      <data key="d14">belongs_to</data>
+    </edge>
+    <edge source="xingce-changshipanduan-jingji-chucifenpei-zaifenpei-sancifenpei" target="q:q2024-007" id="0">
       <data key="d14">tested_by</data>
     </edge>
     <edge source="xingce-ziliaofenxi-zengzhang-tongbiyuhuanbi" target="cat:行测/资料分析/增长" id="0">

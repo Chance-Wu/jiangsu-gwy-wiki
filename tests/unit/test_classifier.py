@@ -66,3 +66,9 @@ def test_legal_content_to_law(settings):
     assert classify(settings, "法治政府建设实施纲要（2021-2025年）", content) == ["行测", "常识判断", "法律"]
     assert classify(settings, "行政处罚法", "行政处罚的实施机关与程序") == ["行测", "常识判断", "法律"]
     assert classify(settings, "重大行政决策程序与决策后评估") == ["行测", "常识判断", "法律"]
+
+
+def test_economic_content_to_economy(settings):
+    """经济/分配内容 → 行测/常识判断/经济。"""
+    assert classify(settings, "初次分配、再分配、三次分配") == ["行测", "常识判断", "经济"]
+    assert classify(settings, "共同富裕", "构建初次分配、再分配、三次分配协调配套的基础性制度安排") == ["行测", "常识判断", "经济"]

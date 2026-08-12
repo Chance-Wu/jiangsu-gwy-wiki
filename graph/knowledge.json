@@ -1,7 +1,7 @@
 {
   "meta": {
-    "nodes": 101,
-    "edges": 115
+    "nodes": 103,
+    "edges": 117
   },
   "nodes": [
     {
@@ -700,6 +700,17 @@
       "verified": false
     },
     {
+      "id": "xingce-changshipanduan-jingji-chucifenpei-zaifenpei-sancifenpei",
+      "label": "初次分配、再分配、三次分配",
+      "kind": "knowledge",
+      "category": "行测/常识判断/经济",
+      "type": "concept",
+      "status": "candidate",
+      "importance": 4,
+      "difficulty": 2,
+      "verified": false
+    },
+    {
       "id": "xingce-ziliaofenxi-zengzhang-tongbiyuhuanbi",
       "label": "同比与环比",
       "kind": "knowledge",
@@ -840,6 +851,15 @@
       "module": "常识判断",
       "year": 2024,
       "difficulty": 3
+    },
+    {
+      "id": "q:q2024-007",
+      "label": "q2024-007",
+      "kind": "question",
+      "subject": "行测",
+      "module": "常识判断",
+      "year": 2024,
+      "difficulty": 2
     },
     {
       "id": "m:ms-20260811-006",
@@ -1302,6 +1322,16 @@
     {
       "source": "xingce-changshipanduan-falv-zhongdaxingzhengjuecechengxuyujuecehoupinggu",
       "target": "q:q2024-005",
+      "type": "tested_by"
+    },
+    {
+      "source": "xingce-changshipanduan-jingji-chucifenpei-zaifenpei-sancifenpei",
+      "target": "cat:行测/常识判断/经济",
+      "type": "belongs_to"
+    },
+    {
+      "source": "xingce-changshipanduan-jingji-chucifenpei-zaifenpei-sancifenpei",
+      "target": "q:q2024-007",
       "type": "tested_by"
     },
     {

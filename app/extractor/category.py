@@ -103,6 +103,25 @@ _LEGAL_KEYWORDS = (
     "执法",
 )
 
+# 经济关键词：命中时归入 行测/常识判断/经济
+_ECONOMIC_KEYWORDS = (
+    "初次分配",
+    "再分配",
+    "三次分配",
+    "共同富裕",
+    "收入分配",
+    "按劳分配",
+    "市场经济",
+    "宏观调控",
+    "货币政策",
+    "财政政策",
+    "通货膨胀",
+    "通货紧缩",
+    "基尼系数",
+    "供给侧",
+    "国内生产总值",
+)
+
 
 class CategoryClassifier:
     """按第 28 节优先级给知识分到合法分类路径。"""
@@ -140,24 +159,30 @@ class CategoryClassifier:
             if legal is not None:
                 return list(legal.path)
 
-        # 4. 规则：政治时政内容 → 行测/常识判断/政治
+        # 4. 规则：经济内容 → 行测/常识判断/经济
+        if subject == "行测" and any(kw in text for kw in _ECONOMIC_KEYWORDS):
+            economic = self.taxonomy.get(("行测", "常识判断", "经济"))
+            if economic is not None:
+                return list(economic.path)
+
+        # 5. 规则：政治时政内容 → 行测/常识判断/政治
         #    （强信号，优先于通用模块关键词，避免正文中的"比重/增长"带偏分类）
         if subject == "行测" and any(kw in text for kw in _POLITICAL_KEYWORDS):
             political = self.taxonomy.get(("行测", "常识判断", "政治"))
             if political is not None:
                 return list(political.path)
 
-        # 5. 关键词：模块级兜底（行测）
+        # 6. 关键词：模块级兜底（行测）
         module_path = self._match_module(subject, title, content)
         if module_path:
             return module_path
 
-        # 6. 已有知识相似度：与已有知识标题归一化相同 → 沿用其分类
+        # 7. 已有知识相似度：与已有知识标题归一化相同 → 沿用其分类
         similar_path = self._match_existing(title)
         if similar_path:
             return similar_path
 
-        # 7. LLM（可选）
+        # 8. LLM（可选）
         if allow_llm and self.llm and self.llm.is_available():
             path = self._classify_by_llm(title, content)
             if path:
