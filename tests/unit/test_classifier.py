@@ -102,3 +102,18 @@ def test_cultural_content_to_culture(settings):
     """文化内容（二十四节气等）→ 行测/常识判断/文化。"""
     assert classify(settings, "二十四节气") == ["行测", "常识判断", "文化"]
     assert classify(settings, "传统节日", "中秋节吃月饼赏月") == ["行测", "常识判断", "文化"]
+
+
+def test_logic_content_to_logic(settings):
+    """逻辑内容（韦恩图等）→ 行测/判断推理/逻辑判断。"""
+    assert classify(settings, "韦恩图", "用圆表示集合及其关系的图示") == ["行测", "判断推理", "逻辑判断"]
+    assert classify(settings, "直言命题与三段论") == ["行测", "判断推理", "逻辑判断"]
+
+
+def test_title_hit_wins_over_content(settings):
+    """标题命中领域规则优先：正文引用他领域例词不干扰（韦恩图举例国家公园）。"""
+    content = "国家公园管理机构与其他部门职责无交叉，属全异关系"
+    assert classify(settings, "韦恩图（集合关系）", content) == ["行测", "判断推理", "逻辑判断"]
+    # 反向：国家公园知识正文提到韦恩图，仍归政治
+    content2 = "集合关系（韦恩图）考点：管理机构与其他部门外部相切"
+    assert classify(settings, "国家公园体制", content2) == ["行测", "常识判断", "政治"]

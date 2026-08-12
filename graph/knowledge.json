@@ -1,7 +1,7 @@
 {
   "meta": {
-    "nodes": 110,
-    "edges": 124
+    "nodes": 112,
+    "edges": 126
   },
   "nodes": [
     {
@@ -645,6 +645,17 @@
       "level": 2
     },
     {
+      "id": "xingce-panduantuili-luojipanduan-weientu-jiheguanxi",
+      "label": "韦恩图（集合关系）",
+      "kind": "knowledge",
+      "category": "行测/判断推理/逻辑判断",
+      "type": "method",
+      "status": "candidate",
+      "importance": 4,
+      "difficulty": 2,
+      "verified": false
+    },
+    {
       "id": "xingce-changshipanduan-zhengzhi-weidajiandangjingshen",
       "label": "伟大建党精神",
       "kind": "knowledge",
@@ -927,6 +938,15 @@
       "kind": "question",
       "subject": "行测",
       "module": "常识判断",
+      "year": 2024,
+      "difficulty": 2
+    },
+    {
+      "id": "q:q2024-012",
+      "label": "q2024-012",
+      "kind": "question",
+      "subject": "行测",
+      "module": "判断推理",
       "year": 2024,
       "difficulty": 2
     },
@@ -1327,6 +1347,16 @@
       "source": "cat:江苏特色/江苏时政",
       "target": "cat:江苏特色",
       "type": "belongs_to"
+    },
+    {
+      "source": "xingce-panduantuili-luojipanduan-weientu-jiheguanxi",
+      "target": "cat:行测/判断推理/逻辑判断",
+      "type": "belongs_to"
+    },
+    {
+      "source": "xingce-panduantuili-luojipanduan-weientu-jiheguanxi",
+      "target": "q:q2024-012",
+      "type": "tested_by"
     },
     {
       "source": "xingce-changshipanduan-zhengzhi-weidajiandangjingshen",

@@ -107,6 +107,20 @@ _CULTURAL_KEYWORDS = (
     "四大发明",
 )
 
+# 逻辑关键词：命中时归入 行测/判断推理/逻辑判断
+_LOGIC_KEYWORDS = (
+    "韦恩图",
+    "维恩图",
+    "集合关系",
+    "直言命题",
+    "三段论",
+    "假言命题",
+    "联言命题",
+    "选言命题",
+    "模态命题",
+    "逻辑推理",
+)
+
 # 法律关键词：命中时归入 行测/常识判断/法律（优先于政治规则——法治文件属于法律类）
 _LEGAL_KEYWORDS = (
     "法治政府",
@@ -176,15 +190,24 @@ class CategoryClassifier:
         if subject is None:
             return []
 
-        # 2. 领域规则：法律/经济/政治内容 → 行测/常识判断 细分
+        # 2. 领域规则：法律/经济/政治/文化/逻辑内容 → 行测 细分
         #    （仅当标题未明确指向 申论/公基/江苏特色 时生效）
+        #    标题命中优先于正文命中：正文可能引用其他领域的例词
+        #    （如"韦恩图"知识举例"国家公园"），标题才是最可靠信号。
+        _DOMAIN_RULES = (
+            (_LEGAL_KEYWORDS, ("行测", "常识判断", "法律")),
+            (_ECONOMIC_KEYWORDS, ("行测", "常识判断", "经济")),
+            (_POLITICAL_KEYWORDS, ("行测", "常识判断", "政治")),
+            (_CULTURAL_KEYWORDS, ("行测", "常识判断", "文化")),
+            (_LOGIC_KEYWORDS, ("行测", "判断推理", "逻辑判断")),
+        )
         if not self._title_has_subject(title):
-            for keywords, path in (
-                (_LEGAL_KEYWORDS, ("行测", "常识判断", "法律")),
-                (_ECONOMIC_KEYWORDS, ("行测", "常识判断", "经济")),
-                (_POLITICAL_KEYWORDS, ("行测", "常识判断", "政治")),
-                (_CULTURAL_KEYWORDS, ("行测", "常识判断", "文化")),
-            ):
+            for keywords, path in _DOMAIN_RULES:
+                if any(kw in title for kw in keywords):
+                    cat = self.taxonomy.get(path)
+                    if cat is not None:
+                        return list(cat.path)
+            for keywords, path in _DOMAIN_RULES:
                 if any(kw in text for kw in keywords):
                     cat = self.taxonomy.get(path)
                     if cat is not None:
