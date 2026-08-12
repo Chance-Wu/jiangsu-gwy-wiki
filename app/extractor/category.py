@@ -121,6 +121,21 @@ _LOGIC_KEYWORDS = (
     "逻辑推理",
 )
 
+# 申论热点关键词：命中时归入 申论/热点分析
+_SHENLUN_TOPIC_KEYWORDS = (
+    "公共管理",
+    "放管服",
+    "政务服务",
+    "数字政府",
+    "基层治理",
+    "一网通办",
+    "最多跑一次",
+    "网格化",
+    "枫桥经验",
+    "接诉即办",
+    "营商环境",
+)
+
 # 法律关键词：命中时归入 行测/常识判断/法律（优先于政治规则——法治文件属于法律类）
 _LEGAL_KEYWORDS = (
     "法治政府",
@@ -200,6 +215,7 @@ class CategoryClassifier:
             (_POLITICAL_KEYWORDS, ("行测", "常识判断", "政治")),
             (_CULTURAL_KEYWORDS, ("行测", "常识判断", "文化")),
             (_LOGIC_KEYWORDS, ("行测", "判断推理", "逻辑判断")),
+            (_SHENLUN_TOPIC_KEYWORDS, ("申论", "热点分析")),
         )
         if not self._title_has_subject(title):
             for keywords, path in _DOMAIN_RULES:

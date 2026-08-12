@@ -117,3 +117,9 @@ def test_title_hit_wins_over_content(settings):
     # 反向：国家公园知识正文提到韦恩图，仍归政治
     content2 = "集合关系（韦恩图）考点：管理机构与其他部门外部相切"
     assert classify(settings, "国家公园体制", content2) == ["行测", "常识判断", "政治"]
+
+
+def test_shenlun_topic_to_hotspot(settings):
+    """公共管理热点 → 申论/热点分析。"""
+    assert classify(settings, "公共管理新举措的共同点") == ["申论", "热点分析"]
+    assert classify(settings, "放管服改革", "深化政务服务改革，优化营商环境") == ["申论", "热点分析"]

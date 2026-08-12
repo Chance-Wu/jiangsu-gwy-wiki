@@ -576,6 +576,16 @@
       <data key="d3">江苏特色</data>
       <data key="d4">2</data>
     </node>
+    <node id="shenlun-redianfenxi-gonggongguanlixinjucuodegongtongdian">
+      <data key="d0">公共管理新举措的共同点</data>
+      <data key="d1">knowledge</data>
+      <data key="d2">申论/热点分析</data>
+      <data key="d5">summary</data>
+      <data key="d6">candidate</data>
+      <data key="d7">4</data>
+      <data key="d8">2</data>
+      <data key="d9">False</data>
+    </node>
     <node id="xingce-panduantuili-luojipanduan-weientu-jiheguanxi">
       <data key="d0">韦恩图（集合关系）</data>
       <data key="d1">knowledge</data>
@@ -852,6 +862,14 @@
       <data key="d11">2024</data>
       <data key="d8">2</data>
     </node>
+    <node id="q:q2024-013">
+      <data key="d0">q2024-013</data>
+      <data key="d1">question</data>
+      <data key="d3">申论</data>
+      <data key="d10">热点分析</data>
+      <data key="d11">2024</data>
+      <data key="d8">2</data>
+    </node>
     <node id="m:ms-20260811-006">
       <data key="d0">ms-20260811-006</data>
       <data key="d1">mistake</data>
@@ -1093,6 +1111,12 @@
     </edge>
     <edge source="cat:江苏特色/江苏时政" target="cat:江苏特色" id="0">
       <data key="d14">belongs_to</data>
+    </edge>
+    <edge source="shenlun-redianfenxi-gonggongguanlixinjucuodegongtongdian" target="cat:申论/热点分析" id="0">
+      <data key="d14">belongs_to</data>
+    </edge>
+    <edge source="shenlun-redianfenxi-gonggongguanlixinjucuodegongtongdian" target="q:q2024-013" id="0">
+      <data key="d14">tested_by</data>
     </edge>
     <edge source="xingce-panduantuili-luojipanduan-weientu-jiheguanxi" target="cat:行测/判断推理/逻辑判断" id="0">
       <data key="d14">belongs_to</data>

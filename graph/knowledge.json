@@ -1,7 +1,7 @@
 {
   "meta": {
-    "nodes": 112,
-    "edges": 126
+    "nodes": 114,
+    "edges": 128
   },
   "nodes": [
     {
@@ -645,6 +645,17 @@
       "level": 2
     },
     {
+      "id": "shenlun-redianfenxi-gonggongguanlixinjucuodegongtongdian",
+      "label": "公共管理新举措的共同点",
+      "kind": "knowledge",
+      "category": "申论/热点分析",
+      "type": "summary",
+      "status": "candidate",
+      "importance": 4,
+      "difficulty": 2,
+      "verified": false
+    },
+    {
       "id": "xingce-panduantuili-luojipanduan-weientu-jiheguanxi",
       "label": "韦恩图（集合关系）",
       "kind": "knowledge",
@@ -947,6 +958,15 @@
       "kind": "question",
       "subject": "行测",
       "module": "判断推理",
+      "year": 2024,
+      "difficulty": 2
+    },
+    {
+      "id": "q:q2024-013",
+      "label": "q2024-013",
+      "kind": "question",
+      "subject": "申论",
+      "module": "热点分析",
       "year": 2024,
       "difficulty": 2
     },
@@ -1347,6 +1367,16 @@
       "source": "cat:江苏特色/江苏时政",
       "target": "cat:江苏特色",
       "type": "belongs_to"
+    },
+    {
+      "source": "shenlun-redianfenxi-gonggongguanlixinjucuodegongtongdian",
+      "target": "cat:申论/热点分析",
+      "type": "belongs_to"
+    },
+    {
+      "source": "shenlun-redianfenxi-gonggongguanlixinjucuodegongtongdian",
+      "target": "q:q2024-013",
+      "type": "tested_by"
     },
     {
       "source": "xingce-panduantuili-luojipanduan-weientu-jiheguanxi",
