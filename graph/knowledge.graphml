@@ -606,6 +606,16 @@
       <data key="d8">2</data>
       <data key="d9">False</data>
     </node>
+    <node id="xingce-changshipanduan-wenhua-ershisijieqi">
+      <data key="d0">二十四节气</data>
+      <data key="d1">knowledge</data>
+      <data key="d2">行测/常识判断/文化</data>
+      <data key="d5">fact</data>
+      <data key="d6">candidate</data>
+      <data key="d7">4</data>
+      <data key="d8">2</data>
+      <data key="d9">False</data>
+    </node>
     <node id="xingce-changshipanduan-falv-fazhizhengfujiansheshishigangyao-2021-2025-nian">
       <data key="d0">法治政府建设实施纲要（2021-2025年）</data>
       <data key="d1">knowledge</data>
@@ -815,6 +825,14 @@
       <data key="d10">常识判断</data>
       <data key="d11">2024</data>
       <data key="d8">3</data>
+    </node>
+    <node id="q:q2024-011">
+      <data key="d0">q2024-011</data>
+      <data key="d1">question</data>
+      <data key="d3">行测</data>
+      <data key="d10">常识判断</data>
+      <data key="d11">2024</data>
+      <data key="d8">2</data>
     </node>
     <node id="m:ms-20260811-006">
       <data key="d0">ms-20260811-006</data>
@@ -1074,6 +1092,12 @@
       <data key="d14">belongs_to</data>
     </edge>
     <edge source="xingce-changshipanduan-zhengzhi-guojiagongyuantizhi" target="q:q2024-010" id="0">
+      <data key="d14">tested_by</data>
+    </edge>
+    <edge source="xingce-changshipanduan-wenhua-ershisijieqi" target="cat:行测/常识判断/文化" id="0">
+      <data key="d14">belongs_to</data>
+    </edge>
+    <edge source="xingce-changshipanduan-wenhua-ershisijieqi" target="q:q2024-011" id="0">
       <data key="d14">tested_by</data>
     </edge>
     <edge source="xingce-changshipanduan-falv-fazhizhengfujiansheshishigangyao-2021-2025-nian" target="cat:行测/常识判断/法律" id="0">

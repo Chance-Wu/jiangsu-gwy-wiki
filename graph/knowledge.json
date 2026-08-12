@@ -1,7 +1,7 @@
 {
   "meta": {
-    "nodes": 108,
-    "edges": 122
+    "nodes": 110,
+    "edges": 124
   },
   "nodes": [
     {
@@ -678,6 +678,17 @@
       "verified": false
     },
     {
+      "id": "xingce-changshipanduan-wenhua-ershisijieqi",
+      "label": "二十四节气",
+      "kind": "knowledge",
+      "category": "行测/常识判断/文化",
+      "type": "fact",
+      "status": "candidate",
+      "importance": 4,
+      "difficulty": 2,
+      "verified": false
+    },
+    {
       "id": "xingce-changshipanduan-falv-fazhizhengfujiansheshishigangyao-2021-2025-nian",
       "label": "法治政府建设实施纲要（2021-2025年）",
       "kind": "knowledge",
@@ -909,6 +920,15 @@
       "module": "常识判断",
       "year": 2024,
       "difficulty": 3
+    },
+    {
+      "id": "q:q2024-011",
+      "label": "q2024-011",
+      "kind": "question",
+      "subject": "行测",
+      "module": "常识判断",
+      "year": 2024,
+      "difficulty": 2
     },
     {
       "id": "m:ms-20260811-006",
@@ -1336,6 +1356,16 @@
     {
       "source": "xingce-changshipanduan-zhengzhi-guojiagongyuantizhi",
       "target": "q:q2024-010",
+      "type": "tested_by"
+    },
+    {
+      "source": "xingce-changshipanduan-wenhua-ershisijieqi",
+      "target": "cat:行测/常识判断/文化",
+      "type": "belongs_to"
+    },
+    {
+      "source": "xingce-changshipanduan-wenhua-ershisijieqi",
+      "target": "q:q2024-011",
       "type": "tested_by"
     },
     {

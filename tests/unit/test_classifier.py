@@ -96,3 +96,9 @@ def test_eco_policy_to_politics(settings):
     """生态时政（国家公园等）→ 行测/常识判断/政治。"""
     assert classify(settings, "国家公园体制", "第一批国家公园实行统一规范高效的管理体制") == ["行测", "常识判断", "政治"]
     assert classify(settings, "碳中和与碳达峰") == ["行测", "常识判断", "政治"]
+
+
+def test_cultural_content_to_culture(settings):
+    """文化内容（二十四节气等）→ 行测/常识判断/文化。"""
+    assert classify(settings, "二十四节气") == ["行测", "常识判断", "文化"]
+    assert classify(settings, "传统节日", "中秋节吃月饼赏月") == ["行测", "常识判断", "文化"]

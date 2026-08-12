@@ -89,6 +89,24 @@ _POLITICAL_KEYWORDS = (
     "生态文明",
 )
 
+# 文化关键词：命中时归入 行测/常识判断/文化
+_CULTURAL_KEYWORDS = (
+    "二十四节气",
+    "节气",
+    "传统节日",
+    "非物质文化遗产",
+    "端午节",
+    "中秋节",
+    "清明节",
+    "春节",
+    "唐诗",
+    "宋词",
+    "京剧",
+    "书法",
+    "四书五经",
+    "四大发明",
+)
+
 # 法律关键词：命中时归入 行测/常识判断/法律（优先于政治规则——法治文件属于法律类）
 _LEGAL_KEYWORDS = (
     "法治政府",
@@ -165,6 +183,7 @@ class CategoryClassifier:
                 (_LEGAL_KEYWORDS, ("行测", "常识判断", "法律")),
                 (_ECONOMIC_KEYWORDS, ("行测", "常识判断", "经济")),
                 (_POLITICAL_KEYWORDS, ("行测", "常识判断", "政治")),
+                (_CULTURAL_KEYWORDS, ("行测", "常识判断", "文化")),
             ):
                 if any(kw in text for kw in keywords):
                     cat = self.taxonomy.get(path)
