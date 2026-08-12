@@ -1,7 +1,7 @@
 {
   "meta": {
-    "nodes": 99,
-    "edges": 112
+    "nodes": 100,
+    "edges": 114
   },
   "nodes": [
     {
@@ -645,6 +645,17 @@
       "level": 2
     },
     {
+      "id": "xingce-changshipanduan-zhengzhi-weidajiandangjingshen",
+      "label": "伟大建党精神",
+      "kind": "knowledge",
+      "category": "行测/常识判断/政治",
+      "type": "theory",
+      "status": "candidate",
+      "importance": 4,
+      "difficulty": 2,
+      "verified": false
+    },
+    {
       "id": "xingce-changshipanduan-zhengzhi-bagemingque",
       "label": "八个明确",
       "kind": "knowledge",
@@ -1218,6 +1229,16 @@
       "source": "cat:江苏特色/江苏时政",
       "target": "cat:江苏特色",
       "type": "belongs_to"
+    },
+    {
+      "source": "xingce-changshipanduan-zhengzhi-weidajiandangjingshen",
+      "target": "cat:行测/常识判断/政治",
+      "type": "belongs_to"
+    },
+    {
+      "source": "xingce-changshipanduan-zhengzhi-weidajiandangjingshen",
+      "target": "xingce-changshipanduan-zhengzhi-bagemingque",
+      "type": "related"
     },
     {
       "source": "xingce-changshipanduan-zhengzhi-bagemingque",
