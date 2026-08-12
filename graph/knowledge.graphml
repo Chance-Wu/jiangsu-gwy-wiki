@@ -596,6 +596,16 @@
       <data key="d8">2</data>
       <data key="d9">False</data>
     </node>
+    <node id="xingce-changshipanduan-falv-xingzhengzhifayiju">
+      <data key="d0">行政执法依据</data>
+      <data key="d1">knowledge</data>
+      <data key="d2">行测/常识判断/法律</data>
+      <data key="d5">rule</data>
+      <data key="d6">candidate</data>
+      <data key="d7">3</data>
+      <data key="d8">2</data>
+      <data key="d9">False</data>
+    </node>
     <node id="xingce-changshipanduan-falv-zhongdaxingzhengjuecechengxuyujuecehoupinggu">
       <data key="d0">重大行政决策程序与决策后评估</data>
       <data key="d1">knowledge</data>
@@ -949,6 +959,15 @@
     </edge>
     <edge source="xingce-changshipanduan-falv-fazhizhengfujiansheshishigangyao-2021-2025-nian" target="cat:行测/常识判断/法律" id="0">
       <data key="d14">belongs_to</data>
+    </edge>
+    <edge source="xingce-changshipanduan-falv-xingzhengzhifayiju" target="cat:行测/常识判断/法律" id="0">
+      <data key="d14">belongs_to</data>
+    </edge>
+    <edge source="xingce-changshipanduan-falv-xingzhengzhifayiju" target="xingce-changshipanduan-falv-fazhizhengfujiansheshishigangyao-2021-2025-nian" id="0">
+      <data key="d14">related</data>
+    </edge>
+    <edge source="xingce-changshipanduan-falv-xingzhengzhifayiju" target="xingce-changshipanduan-falv-zhongdaxingzhengjuecechengxuyujuecehoupinggu" id="0">
+      <data key="d14">related</data>
     </edge>
     <edge source="xingce-changshipanduan-falv-zhongdaxingzhengjuecechengxuyujuecehoupinggu" target="cat:行测/常识判断/法律" id="0">
       <data key="d14">belongs_to</data>

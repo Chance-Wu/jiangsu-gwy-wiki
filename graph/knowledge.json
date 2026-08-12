@@ -1,7 +1,7 @@
 {
   "meta": {
-    "nodes": 95,
-    "edges": 106
+    "nodes": 96,
+    "edges": 109
   },
   "nodes": [
     {
@@ -667,6 +667,17 @@
       "verified": false
     },
     {
+      "id": "xingce-changshipanduan-falv-xingzhengzhifayiju",
+      "label": "行政执法依据",
+      "kind": "knowledge",
+      "category": "行测/常识判断/法律",
+      "type": "rule",
+      "status": "candidate",
+      "importance": 3,
+      "difficulty": 2,
+      "verified": false
+    },
+    {
       "id": "xingce-changshipanduan-falv-zhongdaxingzhengjuecechengxuyujuecehoupinggu",
       "label": "重大行政决策程序与决策后评估",
       "kind": "knowledge",
@@ -1190,6 +1201,21 @@
       "source": "xingce-changshipanduan-falv-fazhizhengfujiansheshishigangyao-2021-2025-nian",
       "target": "cat:行测/常识判断/法律",
       "type": "belongs_to"
+    },
+    {
+      "source": "xingce-changshipanduan-falv-xingzhengzhifayiju",
+      "target": "cat:行测/常识判断/法律",
+      "type": "belongs_to"
+    },
+    {
+      "source": "xingce-changshipanduan-falv-xingzhengzhifayiju",
+      "target": "xingce-changshipanduan-falv-fazhizhengfujiansheshishigangyao-2021-2025-nian",
+      "type": "related"
+    },
+    {
+      "source": "xingce-changshipanduan-falv-xingzhengzhifayiju",
+      "target": "xingce-changshipanduan-falv-zhongdaxingzhengjuecechengxuyujuecehoupinggu",
+      "type": "related"
     },
     {
       "source": "xingce-changshipanduan-falv-zhongdaxingzhengjuecechengxuyujuecehoupinggu",
