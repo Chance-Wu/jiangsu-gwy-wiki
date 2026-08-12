@@ -1,7 +1,7 @@
 {
   "meta": {
-    "nodes": 97,
-    "edges": 110
+    "nodes": 98,
+    "edges": 111
   },
   "nodes": [
     {
@@ -804,6 +804,15 @@
       "difficulty": 3
     },
     {
+      "id": "q:q2024-004",
+      "label": "q2024-004",
+      "kind": "question",
+      "subject": "行测",
+      "module": "常识判断",
+      "year": 2024,
+      "difficulty": 3
+    },
+    {
       "id": "m:ms-20260811-006",
       "label": "ms-20260811-006",
       "kind": "mistake",
@@ -1239,6 +1248,11 @@
     {
       "source": "xingce-changshipanduan-falv-zhongdaxingzhengjuecechengxuyujuecehoupinggu",
       "target": "q:q2024-003",
+      "type": "tested_by"
+    },
+    {
+      "source": "xingce-changshipanduan-falv-zhongdaxingzhengjuecechengxuyujuecehoupinggu",
+      "target": "q:q2024-004",
       "type": "tested_by"
     },
     {

@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "knowledge/行测/常识判断/法律/重大行政决策程序与决策后评估.md",
+                "file": "questions/行测/常识判断/2024/003.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "重大行政决策程序与决策后评估"
+              "title": "003"
             }
           }
         ],
@@ -189,13 +189,19 @@
   "active": "eb007cbcae74da2a",
   "lastOpenFiles": [
     "data/knowledge.db-journal",
-    "sources/inbox/20260812-001.json",
+    "sources/inbox/20260812-002.json",
+    "questions/行测/常识判断/2024/004.md",
+    "questions/行测/资料分析/2024/001.md",
+    "questions/行测/资料分析/2024/002.md",
     "questions/行测/常识判断/2024/003.md",
+    "mistakes/行测/ms-20260811-006.md",
+    "mistakes/行测/ms-20260811-003.md",
+    "knowledge/行测/常识判断/法律/重大行政决策程序与决策后评估.md",
+    "sources/inbox/20260812-001.json",
     "questions/行测/常识判断/2024",
     "questions/行测/常识判断",
     "knowledge/行测/常识判断/法律/法治政府建设实施纲要（2021-2025年）.md",
     "knowledge/行测/常识判断/法律/行政执法依据.md",
-    "knowledge/行测/常识判断/法律/重大行政决策程序与决策后评估.md",
     "tests/unit/test_classifier.py.tmp.41416.c5c8c19adcbe",
     "app/extractor/category.py.tmp.41416.7b8c4237aaa4",
     "tests/integration/test_m5_flow.py.tmp.41416.496274ab53d9",
@@ -203,8 +209,6 @@
     "tests/unit/test_text.py.tmp.41416.bb8952231580",
     "knowledge/行测/常识判断/法律",
     "tests/unit/test_classifier.py.tmp.41416.02d2fe459866",
-    "app/extractor/category.py.tmp.41416.ea05f757fe81",
-    "mistakes/行测/ms-20260811-003.md",
     "knowledge/行测/资料分析/增长/八个明确.md",
     "knowledge/行测/资料分析/增长/混合增长率.md",
     "docs/CLI命令参考.md",
@@ -219,10 +223,6 @@
     "knowledge/行测/资料分析/增长/把现期量当成基期量直接乘了增长率.md",
     "基期量.md",
     "knowledge/行测/资料分析/增长/基期量.md",
-    "knowledge/行测/资料分析/增长/现期量.md",
-    "questions/行测/资料分析/2024/001.md",
-    "knowledge/行测/资料分析/增长/增长率.md",
-    "knowledge/行测/资料分析/增长/基期量是资料分析的基础概念.md",
-    "knowledge/行测/资料分析/增长/增长量.md"
+    "knowledge/行测/资料分析/增长/现期量.md"
   ]
 }
