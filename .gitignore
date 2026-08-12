@@ -29,5 +29,9 @@ Thumbs.db
 .vscode/
 *.swp
 
+# Obsidian 本地界面状态（工作区布局随打开而变化，不入库）
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
 # ZCode 会话计划产物
 .zcode/plans/
