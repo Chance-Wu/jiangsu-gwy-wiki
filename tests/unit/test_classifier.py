@@ -65,3 +65,4 @@ def test_legal_content_to_law(settings):
     content = "法治政府建设实施纲要提出健全行政执法工作体系，全面推进严格规范公正文明执法"
     assert classify(settings, "法治政府建设实施纲要（2021-2025年）", content) == ["行测", "常识判断", "法律"]
     assert classify(settings, "行政处罚法", "行政处罚的实施机关与程序") == ["行测", "常识判断", "法律"]
+    assert classify(settings, "重大行政决策程序与决策后评估") == ["行测", "常识判断", "法律"]

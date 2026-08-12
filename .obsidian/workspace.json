@@ -187,9 +187,12 @@
   },
   "active": "eb007cbcae74da2a",
   "lastOpenFiles": [
-    "tests/integration/test_m5_flow.py.tmp.41416.496274ab53d9",
-    "knowledge/行测/常识判断/法律/法治政府建设实施纲要（2021-2025年）.md",
+    "knowledge/行测/常识判断/法律/重大行政决策程序与决策后评估.md",
     "data/knowledge.db-journal",
+    "knowledge/行测/常识判断/法律/法治政府建设实施纲要（2021-2025年）.md",
+    "tests/unit/test_classifier.py.tmp.41416.c5c8c19adcbe",
+    "app/extractor/category.py.tmp.41416.7b8c4237aaa4",
+    "tests/integration/test_m5_flow.py.tmp.41416.496274ab53d9",
     "knowledge/行测/常识判断/政治/八个明确.md",
     "tests/unit/test_text.py.tmp.41416.bb8952231580",
     "knowledge/行测/常识判断/法律",
@@ -198,9 +201,6 @@
     "mistakes/行测/ms-20260811-003.md",
     "app/extractor/category.py.tmp.29080.62bdf7b9963b",
     "knowledge/行测/常识判断/政治",
-    "knowledge/行测/常识判断",
-    "app/extractor/category.py.tmp.29080.364a75dabdc7",
-    "tests/unit/test_classifier.py.tmp.29080.0a5eea385c55",
     "knowledge/行测/资料分析/增长/八个明确.md",
     "knowledge/行测/资料分析/增长/混合增长率.md",
     "docs/CLI命令参考.md",
@@ -221,7 +221,6 @@
     "knowledge/行测/资料分析/增长/基期量是资料分析的基础概念.md",
     "knowledge/行测/资料分析/增长/增长量.md",
     "knowledge/行测/资料分析/增长/基期量是资料分析的基础概念，指比较基准期的数值.md",
-    "tests/fixtures/sample_knowledge.md",
-    "增长量.md"
+    "tests/fixtures/sample_knowledge.md"
   ]
 }
