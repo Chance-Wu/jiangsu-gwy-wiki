@@ -90,3 +90,9 @@ def test_common_node_word_in_content_not_hijack(settings):
     """正文出现"综合分析"等资料分析节点名时，法律规则仍优先（领域规则先于节点匹配）。"""
     content = "分析路径：问题-原因-对策；网络虚拟财产受民法典保护，需加快确权立法"
     assert classify(settings, "网络虚拟财产保护", content) == ["行测", "常识判断", "法律"]
+
+
+def test_eco_policy_to_politics(settings):
+    """生态时政（国家公园等）→ 行测/常识判断/政治。"""
+    assert classify(settings, "国家公园体制", "第一批国家公园实行统一规范高效的管理体制") == ["行测", "常识判断", "政治"]
+    assert classify(settings, "碳中和与碳达峰") == ["行测", "常识判断", "政治"]

@@ -1,7 +1,7 @@
 {
   "meta": {
-    "nodes": 106,
-    "edges": 120
+    "nodes": 108,
+    "edges": 122
   },
   "nodes": [
     {
@@ -667,6 +667,17 @@
       "verified": false
     },
     {
+      "id": "xingce-changshipanduan-zhengzhi-guojiagongyuantizhi",
+      "label": "国家公园体制",
+      "kind": "knowledge",
+      "category": "行测/常识判断/政治",
+      "type": "policy",
+      "status": "candidate",
+      "importance": 4,
+      "difficulty": 2,
+      "verified": false
+    },
+    {
       "id": "xingce-changshipanduan-falv-fazhizhengfujiansheshishigangyao-2021-2025-nian",
       "label": "法治政府建设实施纲要（2021-2025年）",
       "kind": "knowledge",
@@ -884,6 +895,15 @@
     {
       "id": "q:q2024-009",
       "label": "q2024-009",
+      "kind": "question",
+      "subject": "行测",
+      "module": "常识判断",
+      "year": 2024,
+      "difficulty": 3
+    },
+    {
+      "id": "q:q2024-010",
+      "label": "q2024-010",
       "kind": "question",
       "subject": "行测",
       "module": "常识判断",
@@ -1307,6 +1327,16 @@
       "source": "xingce-changshipanduan-zhengzhi-bagemingque",
       "target": "cat:行测/常识判断/政治",
       "type": "belongs_to"
+    },
+    {
+      "source": "xingce-changshipanduan-zhengzhi-guojiagongyuantizhi",
+      "target": "cat:行测/常识判断/政治",
+      "type": "belongs_to"
+    },
+    {
+      "source": "xingce-changshipanduan-zhengzhi-guojiagongyuantizhi",
+      "target": "q:q2024-010",
+      "type": "tested_by"
     },
     {
       "source": "xingce-changshipanduan-falv-fazhizhengfujiansheshishigangyao-2021-2025-nian",

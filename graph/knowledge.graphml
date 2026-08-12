@@ -596,6 +596,16 @@
       <data key="d8">2</data>
       <data key="d9">False</data>
     </node>
+    <node id="xingce-changshipanduan-zhengzhi-guojiagongyuantizhi">
+      <data key="d0">国家公园体制</data>
+      <data key="d1">knowledge</data>
+      <data key="d2">行测/常识判断/政治</data>
+      <data key="d5">policy</data>
+      <data key="d6">candidate</data>
+      <data key="d7">4</data>
+      <data key="d8">2</data>
+      <data key="d9">False</data>
+    </node>
     <node id="xingce-changshipanduan-falv-fazhizhengfujiansheshishigangyao-2021-2025-nian">
       <data key="d0">法治政府建设实施纲要（2021-2025年）</data>
       <data key="d1">knowledge</data>
@@ -792,6 +802,14 @@
     </node>
     <node id="q:q2024-009">
       <data key="d0">q2024-009</data>
+      <data key="d1">question</data>
+      <data key="d3">行测</data>
+      <data key="d10">常识判断</data>
+      <data key="d11">2024</data>
+      <data key="d8">3</data>
+    </node>
+    <node id="q:q2024-010">
+      <data key="d0">q2024-010</data>
       <data key="d1">question</data>
       <data key="d3">行测</data>
       <data key="d10">常识判断</data>
@@ -1051,6 +1069,12 @@
     </edge>
     <edge source="xingce-changshipanduan-zhengzhi-bagemingque" target="cat:行测/常识判断/政治" id="0">
       <data key="d14">belongs_to</data>
+    </edge>
+    <edge source="xingce-changshipanduan-zhengzhi-guojiagongyuantizhi" target="cat:行测/常识判断/政治" id="0">
+      <data key="d14">belongs_to</data>
+    </edge>
+    <edge source="xingce-changshipanduan-zhengzhi-guojiagongyuantizhi" target="q:q2024-010" id="0">
+      <data key="d14">tested_by</data>
     </edge>
     <edge source="xingce-changshipanduan-falv-fazhizhengfujiansheshishigangyao-2021-2025-nian" target="cat:行测/常识判断/法律" id="0">
       <data key="d14">belongs_to</data>
