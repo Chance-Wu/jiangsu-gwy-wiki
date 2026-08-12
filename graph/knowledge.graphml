@@ -746,6 +746,14 @@
       <data key="d11">2024</data>
       <data key="d8">3</data>
     </node>
+    <node id="q:q2024-006">
+      <data key="d0">q2024-006</data>
+      <data key="d1">question</data>
+      <data key="d3">行测</data>
+      <data key="d10">常识判断</data>
+      <data key="d11">2024</data>
+      <data key="d8">3</data>
+    </node>
     <node id="m:ms-20260811-006">
       <data key="d0">ms-20260811-006</data>
       <data key="d1">mistake</data>
@@ -993,6 +1001,9 @@
     </edge>
     <edge source="xingce-changshipanduan-zhengzhi-weidajiandangjingshen" target="xingce-changshipanduan-zhengzhi-bagemingque" id="0">
       <data key="d14">related</data>
+    </edge>
+    <edge source="xingce-changshipanduan-zhengzhi-weidajiandangjingshen" target="q:q2024-006" id="0">
+      <data key="d14">tested_by</data>
     </edge>
     <edge source="xingce-changshipanduan-zhengzhi-bagemingque" target="cat:行测/常识判断/政治" id="0">
       <data key="d14">belongs_to</data>
