@@ -1,7 +1,7 @@
 {
   "meta": {
-    "nodes": 114,
-    "edges": 128
+    "nodes": 116,
+    "edges": 130
   },
   "nodes": [
     {
@@ -667,6 +667,17 @@
       "verified": false
     },
     {
+      "id": "xingce-changshipanduan-lishi-chengyuyulishirenwu",
+      "label": "成语与历史人物",
+      "kind": "knowledge",
+      "category": "行测/常识判断/历史",
+      "type": "fact",
+      "status": "candidate",
+      "importance": 4,
+      "difficulty": 2,
+      "verified": false
+    },
+    {
       "id": "xingce-changshipanduan-zhengzhi-weidajiandangjingshen",
       "label": "伟大建党精神",
       "kind": "knowledge",
@@ -969,6 +980,15 @@
       "module": "热点分析",
       "year": 2024,
       "difficulty": 2
+    },
+    {
+      "id": "q:q2024-014",
+      "label": "q2024-014",
+      "kind": "question",
+      "subject": "行测",
+      "module": "常识判断",
+      "year": 2024,
+      "difficulty": 3
     },
     {
       "id": "m:ms-20260811-006",
@@ -1386,6 +1406,16 @@
     {
       "source": "xingce-panduantuili-luojipanduan-weientu-jiheguanxi",
       "target": "q:q2024-012",
+      "type": "tested_by"
+    },
+    {
+      "source": "xingce-changshipanduan-lishi-chengyuyulishirenwu",
+      "target": "cat:行测/常识判断/历史",
+      "type": "belongs_to"
+    },
+    {
+      "source": "xingce-changshipanduan-lishi-chengyuyulishirenwu",
+      "target": "q:q2024-014",
       "type": "tested_by"
     },
     {

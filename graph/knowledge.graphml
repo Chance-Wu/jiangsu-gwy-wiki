@@ -596,6 +596,16 @@
       <data key="d8">2</data>
       <data key="d9">False</data>
     </node>
+    <node id="xingce-changshipanduan-lishi-chengyuyulishirenwu">
+      <data key="d0">成语与历史人物</data>
+      <data key="d1">knowledge</data>
+      <data key="d2">行测/常识判断/历史</data>
+      <data key="d5">fact</data>
+      <data key="d6">candidate</data>
+      <data key="d7">4</data>
+      <data key="d8">2</data>
+      <data key="d9">False</data>
+    </node>
     <node id="xingce-changshipanduan-zhengzhi-weidajiandangjingshen">
       <data key="d0">伟大建党精神</data>
       <data key="d1">knowledge</data>
@@ -870,6 +880,14 @@
       <data key="d11">2024</data>
       <data key="d8">2</data>
     </node>
+    <node id="q:q2024-014">
+      <data key="d0">q2024-014</data>
+      <data key="d1">question</data>
+      <data key="d3">行测</data>
+      <data key="d10">常识判断</data>
+      <data key="d11">2024</data>
+      <data key="d8">3</data>
+    </node>
     <node id="m:ms-20260811-006">
       <data key="d0">ms-20260811-006</data>
       <data key="d1">mistake</data>
@@ -1122,6 +1140,12 @@
       <data key="d14">belongs_to</data>
     </edge>
     <edge source="xingce-panduantuili-luojipanduan-weientu-jiheguanxi" target="q:q2024-012" id="0">
+      <data key="d14">tested_by</data>
+    </edge>
+    <edge source="xingce-changshipanduan-lishi-chengyuyulishirenwu" target="cat:行测/常识判断/历史" id="0">
+      <data key="d14">belongs_to</data>
+    </edge>
+    <edge source="xingce-changshipanduan-lishi-chengyuyulishirenwu" target="q:q2024-014" id="0">
       <data key="d14">tested_by</data>
     </edge>
     <edge source="xingce-changshipanduan-zhengzhi-weidajiandangjingshen" target="cat:行测/常识判断/政治" id="0">

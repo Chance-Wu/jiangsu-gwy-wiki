@@ -123,3 +123,9 @@ def test_shenlun_topic_to_hotspot(settings):
     """公共管理热点 → 申论/热点分析。"""
     assert classify(settings, "公共管理新举措的共同点") == ["申论", "热点分析"]
     assert classify(settings, "放管服改革", "深化政务服务改革，优化营商环境") == ["申论", "热点分析"]
+
+
+def test_history_content_to_history(settings):
+    """历史典故内容 → 行测/常识判断/历史。"""
+    assert classify(settings, "成语与历史人物", "因势利导对应孙膑，约法三章对应刘邦") == ["行测", "常识判断", "历史"]
+    assert classify(settings, "春秋战国典故") == ["行测", "常识判断", "历史"]
