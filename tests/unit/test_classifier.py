@@ -58,3 +58,10 @@ def test_short_generic_word_not_matched_in_content(settings):
     """正文中的 2 字通用词（增长/比重）不应触发资料分析节点/模块匹配。"""
     content = "人民生活水平不断增长，比重持续提高，全面深化改革持续推进"
     assert classify(settings, "八个明确", content) == ["行测", "常识判断", "政治"]
+
+
+def test_legal_content_to_law(settings):
+    """法律/法治内容 → 行测/常识判断/法律。"""
+    content = "法治政府建设实施纲要提出健全行政执法工作体系，全面推进严格规范公正文明执法"
+    assert classify(settings, "法治政府建设实施纲要（2021-2025年）", content) == ["行测", "常识判断", "法律"]
+    assert classify(settings, "行政处罚法", "行政处罚的实施机关与程序") == ["行测", "常识判断", "法律"]

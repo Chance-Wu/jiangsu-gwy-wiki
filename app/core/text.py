@@ -52,9 +52,14 @@ def slugify(text: str) -> str:
             flush_chinese()
             if ch.isalnum() or ch in "-_":
                 ascii_buffer.append(ch.lower())
-        else:
+        elif ch.isalpha():
+            # 中日韩等字符 → 拼音缓冲
             flush_ascii()
             chinese_buffer.append(ch)
+        else:
+            # 全角标点等非字母字符 → 作为分词分隔符
+            flush_chinese()
+            flush_ascii()
     flush_chinese()
     flush_ascii()
 

@@ -1,7 +1,7 @@
 {
   "meta": {
-    "nodes": 93,
-    "edges": 103
+    "nodes": 94,
+    "edges": 104
   },
   "nodes": [
     {
@@ -656,6 +656,17 @@
       "verified": false
     },
     {
+      "id": "xingce-changshipanduan-falv-fazhizhengfujiansheshishigangyao-2021-2025-nian",
+      "label": "法治政府建设实施纲要（2021-2025年）",
+      "kind": "knowledge",
+      "category": "行测/常识判断/法律",
+      "type": "law",
+      "status": "candidate",
+      "importance": 4,
+      "difficulty": 2,
+      "verified": false
+    },
+    {
       "id": "xingce-ziliaofenxi-zengzhang-tongbiyuhuanbi",
       "label": "同比与环比",
       "kind": "knowledge",
@@ -1162,6 +1173,11 @@
     {
       "source": "xingce-changshipanduan-zhengzhi-bagemingque",
       "target": "cat:行测/常识判断/政治",
+      "type": "belongs_to"
+    },
+    {
+      "source": "xingce-changshipanduan-falv-fazhizhengfujiansheshishigangyao-2021-2025-nian",
+      "target": "cat:行测/常识判断/法律",
       "type": "belongs_to"
     },
     {

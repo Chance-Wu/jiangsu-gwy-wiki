@@ -16,6 +16,11 @@ def test_slugify_mixed():
     assert slugify("F1赛车") == "f1-saiche"
 
 
+def test_slugify_punctuation():
+    """全角括号等标点应从 slug 中剔除，年份范围保留。"""
+    assert slugify("法治政府建设实施纲要（2021-2025年）") == "fazhizhengfujiansheshishigangyao-2021-2025-nian"
+
+
 def test_sanitize_filename():
     assert sanitize_filename("增长/率:计算*") == "增长-率-计算-"
     assert "\\" not in sanitize_filename("a\\b")

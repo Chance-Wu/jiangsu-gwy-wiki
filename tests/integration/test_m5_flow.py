@@ -85,8 +85,8 @@ def test_mistake_add_feeds_back_mastery(settings, service):
 
 
 def test_mistake_resolve(settings, service):
-    MistakeService(settings).add(reason="粗心算错", mistake_type=MistakeType.CARELESS)
-    resolved = MistakeService(settings).resolve("ms-20260811-001")
+    mistake, _ = MistakeService(settings).add(reason="粗心算错", mistake_type=MistakeType.CARELESS)
+    resolved = MistakeService(settings).resolve(mistake.id)
     assert resolved.resolved is True
     assert MistakeService(settings).list(resolved=True)
     assert MistakeService(settings).list(resolved=False) == []
