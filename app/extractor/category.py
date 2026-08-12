@@ -139,50 +139,50 @@ class CategoryClassifier:
     # ---------- 主入口 ----------
 
     def classify(self, title: str, content: str = "", allow_llm: bool = True) -> list[str]:
-        """返回合法分类路径；无法判定时至少返回一级科目。"""
+        """返回合法分类路径；无法判定时至少返回一级科目。
+
+        优先级：科目 → 领域规则（法律/经济/政治）→ 节点匹配 → 模块兜底
+        → 已有知识相似度 → LLM。
+        领域规则优先于正文节点匹配：正文中的"增长/综合分析"等通用词会命中
+        资料分析节点，而法律/经济/政治关键词是更明确的信号。
+        """
         text = f"{title} {content[:1000]}".strip()
 
-        # 1. 规则：科目
-        subject = self._detect_subject(text)
+        # 1. 规则：科目（标题优先，正文兜底跳过"申论/公基"裸科目词）
+        subject = self._detect_subject(title, content)
         if subject is None:
             return []
 
-        # 2. 关键词：分类节点名匹配（标题优先，正文匹配要求名称 >= 3 字，
+        # 2. 领域规则：法律/经济/政治内容 → 行测/常识判断 细分
+        #    （仅当标题未明确指向 申论/公基/江苏特色 时生效）
+        if not self._title_has_subject(title):
+            for keywords, path in (
+                (_LEGAL_KEYWORDS, ("行测", "常识判断", "法律")),
+                (_ECONOMIC_KEYWORDS, ("行测", "常识判断", "经济")),
+                (_POLITICAL_KEYWORDS, ("行测", "常识判断", "政治")),
+            ):
+                if any(kw in text for kw in keywords):
+                    cat = self.taxonomy.get(path)
+                    if cat is not None:
+                        return list(cat.path)
+
+        # 3. 关键词：分类节点名匹配（标题优先，正文匹配要求名称 >= 3 字，
         #    避免"增长"等通用词在正文中误触发资料分析）
         matched = self._match_deepest_node(subject, title, content)
         if matched is not None:
             return list(matched)
 
-        # 3. 规则：法律内容 → 行测/常识判断/法律（强信号，先于政治/通用关键词）
-        if subject == "行测" and any(kw in text for kw in _LEGAL_KEYWORDS):
-            legal = self.taxonomy.get(("行测", "常识判断", "法律"))
-            if legal is not None:
-                return list(legal.path)
-
-        # 4. 规则：经济内容 → 行测/常识判断/经济
-        if subject == "行测" and any(kw in text for kw in _ECONOMIC_KEYWORDS):
-            economic = self.taxonomy.get(("行测", "常识判断", "经济"))
-            if economic is not None:
-                return list(economic.path)
-
-        # 5. 规则：政治时政内容 → 行测/常识判断/政治
-        #    （强信号，优先于通用模块关键词，避免正文中的"比重/增长"带偏分类）
-        if subject == "行测" and any(kw in text for kw in _POLITICAL_KEYWORDS):
-            political = self.taxonomy.get(("行测", "常识判断", "政治"))
-            if political is not None:
-                return list(political.path)
-
-        # 6. 关键词：模块级兜底（行测）
+        # 4. 关键词：模块级兜底（行测）
         module_path = self._match_module(subject, title, content)
         if module_path:
             return module_path
 
-        # 7. 已有知识相似度：与已有知识标题归一化相同 → 沿用其分类
+        # 5. 已有知识相似度：与已有知识标题归一化相同 → 沿用其分类
         similar_path = self._match_existing(title)
         if similar_path:
             return similar_path
 
-        # 8. LLM（可选）
+        # 6. LLM（可选）
         if allow_llm and self.llm and self.llm.is_available():
             path = self._classify_by_llm(title, content)
             if path:
@@ -192,9 +192,18 @@ class CategoryClassifier:
 
     # ---------- 规则与关键词 ----------
 
-    def _detect_subject(self, text: str) -> str | None:
+    def _title_has_subject(self, title: str) -> bool:
+        """标题是否明确指向 申论/公基/江苏特色（此时领域规则不应覆盖）。"""
+        return self._detect_subject(title, "") != "行测"
+
+    def _detect_subject(self, title: str, content: str) -> str | None:
+        """科目检测：标题优先；正文兜底时跳过"申论/公基"等裸科目词，
+        避免正文中的自指语境（如"……在申论中考查……"）把法律/经济等知识带偏。"""
         for subject, keywords in _SUBJECT_KEYWORDS:
-            if any(kw in text for kw in keywords):
+            if any(kw in title for kw in keywords):
+                return subject
+        for subject, keywords in _SUBJECT_KEYWORDS:
+            if any(kw in content for kw in keywords if kw != subject):
                 return subject
         return "行测"
 

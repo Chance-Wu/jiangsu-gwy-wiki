@@ -1,7 +1,7 @@
 {
   "meta": {
-    "nodes": 104,
-    "edges": 118
+    "nodes": 106,
+    "edges": 120
   },
   "nodes": [
     {
@@ -678,6 +678,17 @@
       "verified": false
     },
     {
+      "id": "xingce-changshipanduan-falv-wangluoxunicaichanbaohu-minfadiandi-127-tiao",
+      "label": "网络虚拟财产保护（民法典第127条）",
+      "kind": "knowledge",
+      "category": "行测/常识判断/法律",
+      "type": "law",
+      "status": "candidate",
+      "importance": 3,
+      "difficulty": 2,
+      "verified": false
+    },
+    {
       "id": "xingce-changshipanduan-falv-xingzhengzhifayiju",
       "label": "行政执法依据",
       "kind": "knowledge",
@@ -864,6 +875,15 @@
     {
       "id": "q:q2024-008",
       "label": "q2024-008",
+      "kind": "question",
+      "subject": "行测",
+      "module": "常识判断",
+      "year": 2024,
+      "difficulty": 3
+    },
+    {
+      "id": "q:q2024-009",
+      "label": "q2024-009",
       "kind": "question",
       "subject": "行测",
       "module": "常识判断",
@@ -1292,6 +1312,16 @@
       "source": "xingce-changshipanduan-falv-fazhizhengfujiansheshishigangyao-2021-2025-nian",
       "target": "cat:行测/常识判断/法律",
       "type": "belongs_to"
+    },
+    {
+      "source": "xingce-changshipanduan-falv-wangluoxunicaichanbaohu-minfadiandi-127-tiao",
+      "target": "cat:行测/常识判断/法律",
+      "type": "belongs_to"
+    },
+    {
+      "source": "xingce-changshipanduan-falv-wangluoxunicaichanbaohu-minfadiandi-127-tiao",
+      "target": "q:q2024-009",
+      "type": "tested_by"
     },
     {
       "source": "xingce-changshipanduan-falv-xingzhengzhifayiju",

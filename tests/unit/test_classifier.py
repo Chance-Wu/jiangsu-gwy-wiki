@@ -72,3 +72,21 @@ def test_economic_content_to_economy(settings):
     """经济/分配内容 → 行测/常识判断/经济。"""
     assert classify(settings, "初次分配、再分配、三次分配") == ["行测", "常识判断", "经济"]
     assert classify(settings, "共同富裕", "构建初次分配、再分配、三次分配协调配套的基础性制度安排") == ["行测", "常识判断", "经济"]
+
+
+def test_self_reference_subject_not_hijacked(settings):
+    """正文中的"申论"自指不应劫持科目（法律内容仍归 常识判断/法律）。"""
+    content = "该知识点在申论与行测常识中均可能考查，网络虚拟财产受民法典保护"
+    assert classify(settings, "网络虚拟财产保护（民法典第127条）", content) == ["行测", "常识判断", "法律"]
+
+
+def test_shenlun_title_still_detected(settings):
+    """标题含申论关键词仍正常归 申论。"""
+    assert classify(settings, "申论大作文开头技巧")[0] == "申论"
+    assert classify(settings, "归纳概括题作答方法")[0] == "申论"
+
+
+def test_common_node_word_in_content_not_hijack(settings):
+    """正文出现"综合分析"等资料分析节点名时，法律规则仍优先（领域规则先于节点匹配）。"""
+    content = "分析路径：问题-原因-对策；网络虚拟财产受民法典保护，需加快确权立法"
+    assert classify(settings, "网络虚拟财产保护", content) == ["行测", "常识判断", "法律"]
