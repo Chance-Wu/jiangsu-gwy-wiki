@@ -646,6 +646,16 @@
       <data key="d8">2</data>
       <data key="d9">False</data>
     </node>
+    <node id="xingce-changshipanduan-falv-minfadiandeshidaiteseyufazhijianshedingwei">
+      <data key="d0">民法典的时代特色与法治建设定位</data>
+      <data key="d1">knowledge</data>
+      <data key="d2">行测/常识判断/法律</data>
+      <data key="d5">law</data>
+      <data key="d6">candidate</data>
+      <data key="d7">3</data>
+      <data key="d8">2</data>
+      <data key="d9">False</data>
+    </node>
     <node id="xingce-changshipanduan-falv-fazhizhengfujiansheshishigangyao-2021-2025-nian">
       <data key="d0">法治政府建设实施纲要（2021-2025年）</data>
       <data key="d1">knowledge</data>
@@ -1171,6 +1181,9 @@
     </edge>
     <edge source="xingce-changshipanduan-wenhua-ershisijieqi" target="q:q2024-011" id="0">
       <data key="d14">tested_by</data>
+    </edge>
+    <edge source="xingce-changshipanduan-falv-minfadiandeshidaiteseyufazhijianshedingwei" target="cat:行测/常识判断/法律" id="0">
+      <data key="d14">belongs_to</data>
     </edge>
     <edge source="xingce-changshipanduan-falv-fazhizhengfujiansheshishigangyao-2021-2025-nian" target="cat:行测/常识判断/法律" id="0">
       <data key="d14">belongs_to</data>

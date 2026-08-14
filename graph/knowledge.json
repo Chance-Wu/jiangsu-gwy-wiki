@@ -1,7 +1,7 @@
 {
   "meta": {
-    "nodes": 116,
-    "edges": 130
+    "nodes": 117,
+    "edges": 131
   },
   "nodes": [
     {
@@ -718,6 +718,17 @@
       "type": "fact",
       "status": "candidate",
       "importance": 4,
+      "difficulty": 2,
+      "verified": false
+    },
+    {
+      "id": "xingce-changshipanduan-falv-minfadiandeshidaiteseyufazhijianshedingwei",
+      "label": "民法典的时代特色与法治建设定位",
+      "kind": "knowledge",
+      "category": "行测/常识判断/法律",
+      "type": "law",
+      "status": "candidate",
+      "importance": 3,
       "difficulty": 2,
       "verified": false
     },
@@ -1457,6 +1468,11 @@
       "source": "xingce-changshipanduan-wenhua-ershisijieqi",
       "target": "q:q2024-011",
       "type": "tested_by"
+    },
+    {
+      "source": "xingce-changshipanduan-falv-minfadiandeshidaiteseyufazhijianshedingwei",
+      "target": "cat:行测/常识判断/法律",
+      "type": "belongs_to"
     },
     {
       "source": "xingce-changshipanduan-falv-fazhizhengfujiansheshishigangyao-2021-2025-nian",
