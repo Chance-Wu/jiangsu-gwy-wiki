@@ -1,7 +1,7 @@
 {
   "meta": {
-    "nodes": 123,
-    "edges": 137
+    "nodes": 125,
+    "edges": 139
   },
   "nodes": [
     {
@@ -788,6 +788,17 @@
       "verified": false
     },
     {
+      "id": "xingce-shuliangguanxi-shulie-erjibianhaodengbishulie-shuzituili",
+      "label": "二级变号等比数列（数字推理）",
+      "kind": "knowledge",
+      "category": "行测/数量关系/数列",
+      "type": "method",
+      "status": "candidate",
+      "importance": 4,
+      "difficulty": 2,
+      "verified": false
+    },
+    {
       "id": "xingce-yanyulijieyubiaoda-luojitiankong-yicuerjiuyuliganjianying",
       "label": "一蹴而就与立竿见影",
       "kind": "knowledge",
@@ -1065,6 +1076,15 @@
       "subject": "行测",
       "module": "常识判断",
       "year": 2024,
+      "difficulty": 3
+    },
+    {
+      "id": "q:q2026-001",
+      "label": "q2026-001",
+      "kind": "question",
+      "subject": "行测",
+      "module": "数量关系",
+      "year": 2026,
       "difficulty": 3
     },
     {
@@ -1608,6 +1628,16 @@
     {
       "source": "xingce-changshipanduan-jingji-chucifenpei-zaifenpei-sancifenpei",
       "target": "q:q2024-008",
+      "type": "tested_by"
+    },
+    {
+      "source": "xingce-shuliangguanxi-shulie-erjibianhaodengbishulie-shuzituili",
+      "target": "cat:行测/数量关系/数列",
+      "type": "belongs_to"
+    },
+    {
+      "source": "xingce-shuliangguanxi-shulie-erjibianhaodengbishulie-shuzituili",
+      "target": "q:q2026-001",
       "type": "tested_by"
     },
     {

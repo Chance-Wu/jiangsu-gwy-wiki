@@ -1,0 +1,13 @@
+{
+  "event_id": "20260814-001",
+  "source": "cli",
+  "event_type": "question_created",
+  "session_id": "",
+  "timestamp": "2026-08-14T22:32:16",
+  "content": "",
+  "metadata": {
+    "question_id": "q2026-001",
+    "subject": "行测"
+  },
+  "status": "pending"
+}

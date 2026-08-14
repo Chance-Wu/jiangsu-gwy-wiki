@@ -706,6 +706,16 @@
       <data key="d8">2</data>
       <data key="d9">False</data>
     </node>
+    <node id="xingce-shuliangguanxi-shulie-erjibianhaodengbishulie-shuzituili">
+      <data key="d0">二级变号等比数列（数字推理）</data>
+      <data key="d1">knowledge</data>
+      <data key="d2">行测/数量关系/数列</data>
+      <data key="d5">method</data>
+      <data key="d6">candidate</data>
+      <data key="d7">4</data>
+      <data key="d8">2</data>
+      <data key="d9">False</data>
+    </node>
     <node id="xingce-yanyulijieyubiaoda-luojitiankong-yicuerjiuyuliganjianying">
       <data key="d0">一蹴而就与立竿见影</data>
       <data key="d1">knowledge</data>
@@ -956,6 +966,14 @@
       <data key="d3">行测</data>
       <data key="d10">常识判断</data>
       <data key="d11">2024</data>
+      <data key="d8">3</data>
+    </node>
+    <node id="q:q2026-001">
+      <data key="d0">q2026-001</data>
+      <data key="d1">question</data>
+      <data key="d3">行测</data>
+      <data key="d10">数量关系</data>
+      <data key="d11">2026</data>
       <data key="d8">3</data>
     </node>
     <node id="m:ms-20260811-006">
@@ -1285,6 +1303,12 @@
       <data key="d14">tested_by</data>
     </edge>
     <edge source="xingce-changshipanduan-jingji-chucifenpei-zaifenpei-sancifenpei" target="q:q2024-008" id="0">
+      <data key="d14">tested_by</data>
+    </edge>
+    <edge source="xingce-shuliangguanxi-shulie-erjibianhaodengbishulie-shuzituili" target="cat:行测/数量关系/数列" id="0">
+      <data key="d14">belongs_to</data>
+    </edge>
+    <edge source="xingce-shuliangguanxi-shulie-erjibianhaodengbishulie-shuzituili" target="q:q2026-001" id="0">
       <data key="d14">tested_by</data>
     </edge>
     <edge source="xingce-yanyulijieyubiaoda-luojitiankong-yicuerjiuyuliganjianying" target="cat:行测/言语理解与表达/逻辑填空" id="0">
