@@ -1,7 +1,7 @@
 {
   "meta": {
-    "nodes": 117,
-    "edges": 131
+    "nodes": 123,
+    "edges": 137
   },
   "nodes": [
     {
@@ -788,6 +788,72 @@
       "verified": false
     },
     {
+      "id": "xingce-yanyulijieyubiaoda-luojitiankong-yicuerjiuyuliganjianying",
+      "label": "一蹴而就与立竿见影",
+      "kind": "knowledge",
+      "category": "行测/言语理解与表达/逻辑填空",
+      "type": "concept",
+      "status": "candidate",
+      "importance": 3,
+      "difficulty": 2,
+      "verified": false
+    },
+    {
+      "id": "xingce-yanyulijieyubiaoda-luojitiankong-kedebianjieleiciyu",
+      "label": "可得便捷类词语",
+      "kind": "knowledge",
+      "category": "行测/言语理解与表达/逻辑填空",
+      "type": "concept",
+      "status": "candidate",
+      "importance": 3,
+      "difficulty": 2,
+      "verified": false
+    },
+    {
+      "id": "xingce-yanyulijieyubiaoda-luojitiankong-zhengcegongwengaopindongci",
+      "label": "政策公文高频动词",
+      "kind": "knowledge",
+      "category": "行测/言语理解与表达/逻辑填空",
+      "type": "concept",
+      "status": "candidate",
+      "importance": 3,
+      "difficulty": 2,
+      "verified": false
+    },
+    {
+      "id": "xingce-yanyulijieyubiaoda-luojitiankong-xiaoleichengyubianxi",
+      "label": "笑类成语辨析",
+      "kind": "knowledge",
+      "category": "行测/言语理解与表达/逻辑填空",
+      "type": "concept",
+      "status": "candidate",
+      "importance": 3,
+      "difficulty": 2,
+      "verified": false
+    },
+    {
+      "id": "xingce-yanyulijieyubiaoda-luojitiankong-xizhileiciyubianxi",
+      "label": "细致类词语辨析",
+      "kind": "knowledge",
+      "category": "行测/言语理解与表达/逻辑填空",
+      "type": "concept",
+      "status": "candidate",
+      "importance": 3,
+      "difficulty": 2,
+      "verified": false
+    },
+    {
+      "id": "xingce-yanyulijieyubiaoda-luojitiankong-mianmaoyufengmaobianxi",
+      "label": "面貌与风貌辨析",
+      "kind": "knowledge",
+      "category": "行测/言语理解与表达/逻辑填空",
+      "type": "concept",
+      "status": "candidate",
+      "importance": 3,
+      "difficulty": 2,
+      "verified": false
+    },
+    {
       "id": "xingce-ziliaofenxi-zengzhang-tongbiyuhuanbi",
       "label": "同比与环比",
       "kind": "knowledge",
@@ -1543,6 +1609,36 @@
       "source": "xingce-changshipanduan-jingji-chucifenpei-zaifenpei-sancifenpei",
       "target": "q:q2024-008",
       "type": "tested_by"
+    },
+    {
+      "source": "xingce-yanyulijieyubiaoda-luojitiankong-yicuerjiuyuliganjianying",
+      "target": "cat:行测/言语理解与表达/逻辑填空",
+      "type": "belongs_to"
+    },
+    {
+      "source": "xingce-yanyulijieyubiaoda-luojitiankong-kedebianjieleiciyu",
+      "target": "cat:行测/言语理解与表达/逻辑填空",
+      "type": "belongs_to"
+    },
+    {
+      "source": "xingce-yanyulijieyubiaoda-luojitiankong-zhengcegongwengaopindongci",
+      "target": "cat:行测/言语理解与表达/逻辑填空",
+      "type": "belongs_to"
+    },
+    {
+      "source": "xingce-yanyulijieyubiaoda-luojitiankong-xiaoleichengyubianxi",
+      "target": "cat:行测/言语理解与表达/逻辑填空",
+      "type": "belongs_to"
+    },
+    {
+      "source": "xingce-yanyulijieyubiaoda-luojitiankong-xizhileiciyubianxi",
+      "target": "cat:行测/言语理解与表达/逻辑填空",
+      "type": "belongs_to"
+    },
+    {
+      "source": "xingce-yanyulijieyubiaoda-luojitiankong-mianmaoyufengmaobianxi",
+      "target": "cat:行测/言语理解与表达/逻辑填空",
+      "type": "belongs_to"
     },
     {
       "source": "xingce-ziliaofenxi-zengzhang-tongbiyuhuanbi",
